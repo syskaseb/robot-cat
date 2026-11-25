@@ -14,7 +14,15 @@ raportów, nowych recenzji i odtwarzania starych testów. Sama kontrola procesu 
 wznawia zamkniętego okna CAD; aktualna zgoda i zakres są w bieżącej karcie poniżej.
 
 
-## Bieżąca karta — 20.11: OKNO ZAMKNIĘTE / WARUNKOWY FIRST-FIT 20H
+## Bieżąca karta — głębszy pyszczek WAVEGO
+
+- **Cel.** Użytkownik i Ola oceniają, że obecny pyszczek wygląda na spłaszczony. Nadać mu czytelny koci profil, zachowując prosty zamknięty prototyp i obecną głowę jako punkt odniesienia.
+- **Ustalenia.** LL18-1/2/4/5. Gałąź `codex/realistic-cat-muzzle` od `syskaseb/main` `f87011b9`. Źródło to [model z wyłącznikiem bez klucza](print-package-2026-11-25/s0-keyless/mounted/whole-cat25-s0-mounted.FCStd). Zachować kamerę, ToF, obie apertury, nośnik, śruby, tył głowy, uszy i ruch yaw/pitch. Bez zmiany podwozia i okablowania.
+- **Przyczyna i hipoteza.** W profilu mostek nosa, strefa przed oczami i podbródek słabo różnicują głębokość twarzy. Wykonać obły, krótki pysk z noskiem na końcu, dwiema pełnymi poduszkami i łagodną żuchwą. Odbiór względem [robota Oli](reference/appearance/ola-cat-reference.jpg) i [uzgodnionej twarzy](reference/appearance/functional-eyes-approved-concept.png).
+- **Pierwszy test.** Przód, profil i ukośny widok tej samej geometrii z porównaniem wysokości nosa, odsunięcia od płaszczyzny oczu i przebiegu podbródka. Sprawdzić nową objętość w stosunku do obu pól widzenia i osłony szyi w skrajnych pozycjach. Po ocenie pełne osiem widoków, tylko zmienione druki, bez fizycznego PASS.
+
+- **Wynik i decyzja.** [Rewizja pyszczka](print-package-2026-11-25/realistic-muzzle/START_HERE.md), CAD `e77be91e`. Nos wysunięty o 6,2 mm, poduszeczki o ok. 5,9 mm w środkowym przekroju, a górny mostek o 3,8 mm. Właściwe pola kamery i ToF pozostały otwarte w teście CAD, także przy powiększeniu rezerwy o 0,12 mm. Sprawdzono pięć położeń głowy, dziesięć pozycji wsuwania nosa, osiem widoków i 18 hashy pakietu. Zeno i koordynator przyjmują głębszy profil. Przejście poduszeczek w policzki pozostaje bardziej zaznaczone niż na wzorze Oli. Przyjęto dwa wydruki do suchej przymiarki, bez fizycznego odbioru. LL18-4: porównanie tego samego kadru i przekroju rozstrzyga, czy zmieniła się głębokość pyska. Okrągłe oczy i sam ruch noska tego nie pokazują.
+## Historia — 20.11: OKNO ZAMKNIĘTE / WARUNKOWY FIRST-FIT 20H
 
 **Zamknięcie 2026-11-20T17:47:34Z.** enabled=false, bez automatycznego wznowienia i bez przedłużania21:00UTC. Użyteczny warunkowy pakiet cyfrowy zweryfikowany; fizyczny cały robot NIE jest ukończony. Dalsze niezależne CAD nie rozstrzygnie nieznanego profilu klucza ani dostarczonych długości.
 **Jeden punkt wejścia.** [START_HERE](print-package-2026-11-20/START_HERE.md), [ZIP](print-package-2026-11-20/WAVEGO_KOT_20H_FIRST_FIT.zip), [FIT_S0](print-package-2026-11-20/FIT_S0.md). Najpierw mały kupon FIT_S0 z pełnym rzeczywistym kluczem, oczkami i stalą; duża podstawa20H dopiero po udanej przymiarce. Nie drukować zastąpionych C20/E19RearBase.
