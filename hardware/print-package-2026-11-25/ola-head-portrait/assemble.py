@@ -97,33 +97,44 @@ def build_mask(study, outer, hardware, csi):
     skin-=csi
     return skin
 
-def orbital_patch(eye, extra=0.):
+def orbital_patch(eye, extra=0., *, portrait_lid=False):
     # Closed, slightly drafted perimeter. Externally it leaves a deep
     # upper lid and only a narrow dark edge along the lower cheek.
     t=np.linspace(0.,2.*np.pi,160,endpoint=False)
     sin,cos=np.sin(t),np.cos(t)
-    height=16.6+11.0*np.clip(sin,0.,1.)**.60
-    span=25.7+3.6*np.clip(sin,0.,1.)+1.0*cos
+    upper=np.clip(sin,0.,1.)
+    height=16.6+9.45*upper**.63 if portrait_lid else 16.6+11.0*upper**.60
+    span=25.45+3.2*upper+1.0*cos if portrait_lid else 25.7+3.6*upper+1.0*cos
+    medial=1.72 if portrait_lid else 2.8
     surfaces=[]
     for x,draft in ((-255.,1.1),(-230.,.4),(-200.0,0.)):
-        u=(span+extra+draft)*cos-2.8*np.clip(sin,0.,1.)**2
+        u=(span+extra+draft)*cos-medial*upper**2
         z=142.+(height+extra+draft)*sin+.031*u
         surfaces.append(np.column_stack((x+.13*u,eye[2]+np.sign(eye[2])*u,z)))
     return mf.Manifold.hull_points(np.vstack(surfaces))
 
-def pupil_components(eye):
+def portrait_cant(radius):
+    slope = np.interp(radius, (12.9, 13.7, 15., 17., 19.6), (.061, .098, .148, .215, .272))
+    offset = slope * radius * np.cos(THETA)
+    stop = np.interp(radius, (13., 16., 19.6), (.55, 1.45, 3.85))
+    return np.where(offset > 0., stop * np.tanh(offset / stop), offset)
+
+
+def pupil_components(eye, *, portrait_cup=False):
     # Each item is one closed revolved profile with the same angular
     # samples. The amber narrows into the dark center at a rounded edge.
-    iris=ring_mesh([(17.61,-222.77),(17.78,-222.99),(18.86,-223.52),
-                    (19.46,-223.53),(19.62,-223.30),(19.62,-222.33),
-                    (19.40,-222.19),(18.16,-221.78),(17.61,-221.64)],eye)
+    profile=[(17.61,-222.77),(17.78,-222.99),(18.86,-223.52),
+             (19.46,-223.53),(19.62,-223.30),(19.62,-222.33),
+             (19.40,-222.19),(18.16,-221.78),(17.61,-221.64)]
+    curve = portrait_cant if portrait_cup else cant
+    iris = stations_mesh([(r,x+curve(r)) for r,x in profile],eye) if portrait_cup else ring_mesh(profile,eye)
     rear=eye[1]-.38
     dy=eye[4]+(eye[1]-rear)*np.tan(np.deg2rad(eye[6]))+.88
     dz=eye[5]+(eye[1]-rear)*np.tan(np.deg2rad(eye[7]))+.88
     ry=np.maximum(.001,abs(np.cos(THETA)))
     rz=np.maximum(.001,abs(np.sin(THETA)))
     r=np.minimum(dy/ry,dz/rz)+.27
-    rows=[(d,x+cant(d)) for d,x in (
+    rows=[(d,x+curve(d)) for d,x in (
         (13.66,-222.36),(14.05,-222.05),(16.05,-222.21),(17.38,-222.29),
         (17.55,-221.39),(17.69,-221.38),(19.55,-222.02),(19.76,-222.05),(19.91,-222.86),
         (20.36,-223.18),(20.75,-222.59),(21.12,-221.31),(21.22,-220.04))]
@@ -132,17 +143,18 @@ def pupil_components(eye):
     rows.extend([(r+1.45,rear),(r,rear)])
     for weight in (.70,.38):
         rows.append((13.66*(1.-weight)+weight*r,
-                     (-222.36+cant(13.66))*(1.-weight)+weight*rear))
+                     (-222.36+curve(13.66))*(1.-weight)+weight*rear))
     return iris,stations_mesh(rows,eye)
 
-def eyes(skin,hardware):
+def eyes(skin,hardware,*,portrait_lid=False,portrait_cup=False,pupil_shape=None):
+    make_pupil=pupil_components if pupil_shape is None else pupil_shape
     pieces={}
     for eye,device in zip(EYES,("D21_Camera_OEM","D21_ToF")):
         name=eye[0]
-        iris,cup=pupil_components(eye)
+        iris,cup=make_pupil(eye,portrait_cup=portrait_cup)
         actual=hardware[device]
         iris=iris-actual-optic_manifold(eye,.50)
-        accent=skin^orbital_patch(eye)
+        accent=skin^orbital_patch(eye,portrait_lid=portrait_lid)
         accent-=axial_hull(iris,-13.,.10,.12)
         plug=(cup+accent)-actual-optic_manifold(eye,.56)
         if name=="ToF":
@@ -151,7 +163,7 @@ def eyes(skin,hardware):
         for fastener,screw in hardware.items():
             if fastener.startswith(prefix) and "_fullM2" in fastener:
                 plug-=axial_hull(screw,-.25,24.,.24)
-        receiver=orbital_patch(eye,.17).translate((.17,0.,0.))
+        receiver=orbital_patch(eye,.17,portrait_lid=portrait_lid).translate((.17,0.,0.))
         skin=skin-receiver-axial_hull(cup+iris,-20.,.19,.18)-optic_manifold(eye,.55)
         pieces["Ola_Insert_"+name]=cleaned_shell(plug,name+" insert")
         pieces["Ola_Iris_"+name]=cleaned_shell(iris,name+" iris")

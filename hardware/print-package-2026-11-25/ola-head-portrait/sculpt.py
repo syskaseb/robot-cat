@@ -101,7 +101,8 @@ def ear_well(y,z):
     profile,lip,floor,_=ear_profile(y,z)
     return profile-.18,floor,lip
 
-def head_volume(x, y, z, *, rounded_muzzle=False, soft_inner_brow=False):
+def head_volume(x, y, z, *, rounded_muzzle=False, soft_inner_brow=False,
+                lower_profile=None, bridge_profile=None, molded_panels=True):
     u = abs(y)
     anterior = smooth((-x-169.)/55.)
     # One sweep from a rounded frontal dome to the broad lower orbit.
@@ -128,12 +129,16 @@ def head_volume(x, y, z, *, rounded_muzzle=False, soft_inner_brow=False):
     cheek_line=153.4+.46*(u-59.)+.004*(u-59.)**2
     temple_transition=.64*np.exp(-((z-cheek_line)/1.39)**2)
     temple_transition*=smooth((u-55.)/6.)*smooth((86.-u)/7.)
+    if not molded_panels:
+        panel_transition = temple_transition = 0.
     crown_lift=6.9*np.exp(-((x+187.)/22.)**2-(u/55.)**2)*smooth((z-171.)/34.)
     crown_lift*=smooth((-x-170.)/10.)
     dome = ellipse(x+anterior*(forehead+cheek+bridge+central_mantle-panel_transition-temple_transition), y, z-crown_lift,
                    (-177., 0., 147.3), (58.7, 80.1, 64.))
     jaw = ellipse(x, y, z, (-199., 0., 106.), (40.5, 58., 22.))
-    if rounded_muzzle:
+    if lower_profile is not None:
+        lower = lower_profile(dome, jaw, x, y, z)
+    elif rounded_muzzle:
         # Recess a shared rounded chin while the two shorter pads turn
         # back into it on their own lower arcs.
         chin = ellipse(x, y, z, (-213.8, 0., 95.4), (22.5, 34.9, 13.4))
@@ -155,17 +160,20 @@ def head_volume(x, y, z, *, rounded_muzzle=False, soft_inner_brow=False):
         lower = blend(lower, blend(pads[0],pads[1],.82), 3.8)
     # Convex sections share one slope down the centerline. The bridge
     # withdraws fully inside the forehead and nose saddle at its ends.
-    descent=np.clip((z-118.)/48.,0.,1.)
-    bridge_front=-247.64+7.75*descent+.80*descent**2
-    bridge_front+=4.7*(1.-smooth((z-110.)/10.))
-    bridge_front+=15.0*(1.-smooth((z-103.)/12.5))
-    bridge_front+=17.0*smooth((z-152.)/25.)
-    bridge_front+=.62*np.exp(-((z-120.)/4.1)**2)
-    bridge_width=11.5+7.4*smooth((z-132.)/38.)
-    bridge_width+=2.65*np.exp(-((z-133.)/17.)**2)
-    bridge_radius=15.5
-    cross=(np.hypot((x-bridge_front-bridge_radius)/bridge_radius,y/bridge_width)-1.)*12.
-    bridge_body=-blend(-cross,-np.maximum((110.-z)*.82,(z-176.)*.75),3.4)
+    if bridge_profile is None:
+        descent=np.clip((z-118.)/48.,0.,1.)
+        bridge_front=-247.64+7.75*descent+.80*descent**2
+        bridge_front+=4.7*(1.-smooth((z-110.)/10.))
+        bridge_front+=15.0*(1.-smooth((z-103.)/12.5))
+        bridge_front+=17.0*smooth((z-152.)/25.)
+        bridge_front+=.62*np.exp(-((z-120.)/4.1)**2)
+        bridge_width=11.5+7.4*smooth((z-132.)/38.)
+        bridge_width+=2.65*np.exp(-((z-133.)/17.)**2)
+        bridge_radius=15.5
+        cross=(np.hypot((x-bridge_front-bridge_radius)/bridge_radius,y/bridge_width)-1.)*12.
+        bridge_body=-blend(-cross,-np.maximum((110.-z)*.82,(z-176.)*.75),3.4)
+    else:
+        bridge_body=bridge_profile(x,y,z)
     lower_blend=2.9+1.65*np.exp(-((z-139.)/26.)**2)
     outer=blend(lower,bridge_body,lower_blend)
     seam=ellipse(x,y,z,(-246.9,0.,104.9),(9.9,1.44,5.85))
@@ -175,8 +183,9 @@ def head_volume(x, y, z, *, rounded_muzzle=False, soft_inner_brow=False):
 def ear_root_radius(z):
     return 4.7+2.25*smooth((200.-z)/19.)
 
-def outline(x, y, z, *, face_volume=head_volume):
-    return blend(face_volume(x, y, z), ear_geometry(x, y, z), ear_root_radius(z))
+def outline(x, y, z, *, face_volume=head_volume, ear_sections=ear_profile):
+    ear = ear_geometry(x, y, z, ear_sections(y, z))
+    return blend(face_volume(x, y, z), ear, ear_root_radius(z))
 
 def opening(x, y, z, f):
     u = np.sign(f[2])*(y-f[2])
@@ -198,9 +207,12 @@ def field_blend(x, y, z, f):
     rounded = -blend(-dh,-dv,3.0)-.75
     return np.maximum(rounded,x-(f[1]+.21))
 
-def shell(x, y, z, *, face_volume=head_volume, soft_inner_brow=False):
-    section=ear_profile(y,z)
+def shell(x, y, z, *, face_volume=head_volume, soft_inner_brow=False,
+          ear_sections=ear_profile, ear_well_profile=None):
+    section=ear_sections(y,z)
     contour,lip,floor,_=section
+    if ear_well_profile is not None:
+        contour=ear_well_profile(contour,y,z)
     temple_entry=2.45+3.5*smooth((200.-z)/21.)*smooth((abs(y)-55.)/18.)
     passage=-blend(-(contour-.18),floor-x,1.35)
     pocket=-blend(-passage,-(lip-temple_entry-x),1.5)

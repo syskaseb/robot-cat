@@ -11,11 +11,42 @@ from _common import W as BASE_WORK, filesystem_sha
 def read(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
+def check_saved_portrait(native):
+    """Verify the published portrait and its pinned checks without rebuilding."""
+    sha = native["sha256"]
+    checks = read(HERE/"head-delta-checks.json")
+    index = read(HERE/"head-print-index.json")
+    assert checks["native_sha256"] == index["native_sha256"] == native["scene"]["native_sha256"] == sha
+    assert not checks["physical_pass"] and not index["physical_pass"]
+    for name, sha_key in (
+        ("head-delta-checks.json", "localized_verification_sha256"),
+        ("pomiary-proporcji.json", "proportions_sha256"),
+        ("head-print-index.json", "indexed_prints_sha256"),
+    ):
+        assert filesystem_sha(HERE/name) == native[sha_key], name
+    pinned = native["image_sha256"] | native["source_files_sha256"]
+    assert all(filesystem_sha(HERE/name) == digest for name, digest in pinned.items())
+    changed = {
+        part["native_name"] for part in index["parts"] if part["status"] == "revised"
+    }
+    assert changed == native["changed_prints"].keys()
+    assert len(changed) == index["replacement_count"]
+    for part in index["parts"]:
+        assert filesystem_sha(HERE/part["filename"]) == part["sha256"]
+        assert part["watertight"] and max(part["envelope_with_allowance_mm"]) < 256.
+    world = {key: row["world_sha256"] for key, row in native["changed_prints"].items()}
+    assert checks["static"]["world_sha256"] == checks["motion"]["world_sha256"] == world
+    print(sha, native["objects"], len(native["image_sha256"]), len(index["parts"]), flush=True)
+
+
 def bind():
     receipt_path=HERE/"native-head-readback.json"
     native=read(receipt_path)
     sha=native["sha256"]
     assert filesystem_sha(HERE/native["native_file"])==sha
+    if "source_files_sha256" in native:
+        check_saved_portrait(native)
+        return
     scene=read(WORK/"native-final-scene-receipt.json")
     assert scene["native_sha256"]==sha
     prints=read(HERE/"head-print-index.json")
