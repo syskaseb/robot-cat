@@ -44,6 +44,10 @@ Celem pozostaje prosty, zamknięty WAVEGO-kot do złożenia przez dwie osoby.
   Negatywny wynik porównania całej sylwetki musi zmienić następne zadanie mastera.
   Nie utrwalaj obrysu/banków ani nie dopracowuj oczu jako odpowiedzi na odrzucenie
   proporcji tułowia, głowy i nóg; najpierw ponownie pokaż wspólną obsadę i sylwetkę.
+  Podobieństwo małżowiny oceniaj po wyrównaniu skali na oczach. Z frontu porównaj
+  niezależnie kąt boków i szerokość przy czubku, a z ukosa obrys i osadzenie nasady.
+  W próbie z 26.11 dopasowanie szerokości zwiększyło rozwarcie boków do 83° zamiast
+  71–72° i wprowadziło załamanie pod skosem, więc pozostawiono spójniejszą bryłę.
 - **LL18-5 — master odpowiada za kierunek i uczciwy postęp.** Odbieraj rozwiązany
   problem całości, nie liczbę plików, testów, lokalnych STL czy pozytywny tekst.
   Gdy iteracja nie zmniejsza głównej blokady, zmień następne zadanie.

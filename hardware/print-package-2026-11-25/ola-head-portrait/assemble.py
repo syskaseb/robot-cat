@@ -14,7 +14,7 @@ COLORS = {
     "Ola_Cranium": (51,52,53), "Ola_Nose": (54,37,28),
     "Ola_Ear_Inlay_L": (29,20,16), "Ola_Ear_Inlay_R": (29,20,16),
     "Ola_Insert_Cam": (20,20,21), "Ola_Insert_ToF": (20,20,21),
-    "Ola_Iris_Cam": (176,111,53), "Ola_Iris_ToF": (176,111,53),
+    "Ola_Iris_Cam": (171,110,53), "Ola_Iris_ToF": (171,110,53),
 }
 DIRS = ((0.,1.,0.), (0.,-1.,0.), (0.,0.,1.), (0.,0.,-1.))
 
@@ -102,22 +102,21 @@ def orbital_patch(eye, extra=0.):
     # upper lid and only a narrow dark edge along the lower cheek.
     t=np.linspace(0.,2.*np.pi,160,endpoint=False)
     sin,cos=np.sin(t),np.cos(t)
-    height=16.9+9.1*np.clip(sin,0.,1.)**.55
-    span=25.8+3.2*np.clip(sin,0.,1.)+.55*cos
+    height=16.6+11.0*np.clip(sin,0.,1.)**.60
+    span=25.7+3.6*np.clip(sin,0.,1.)+1.0*cos
     surfaces=[]
     for x,draft in ((-255.,1.1),(-230.,.4),(-200.0,0.)):
         u=(span+extra+draft)*cos-2.8*np.clip(sin,0.,1.)**2
-        z=142.+(height+extra+draft)*sin+.075*u
+        z=142.+(height+extra+draft)*sin+.031*u
         surfaces.append(np.column_stack((x+.13*u,eye[2]+np.sign(eye[2])*u,z)))
     return mf.Manifold.hull_points(np.vstack(surfaces))
 
 def pupil_components(eye):
     # Each item is one closed revolved profile with the same angular
     # samples. The amber narrows into the dark center at a rounded edge.
-    iris=ring_mesh([(14.25,-222.61),(14.47,-222.71),(15.05,-222.89),
-                    (16.85,-223.43),(18.14,-223.78),(18.45,-223.68),
-                    (18.45,-222.49),(18.15,-222.43),(16.9,-222.07),
-                    (15.05,-221.55),(14.25,-221.21)],eye)
+    iris=ring_mesh([(17.61,-222.77),(17.78,-222.99),(18.86,-223.52),
+                    (19.46,-223.53),(19.62,-223.30),(19.62,-222.33),
+                    (19.40,-222.19),(18.16,-221.78),(17.61,-221.64)],eye)
     rear=eye[1]-.38
     dy=eye[4]+(eye[1]-rear)*np.tan(np.deg2rad(eye[6]))+.88
     dz=eye[5]+(eye[1]-rear)*np.tan(np.deg2rad(eye[7]))+.88
@@ -125,11 +124,11 @@ def pupil_components(eye):
     rz=np.maximum(.001,abs(np.sin(THETA)))
     r=np.minimum(dy/ry,dz/rz)+.27
     rows=[(d,x+cant(d)) for d,x in (
-        (13.66,-222.36),(13.81,-221.87),(14.18,-221.03),(15.05,-221.29),
-        (16.90,-221.82),(18.52,-222.28),(18.73,-222.53),(18.85,-223.13),
-        (19.50,-223.42),(20.28,-222.68),(20.97,-221.32),(21.1,-220.04))]
+        (13.66,-222.36),(14.05,-222.05),(16.05,-222.21),(17.38,-222.29),
+        (17.55,-221.39),(17.69,-221.38),(19.55,-222.02),(19.76,-222.05),(19.91,-222.86),
+        (20.36,-223.18),(20.75,-222.59),(21.12,-221.31),(21.22,-220.04))]
     lower_lid=np.clip(-np.sin(THETA),0.,1.)**2
-    rows=[(d-(.74*lower_lid if d>=19.5 else 0.),x) for d,x in rows]
+    rows=[(d-(.66*lower_lid if d>20.3 else 0.),x) for d,x in rows]
     rows.extend([(r+1.45,rear),(r,rear)])
     for weight in (.70,.38):
         rows.append((13.66*(1.-weight)+weight*r,

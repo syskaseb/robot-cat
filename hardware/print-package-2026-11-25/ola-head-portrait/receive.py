@@ -42,7 +42,7 @@ def bind():
     # Inherited head back is on the same pitch group; compare both cases
     # with the same complete-solid PETG assumption.
     masses={}
-    for label,folder in (("d12b930e",BASE_WORK),("c07941ad",WORK.with_name("ola-portrait-c079-world")),("7f4853ef",WORK.with_name("ola-portrait-7f-world")),("portrait",WORK)):
+    for label,folder in (("d12b930e",BASE_WORK),("c07941ad",WORK.with_name("ola-portrait-c079-world")),("7f4853ef",WORK.with_name("ola-portrait-7f-world")),("93c5875b",WORK.with_name("ola-portrait-93-world")),("portrait",WORK)):
         names=list(COLORS)+["Ola_Pitchback"]
         placed=[trimesh.load_mesh((BASE_WORK if n=="Ola_Pitchback" else folder)/(n+".stl")) for n in names]
         mass=np.array([m.volume*.00127 for m in placed])
@@ -57,18 +57,19 @@ def bind():
         "dry_fit":"Flexible free length between the moving saddle and fixed electronics needs an unpowered bend/slack check.",
     }
     checks={"native_sha256":sha,"source_sha256":native["source_sha256"],"static":still,
-            "motion":motion,"pitch_group_mass":masses,"physical_pass":False}
+            "motion":motion,"pitch_group_mass":masses,"frontal_projection":read(WORK/"front-geometry.json"),
+            "physical_pass":False}
     out=HERE/"head-delta-checks.json"
-    out.write_text(json.dumps(checks,indent=2)+"\n",encoding="utf-8")
+    out.write_text(json.dumps(checks,indent=2)+"\n",encoding="utf-8",newline="\n")
     images=[*sorted((HERE/"views").glob("*.png")),*sorted((HERE/"comparison").glob("*.png"))]
     assert len(list((HERE/"views").glob("*.png")))==8
-    for n in ("porownanie-twarzy","osiem-ujec","przekroj-optyki","przekroje-ucha","przod","profil","skos"):
+    for n in ("porownanie-twarzy","osiem-ujec","przekroj-optyki","przekroje-ucha","obrysy-uszu","przod","profil","skos"):
         assert (HERE/"comparison"/(n+".png")).is_file(),n
     native.update(scene=scene,
                   image_sha256={p.relative_to(HERE).as_posix():filesystem_sha(p) for p in images},
                   indexed_prints_sha256=filesystem_sha(HERE/"head-print-index.json"),
                   localized_verification_sha256=filesystem_sha(out))
-    receipt_path.write_text(json.dumps(native,indent=2)+"\n",encoding="utf-8")
+    receipt_path.write_text(json.dumps(native,indent=2)+"\n",encoding="utf-8",newline="\n")
     print(sha,scene["physical_objects_rendered"],len(images),masses,flush=True)
 
 if __name__=="__main__":

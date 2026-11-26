@@ -1,4 +1,4 @@
-"""Export six revised STLs and link the inherited parts to the pinned set."""
+"""Export the revised STLs and link the inherited parts to the pinned set."""
 import json
 from pathlib import PurePosixPath
 
@@ -23,6 +23,8 @@ def publish():
     prior_rows={p["native_name"]:p for p in json.loads(previous.read_text(encoding="utf-8"))["parts"]}
     last=WORK.with_name("ola-portrait-7f4853ef")/"head-print-index.json"
     last_rows={p["native_name"]:p for p in json.loads(last.read_text(encoding="utf-8"))["parts"]}
+    previous_revision=WORK.with_name("ola-portrait-93c5875b")/"head-print-index.json"
+    previous_geometry={p["native_name"]:p["sha256"] for p in json.loads(previous_revision.read_text(encoding="utf-8"))["parts"]}
     filaments={
         "Ola_Cranium":"matowy ciemny grafit neutralny",
         "Ola_Nose":"ciemny brąz z odcieniem brązu metalicznego",
@@ -47,6 +49,7 @@ def publish():
         row["geometry_vs_c07941ad"]="identical" if row["sha256"]==prev["sha256"] else "updated"
         row["preview_palette_vs_c07941ad"]="identical" if row.get("preview_rgb")==prev.get("preview_rgb") else "updated"
         row["geometry_vs_7f4853ef"]="identical" if row["sha256"]==last_rows[name]["sha256"] else "updated"
+        row["geometry_vs_93c5875b"]="identical" if row["sha256"]==previous_geometry[name] else "updated"
         assert filesystem_sha(HERE/row["filename"])==row["sha256"]
         assert max(row["envelope_with_allowance_mm"])<256.
         parts.append(row)
@@ -55,7 +58,7 @@ def publish():
     result={"native_sha256":native["sha256"],"source_sha256":native["source_sha256"],
             "parts":parts,"retained_prints":retained,"replacement_count":len(changed),
             "physical_pass":False}
-    (HERE/"head-print-index.json").write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    (HERE/"head-print-index.json").write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf-8",newline="\n")
 
 if __name__=="__main__":
     publish()

@@ -1,7 +1,8 @@
-"""Replace only the six changed face meshes in the pinned FreeCAD archive."""
+"""Replace only the changed face meshes in the pinned FreeCAD archive."""
 from copy import deepcopy
 from hashlib import sha256
 import json
+from os import environ
 from pathlib import Path
 from tempfile import gettempdir
 from xml.etree import ElementTree as ET
@@ -12,7 +13,7 @@ import Mesh
 
 HERE=Path(__file__).resolve().parent
 BASE=HERE.with_name("ola-head")
-WORK=Path(gettempdir())/"robot-cat-ola-portrait"
+WORK=Path(gettempdir())/environ.get("OLA_PORTRAIT_WORK","robot-cat-ola-portrait")
 SOURCE=BASE/"whole-cat26-ola-head.FCStd"
 PIN="d12b930e5cc0b1aff213a738f54ddfcd28bf09d6fdf8236f7581f706601b77bf"
 TARGET=HERE/"whole-cat26-ola-head-portrait.FCStd"
@@ -113,7 +114,7 @@ def save():
     for path,staged in repaired.items():
         staged.replace(path)
     parts_path.write_text(json.dumps(parts,indent=2)+"\n")
-    (HERE/"native-head-readback.json").write_text(json.dumps(summary,indent=2)+"\n")
+    (HERE/"native-head-readback.json").write_text(json.dumps(summary,indent=2)+"\n",encoding="utf-8",newline="\n")
     print(summary["sha256"],summary["objects"],len(held),flush=True)
 
 def reopen_scene():
@@ -121,8 +122,8 @@ def reopen_scene():
 
     current=json.loads((HERE/"native-head-readback.json").read_text())
     assert current["sha256"]==digest(TARGET)
-    previous=WORK.with_name("ola-portrait-c079-world")
-    previous_model=WORK.with_name("ola-portrait-c07941ad")/TARGET.name
+    previous=WORK.with_name("ola-portrait-93-world")
+    previous_model=WORK.with_name("ola-portrait-93c5875b")/TARGET.name
     prior=json.loads((previous/"native-final-scene-receipt.json").read_text())
     assert prior["native_sha256"]==digest(previous_model)
     document=App.openDocument(str(TARGET))

@@ -57,13 +57,13 @@ def optical_and_hardware(new):
                          for dx in (0.,.4,1.,3.,6.,10.,20.,40.)]
     ear_install={}
     for n in ("Ola_Ear_Inlay_L","Ola_Ear_Inlay_R"):
-        ear_install[n]=[describe(new[n].translate((dx,0,0)),crown) for dx in (-10.,-4.,-1.,-.3,0.)]
+        ear_install[n]=[describe(new[n].translate((dx,0,0)),crown) for dx in (-25.,-15.,-10.,-8.,-5.,-4.,-3.,-2.,-1.,-.5,0.)]
     return dict(optics=optics,actual_contacts=contacts,print_pairs=pairs,
                 front_insertion=inserts,carrier_and_device_insertion=slide,
                 ear_inlay_insertion=ear_install,bolt_bearing=mount)
 
 def motion(new):
-    previous=WORK.with_name("ola-portrait-7f-world")
+    previous=WORK.with_name("ola-portrait-93-world")
     old_parts=mf.Manifold.batch_boolean(
         [to_mf(load_mesh(previous,n)) for n in new],mf.OpType.Add)
     total=mf.Manifold.batch_boolean(list(new.values()),mf.OpType.Add)
@@ -95,7 +95,7 @@ def motion(new):
         from head_checks import moved
         routes[f"pitch_factory_lead_yaw_{y}_{p}"]=contact(changed,moved(factory_mesh,y,0))
     return dict(added_volume_mm3=round(added.volume(),3),swept_clearance=results,
-                cable_witnesses=routes,geometry_delta_source="7f4853ef")
+                cable_witnesses=routes,geometry_delta_source="93c5875b")
 
 def run(do_motion):
     geometry={name:load(name) for name in COLORS}
