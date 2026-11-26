@@ -142,7 +142,7 @@ def frontal_ear_metrics(target):
     (WORK/"front-geometry.json").write_text(json.dumps(report,indent=2)+"\n")
     print("frontal ears",report,flush=True)
 
-def comparison(target,old):
+def comparison(target,old,prior_label="93c5875b"):
     ref=Image.open(gallery.REFERENCE).convert("RGB")
     front=Image.open(gallery.REFERENCE.with_name("approved-head-front-2026-11-26.jpg")).convert("RGB")
     landmarks=[json.loads((p/"eye-landmarks.json").read_text()) for p in (old,target)]
@@ -152,7 +152,7 @@ def comparison(target,old):
     for row,pose in enumerate(("skos","przod","profil")):
         items=[
             ((ref,front,None)[row],("Wzór Oli · 3/4","Zatwierdzony wzór · przód","Profil CAD")[row]),
-            (Image.open(old/(pose+".png")),"93c5875b"),
+            (Image.open(old/(pose+".png")),prior_label),
             (Image.open(target/(pose+".png")),"Poprawiona geometria"),
         ]
         for column,(image,label) in enumerate(items):

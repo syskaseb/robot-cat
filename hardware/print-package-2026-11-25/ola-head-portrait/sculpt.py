@@ -2,6 +2,7 @@
 from os import environ
 from pathlib import Path
 from tempfile import gettempdir
+from functools import partial
 import sys
 
 import numpy as np
@@ -100,12 +101,14 @@ def ear_well(y,z):
     profile,lip,floor,_=ear_profile(y,z)
     return profile-.18,floor,lip
 
-def head_volume(x, y, z):
+def head_volume(x, y, z, *, rounded_muzzle=False, soft_inner_brow=False):
     u = abs(y)
     anterior = smooth((-x-169.)/55.)
     # One sweep from a rounded frontal dome to the broad lower orbit.
     forehead = 2.4*np.exp(-((u-37.)/51.)**2-((z-179.)/31.)**2)
     cheek = 7.9*np.exp(-((u-43.)/31.)**2-((z-119.)/34.)**2)
+    if rounded_muzzle:
+        cheek += 2.05*np.exp(-((u-43.)/17.3)**2-((z-(114.+.115*(u-39.)))/10.5)**2)
     width = 9.+17.*smooth((z-117.)/72.)
     bridge = (6.+5.*np.exp(-((z-127.)/19.)**2))*np.exp(-(u/width)**2-((z-149.)/46.)**2)
     # A raised central frontal mantle fades into two shallow temporal
@@ -120,6 +123,8 @@ def head_volume(x, y, z):
     forehead_line=16.8+.128*rise+.00042*rise**2
     panel_transition=.80*np.exp(-((u-forehead_line)/1.40)**2)
     panel_transition*=smooth((z-143.)/8.)*(1.-smooth((z-205.)/9.))
+    if soft_inner_brow:
+        panel_transition *= smooth((z - 159.) / 18.)
     cheek_line=153.4+.46*(u-59.)+.004*(u-59.)**2
     temple_transition=.64*np.exp(-((z-cheek_line)/1.39)**2)
     temple_transition*=smooth((u-55.)/6.)*smooth((86.-u)/7.)
@@ -128,17 +133,26 @@ def head_volume(x, y, z):
     dome = ellipse(x+anterior*(forehead+cheek+bridge+central_mantle-panel_transition-temple_transition), y, z-crown_lift,
                    (-177., 0., 147.3), (58.7, 80.1, 64.))
     jaw = ellipse(x, y, z, (-199., 0., 106.), (40.5, 58., 22.))
-    chin = ellipse(x, y, z, (-221.1, 0., 95.3), (22.7, 33.1, 11.2))
-    lower = blend(blend(dome, jaw, 8.8), chin, 6.0)
-    # Two round whisker pads meet along the short vertical valley
-    # under the nose. Their lower outline comes from the solid lobes.
-    pads=[]
-    for side in (-1.,1.):
-        lateral=side*y
-        pads.append(ellipse(x-.105*(lateral-21.),y,z,
-                            (-232.5,side*21.65,104.3),(16.35,22.2,16.4)))
-    muzzle=blend(pads[0],pads[1],.82)
-    lower=blend(lower,muzzle,3.8)
+    if rounded_muzzle:
+        # Recess a shared rounded chin while the two shorter pads turn
+        # back into it on their own lower arcs.
+        chin = ellipse(x, y, z, (-213.8, 0., 95.4), (22.5, 34.9, 13.4))
+        lower = blend(blend(dome, jaw, 8.8), chin, 8.2)
+        pads = [
+            ellipse(x-.082*(side*y-21.)+.130*(z-104.0), y+.090*side*(z-104.0), z,
+                    (-231.95,side*22.05,103.65), (15.55,22.35,16.75))
+            for side in (-1.,1.)
+        ]
+        lower = blend(lower, blend(pads[0],pads[1],.95), 2.75)
+    else:
+        chin = ellipse(x, y, z, (-221.1, 0., 95.3), (22.7, 33.1, 11.2))
+        lower = blend(blend(dome, jaw, 8.8), chin, 6.0)
+        pads = [
+            ellipse(x-.105*(side*y-21.), y, z,
+                    (-232.5,side*21.65,104.3), (16.35,22.2,16.4))
+            for side in (-1.,1.)
+        ]
+        lower = blend(lower, blend(pads[0],pads[1],.82), 3.8)
     # Convex sections share one slope down the centerline. The bridge
     # withdraws fully inside the forehead and nose saddle at its ends.
     descent=np.clip((z-118.)/48.,0.,1.)
@@ -161,8 +175,8 @@ def head_volume(x, y, z):
 def ear_root_radius(z):
     return 4.7+2.25*smooth((200.-z)/19.)
 
-def outline(x, y, z):
-    return blend(head_volume(x, y, z), ear_geometry(x, y, z), ear_root_radius(z))
+def outline(x, y, z, *, face_volume=head_volume):
+    return blend(face_volume(x, y, z), ear_geometry(x, y, z), ear_root_radius(z))
 
 def opening(x, y, z, f):
     u = np.sign(f[2])*(y-f[2])
@@ -184,7 +198,7 @@ def field_blend(x, y, z, f):
     rounded = -blend(-dh,-dv,3.0)-.75
     return np.maximum(rounded,x-(f[1]+.21))
 
-def shell(x, y, z):
+def shell(x, y, z, *, face_volume=head_volume, soft_inner_brow=False):
     section=ear_profile(y,z)
     contour,lip,floor,_=section
     temple_entry=2.45+3.5*smooth((200.-z)/21.)*smooth((abs(y)-55.)/18.)
@@ -196,10 +210,21 @@ def shell(x, y, z):
     insertion=-blend(-(contour+.10),floor-x,.70)
     pocket=np.minimum(pocket,insertion)
     ear=ear_geometry(x,y,z,section)
-    face=difference(blend(head_volume(x,y,z),ear,ear_root_radius(z)),pocket,.76)
+    face=difference(blend(face_volume(x,y,z),ear,ear_root_radius(z)),pocket,.76)
     for eye in EYES:
-        face = difference(face, opening(x, y, z, eye), 3.32)
-        face = difference(face, field_blend(x,y,z,eye), 2.9)
+        socket = opening(x, y, z, eye)
+        field = field_blend(x, y, z, eye)
+        standard = difference(difference(face, socket, 3.32), field, 2.9)
+        if soft_inner_brow:
+            # Join both tools into one broad fillet at the inner upper
+            # orbit. The separate assembly trims still define the seat.
+            u = abs(y)
+            change = smooth((z - 148.) / 11.) * (1. - smooth((z - 171.) / 14.))
+            change = change * smooth((u - 4.5) / 8.) * (1. - smooth((u - 24.) / 10.))
+            change = change * smooth((-x - 218.) / 12.)
+            broad = difference(face, blend(socket, field, 4.4), 6.65)
+            standard = standard + change * (broad - standard)
+        face = standard
     # The continuous orbit wall thickens near the dark cup's register.
     thick = 2.86 + 1.6*np.exp(-((abs(y)-40.)/31.)**2-((z-142.)/30.)**2)
     wall = np.maximum(face, -(face+thick))
@@ -228,10 +253,14 @@ def nose_field(x,y,z):
     front=-blend(-front,-clearance,2.1)
     return -blend(-triangle, -np.maximum(front-x, x+244.0), 1.75)
 
-def make_sculpt():
+def make_mask_fields(face_volume=head_volume, *, soft_inner_brow=False):
     WORK.mkdir(exist_ok=True)
-    mesh_sdf(RANGES, shell, .64).export(WORK/"Cranium-sculpt.stl")
-    mesh_sdf(((-263., -113.), *RANGES[1:]), outline, .88).export(WORK/"Cranium-outer.stl")
+    surface = partial(shell, face_volume=face_volume, soft_inner_brow=soft_inner_brow)
+    mesh_sdf(RANGES, surface, .64).export(WORK/"Cranium-sculpt.stl")
+    mesh_sdf(((-263., -113.), *RANGES[1:]), partial(outline,face_volume=face_volume), .88).export(WORK/"Cranium-outer.stl")
+
+def make_sculpt():
+    make_mask_fields()
     mesh_sdf(((-257., -240.), (-16., 16.), (104., 126.)), nose_field, .28).export(WORK/"Nose-sculpt.stl")
     for sign, tag in ((1, "L"), (-1, "R")):
         def inlay(x, y, z):

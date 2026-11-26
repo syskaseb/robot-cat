@@ -117,13 +117,15 @@ def save():
     (HERE/"native-head-readback.json").write_text(json.dumps(summary,indent=2)+"\n",encoding="utf-8",newline="\n")
     print(summary["sha256"],summary["objects"],len(held),flush=True)
 
-def reopen_scene():
+def reopen_scene(previous=None, previous_model=None):
     import numpy as np
 
     current=json.loads((HERE/"native-head-readback.json").read_text())
     assert current["sha256"]==digest(TARGET)
-    previous=WORK.with_name("ola-portrait-93-world")
-    previous_model=WORK.with_name("ola-portrait-93c5875b")/TARGET.name
+    if previous is None:
+        previous=WORK.with_name("ola-portrait-93-world")
+    if previous_model is None:
+        previous_model=WORK.with_name("ola-portrait-93c5875b")/TARGET.name
     prior=json.loads((previous/"native-final-scene-receipt.json").read_text())
     assert prior["native_sha256"]==digest(previous_model)
     document=App.openDocument(str(TARGET))
