@@ -1,6 +1,6 @@
 {
-  "native_sha256": "bb9ca88d7f8976336393e2b197d319ec3c8a78ae0e00be27fa6a79584be530e9",
-  "source_sha256": "380d3a3d85ff6df0f175d7a260d3a1d09612c0798c1d54de1176143a519c92aa",
+  "native_sha256": "69760b430650be3a06ec65b2e21c484c066bcbb49c99a51bce1e6ed6ad76ee6a",
+  "source_sha256": "bb9ca88d7f8976336393e2b197d319ec3c8a78ae0e00be27fa6a79584be530e9",
   "static_muzzle": {
     "optics_0_12mm_reference_margin": {
       "Cam": {
@@ -178,27 +178,28 @@
     }
   },
   "motion_and_wall_muzzle": {
-    "world_sha256": "0a177ad532a9c88b1f2714d6ca4b03cc5d9791677e20e368dc2ea1dbed622c96",
-    "prior_world_sha256": "391b8d2f0075d85fb4f3f9bcbb2a59281997ba869bc523386e38b817e9b4b747",
-    "nose_world_sha256": "f085a5a2b9e84080f04e57f76d269f964a2bee5a7ef616091e92a5632e84c82e",
+    "world_sha256": "44e0885d1172c551110b89664478bd14adafde8840d8d9d145b56e22d02ec7ea",
+    "prior_world_sha256": "0a177ad532a9c88b1f2714d6ca4b03cc5d9791677e20e368dc2ea1dbed622c96",
+    "nose_world_sha256": "d98225d40ec07669b584e3d7e984ee5c1e3e1bc06c632c010161b2b96cebaadc",
+    "prior_nose_world_sha256": "f085a5a2b9e84080f04e57f76d269f964a2bee5a7ef616091e92a5632e84c82e",
     "difference": {
-      "addition_mm3": 4806.6127,
-      "removed_mm3": 5894.6557,
+      "addition_mm3": 7214.9877,
+      "removed_mm3": 8375.6609,
       "added_bounds_mm": [
-        -246.07278442382812,
-        -62.91999816894531,
-        83.2018051147461,
-        -199.0,
+        -250.39573669433594,
+        -61.89915466308594,
+        83.08615112304688,
+        -199.63999938964844,
         67.25054168701172,
-        188.27999877929688
+        158.83558654785156
       ],
       "removed_bounds_mm": [
-        -248.9463653564453,
-        -63.46952819824219,
-        83.24694061279297,
-        -198.36000061035156,
+        -250.39573669433594,
+        -61.89915466308594,
+        83.20564516652209,
+        -199.63999938964844,
         67.25054168701172,
-        188.27999877929688
+        158.83558654785156
       ]
     },
     "motion": {
@@ -207,10 +208,10 @@
           "poses": 127,
           "smallest_sample_mm": 8.0,
           "at_yaw_pitch": null,
-          "all_pose_lower_bound_mm": 0.8695,
+          "all_pose_lower_bound_mm": 1.0264,
           "radius_bounds_mm": [
-            134.561,
-            96.139
+            136.388,
+            91.627
           ],
           "contact": [],
           "uncertified": [],
@@ -220,10 +221,10 @@
           "poses": 127,
           "smallest_sample_mm": 8.0,
           "at_yaw_pitch": null,
-          "all_pose_lower_bound_mm": 0.8695,
+          "all_pose_lower_bound_mm": 1.0264,
           "radius_bounds_mm": [
-            134.561,
-            96.139
+            136.388,
+            91.627
           ],
           "contact": [],
           "uncertified": [],
@@ -233,10 +234,10 @@
           "poses": 127,
           "smallest_sample_mm": 8.0,
           "at_yaw_pitch": null,
-          "all_pose_lower_bound_mm": 0.8695,
+          "all_pose_lower_bound_mm": 1.0264,
           "radius_bounds_mm": [
-            134.561,
-            96.139
+            136.388,
+            91.627
           ],
           "contact": [],
           "uncertified": [],
@@ -244,25 +245,25 @@
         },
         "yaw_cover": {
           "method": "disjoint swept bounds",
-          "all_pose_lower_bound_mm": 19.4206,
+          "all_pose_lower_bound_mm": 20.848,
           "contact": [],
           "uncertified": []
         },
         "yaw_saddle": {
           "method": "disjoint swept bounds",
-          "all_pose_lower_bound_mm": 10.232,
+          "all_pose_lower_bound_mm": 11.6594,
           "contact": [],
           "uncertified": []
         },
         "pitch_motor": {
           "method": "disjoint swept bounds",
-          "all_pose_lower_bound_mm": 17.2206,
+          "all_pose_lower_bound_mm": 18.648,
           "contact": [],
           "uncertified": []
         },
         "fixed_near_saddle_lead": {
           "method": "disjoint swept bounds",
-          "all_pose_lower_bound_mm": 21.2409,
+          "all_pose_lower_bound_mm": 22.6683,
           "contact": [],
           "uncertified": []
         }
@@ -274,11 +275,11 @@
         },
         "CSI_park_0_0": {
           "surface_pairs": 0,
-          "aabb_clearance_mm": 70.1
+          "aabb_clearance_mm": 70.74
         },
         "pitch_lead_0_0": {
           "surface_pairs": 0,
-          "aabb_clearance_mm": 38.0203
+          "aabb_clearance_mm": 38.6603
         },
         "CSI_move_-20_-10": {
           "aabb_gap_mm": 0.0,
@@ -286,7 +287,7 @@
         },
         "CSI_park_-20_-10": {
           "surface_pairs": 0,
-          "aabb_clearance_mm": 44.7443
+          "aabb_clearance_mm": 44.8303
         },
         "pitch_lead_-20_-10": {
           "aabb_gap_mm": 0.0,
@@ -298,7 +299,7 @@
         },
         "CSI_park_-20_10": {
           "surface_pairs": 0,
-          "aabb_clearance_mm": 48.0617
+          "aabb_clearance_mm": 49.599
         },
         "pitch_lead_-20_10": {
           "aabb_gap_mm": 0.0,
@@ -310,11 +311,11 @@
         },
         "CSI_park_20_-10": {
           "surface_pairs": 0,
-          "aabb_clearance_mm": 45.151
+          "aabb_clearance_mm": 45.4748
         },
         "pitch_lead_20_-10": {
           "surface_pairs": 0,
-          "aabb_clearance_mm": 29.9208
+          "aabb_clearance_mm": 30.2445
         },
         "CSI_move_20_10": {
           "aabb_gap_mm": 0.0,
@@ -322,555 +323,436 @@
         },
         "CSI_park_20_10": {
           "surface_pairs": 0,
-          "aabb_clearance_mm": 48.0488
+          "aabb_clearance_mm": 48.6364
         },
         "pitch_lead_20_10": {
           "surface_pairs": 0,
-          "aabb_clearance_mm": 32.8185
+          "aabb_clearance_mm": 33.4062
         }
       }
     },
     "wall": {
-      "muzzle_and_chin": {
-        "common_samples": 43,
-        "prior_minimum_mm": 2.983,
-        "new_minimum_mm": 2.863,
+      "under_the_pads": {
+        "grid_count": 66,
+        "comparable_rays": 54,
+        "prior_mm": 1.2542710948605078,
+        "new_mm": 1.2542710948605078,
         "samples": [
           {
-            "Y_mm": -25.0,
-            "Z_mm": 92.0,
-            "prior_mm": 3.033,
-            "new_mm": 2.879
+            "Y_mm": -32.0,
+            "Z_mm": 86.0,
+            "prior_mm": 1.254,
+            "new_mm": 1.254
           },
           {
-            "Y_mm": -25.0,
-            "Z_mm": 96.0,
-            "prior_mm": 2.986,
-            "new_mm": 2.876
+            "Y_mm": -32.0,
+            "Z_mm": 90.0,
+            "prior_mm": 3.142,
+            "new_mm": 4.172
           },
           {
-            "Y_mm": -25.0,
-            "Z_mm": 100.0,
-            "prior_mm": 3.013,
-            "new_mm": 2.956
-          },
-          {
-            "Y_mm": -25.0,
-            "Z_mm": 104.0,
+            "Y_mm": -32.0,
+            "Z_mm": 98.0,
             "prior_mm": 3.076,
-            "new_mm": 3.086
+            "new_mm": 3.567
+          },
+          {
+            "Y_mm": -32.0,
+            "Z_mm": 102.0,
+            "prior_mm": 3.18,
+            "new_mm": 3.547
+          },
+          {
+            "Y_mm": -32.0,
+            "Z_mm": 104.0,
+            "prior_mm": 3.255,
+            "new_mm": 3.541
           },
           {
             "Y_mm": -25.0,
-            "Z_mm": 108.0,
-            "prior_mm": 3.153,
-            "new_mm": 3.26
+            "Z_mm": 90.0,
+            "prior_mm": 2.918,
+            "new_mm": 3.266
+          },
+          {
+            "Y_mm": -25.0,
+            "Z_mm": 94.0,
+            "prior_mm": 2.865,
+            "new_mm": 3.04
+          },
+          {
+            "Y_mm": -25.0,
+            "Z_mm": 98.0,
+            "prior_mm": 2.918,
+            "new_mm": 3.097
+          },
+          {
+            "Y_mm": -25.0,
+            "Z_mm": 102.0,
+            "prior_mm": 3.019,
+            "new_mm": 3.164
+          },
+          {
+            "Y_mm": -25.0,
+            "Z_mm": 104.0,
+            "prior_mm": 3.086,
+            "new_mm": 3.219
           },
           {
             "Y_mm": -20.0,
-            "Z_mm": 92.0,
-            "prior_mm": 3.19,
-            "new_mm": 2.863
+            "Z_mm": 90.0,
+            "prior_mm": 2.893,
+            "new_mm": 3.01
           },
           {
             "Y_mm": -20.0,
-            "Z_mm": 96.0,
-            "prior_mm": 3.047,
-            "new_mm": 2.877
+            "Z_mm": 98.0,
+            "prior_mm": 2.901,
+            "new_mm": 3.012
           },
           {
             "Y_mm": -20.0,
-            "Z_mm": 100.0,
-            "prior_mm": 3.026,
-            "new_mm": 2.951
+            "Z_mm": 102.0,
+            "prior_mm": 3.005,
+            "new_mm": 3.106
           },
           {
             "Y_mm": -20.0,
             "Z_mm": 104.0,
-            "prior_mm": 3.082,
-            "new_mm": 3.08
-          },
-          {
-            "Y_mm": -20.0,
-            "Z_mm": 108.0,
-            "prior_mm": 3.154,
-            "new_mm": 3.249
+            "prior_mm": 3.08,
+            "new_mm": 3.166
           },
           {
             "Y_mm": -14.0,
-            "Z_mm": 92.0,
-            "prior_mm": 3.695,
-            "new_mm": 3.045
+            "Z_mm": 86.0,
+            "prior_mm": 3.873,
+            "new_mm": 2.667
           },
           {
             "Y_mm": -14.0,
-            "Z_mm": 96.0,
-            "prior_mm": 3.421,
-            "new_mm": 3.0
+            "Z_mm": 90.0,
+            "prior_mm": 3.262,
+            "new_mm": 2.764
           },
           {
             "Y_mm": -14.0,
-            "Z_mm": 100.0,
-            "prior_mm": 3.205,
-            "new_mm": 3.065
+            "Z_mm": 98.0,
+            "prior_mm": 3.02,
+            "new_mm": 2.994
+          },
+          {
+            "Y_mm": -14.0,
+            "Z_mm": 102.0,
+            "prior_mm": 3.122,
+            "new_mm": 3.184
           },
           {
             "Y_mm": -14.0,
             "Z_mm": 104.0,
             "prior_mm": 3.195,
-            "new_mm": 3.195
-          },
-          {
-            "Y_mm": -14.0,
-            "Z_mm": 108.0,
-            "prior_mm": 3.249,
-            "new_mm": 3.368
+            "new_mm": 3.26
           },
           {
             "Y_mm": -8.0,
-            "Z_mm": 88.0,
-            "prior_mm": 4.218,
-            "new_mm": 4.101
+            "Z_mm": 86.0,
+            "prior_mm": 3.693,
+            "new_mm": 2.587
           },
           {
             "Y_mm": -8.0,
-            "Z_mm": 92.0,
-            "prior_mm": 4.874,
-            "new_mm": 4.259
+            "Z_mm": 90.0,
+            "prior_mm": 4.505,
+            "new_mm": 2.672
           },
           {
             "Y_mm": -8.0,
-            "Z_mm": 96.0,
-            "prior_mm": 4.476,
-            "new_mm": 3.613
+            "Z_mm": 94.0,
+            "prior_mm": 3.901,
+            "new_mm": 3.72
           },
           {
             "Y_mm": -8.0,
-            "Z_mm": 100.0,
-            "prior_mm": 3.892,
-            "new_mm": 3.422
+            "Z_mm": 98.0,
+            "prior_mm": 3.459,
+            "new_mm": 2.959
+          },
+          {
+            "Y_mm": -8.0,
+            "Z_mm": 102.0,
+            "prior_mm": 3.431,
+            "new_mm": 3.425
           },
           {
             "Y_mm": -8.0,
             "Z_mm": 104.0,
-            "prior_mm": 3.562,
-            "new_mm": 3.484
+            "prior_mm": 3.484,
+            "new_mm": 3.58
           },
           {
-            "Y_mm": -8.0,
-            "Z_mm": 108.0,
-            "prior_mm": 3.503,
-            "new_mm": 3.681
+            "Y_mm": 0.0,
+            "Z_mm": 86.0,
+            "prior_mm": 3.894,
+            "new_mm": 2.694
+          },
+          {
+            "Y_mm": 0.0,
+            "Z_mm": 102.0,
+            "prior_mm": 7.875,
+            "new_mm": 9.232
           },
           {
             "Y_mm": 0.0,
             "Z_mm": 104.0,
             "prior_mm": 7.401,
-            "new_mm": 7.401
+            "new_mm": 7.639
           },
           {
             "Y_mm": 8.0,
-            "Z_mm": 88.0,
-            "prior_mm": 4.237,
-            "new_mm": 4.09
+            "Z_mm": 86.0,
+            "prior_mm": 3.695,
+            "new_mm": 2.598
           },
           {
             "Y_mm": 8.0,
-            "Z_mm": 92.0,
-            "prior_mm": 4.88,
-            "new_mm": 4.298
+            "Z_mm": 90.0,
+            "prior_mm": 4.534,
+            "new_mm": 2.675
           },
           {
             "Y_mm": 8.0,
-            "Z_mm": 96.0,
-            "prior_mm": 4.456,
-            "new_mm": 3.61
+            "Z_mm": 94.0,
+            "prior_mm": 3.896,
+            "new_mm": 3.729
           },
           {
             "Y_mm": 8.0,
-            "Z_mm": 100.0,
-            "prior_mm": 3.887,
-            "new_mm": 3.398
+            "Z_mm": 98.0,
+            "prior_mm": 3.454,
+            "new_mm": 2.962
+          },
+          {
+            "Y_mm": 8.0,
+            "Z_mm": 102.0,
+            "prior_mm": 3.431,
+            "new_mm": 3.418
           },
           {
             "Y_mm": 8.0,
             "Z_mm": 104.0,
-            "prior_mm": 3.56,
-            "new_mm": 3.492
-          },
-          {
-            "Y_mm": 8.0,
-            "Z_mm": 108.0,
-            "prior_mm": 3.504,
-            "new_mm": 3.677
+            "prior_mm": 3.492,
+            "new_mm": 3.572
           },
           {
             "Y_mm": 14.0,
-            "Z_mm": 92.0,
-            "prior_mm": 3.707,
-            "new_mm": 3.042
+            "Z_mm": 86.0,
+            "prior_mm": 3.841,
+            "new_mm": 2.664
           },
           {
             "Y_mm": 14.0,
-            "Z_mm": 96.0,
-            "prior_mm": 3.417,
-            "new_mm": 2.997
+            "Z_mm": 90.0,
+            "prior_mm": 3.272,
+            "new_mm": 2.782
           },
           {
             "Y_mm": 14.0,
-            "Z_mm": 100.0,
-            "prior_mm": 3.209,
-            "new_mm": 3.068
-          },
-          {
-            "Y_mm": 14.0,
-            "Z_mm": 104.0,
-            "prior_mm": 3.191,
-            "new_mm": 3.19
-          },
-          {
-            "Y_mm": 14.0,
-            "Z_mm": 108.0,
-            "prior_mm": 3.244,
-            "new_mm": 3.371
-          },
-          {
-            "Y_mm": 20.0,
-            "Z_mm": 92.0,
-            "prior_mm": 3.191,
-            "new_mm": 2.868
-          },
-          {
-            "Y_mm": 20.0,
-            "Z_mm": 96.0,
-            "prior_mm": 3.038,
-            "new_mm": 2.878
-          },
-          {
-            "Y_mm": 20.0,
-            "Z_mm": 100.0,
+            "Z_mm": 98.0,
             "prior_mm": 3.03,
-            "new_mm": 2.953
+            "new_mm": 2.993
+          },
+          {
+            "Y_mm": 14.0,
+            "Z_mm": 102.0,
+            "prior_mm": 3.122,
+            "new_mm": 3.182
+          },
+          {
+            "Y_mm": 14.0,
+            "Z_mm": 104.0,
+            "prior_mm": 3.19,
+            "new_mm": 3.254
           },
           {
             "Y_mm": 20.0,
+            "Z_mm": 90.0,
+            "prior_mm": 2.902,
+            "new_mm": 3.024
+          },
+          {
+            "Y_mm": 20.0,
+            "Z_mm": 98.0,
+            "prior_mm": 2.901,
+            "new_mm": 3.004
+          },
+          {
+            "Y_mm": 20.0,
+            "Z_mm": 102.0,
+            "prior_mm": 3.006,
+            "new_mm": 3.106
+          },
+          {
+            "Y_mm": 20.0,
+            "Z_mm": 104.0,
+            "prior_mm": 3.082,
+            "new_mm": 3.162
+          },
+          {
+            "Y_mm": 25.0,
+            "Z_mm": 90.0,
+            "prior_mm": 2.918,
+            "new_mm": 3.26
+          },
+          {
+            "Y_mm": 25.0,
+            "Z_mm": 94.0,
+            "prior_mm": 2.864,
+            "new_mm": 3.033
+          },
+          {
+            "Y_mm": 25.0,
+            "Z_mm": 98.0,
+            "prior_mm": 2.907,
+            "new_mm": 3.103
+          },
+          {
+            "Y_mm": 25.0,
+            "Z_mm": 102.0,
+            "prior_mm": 3.016,
+            "new_mm": 3.17
+          },
+          {
+            "Y_mm": 25.0,
             "Z_mm": 104.0,
             "prior_mm": 3.087,
-            "new_mm": 3.082
+            "new_mm": 3.216
           },
           {
-            "Y_mm": 20.0,
-            "Z_mm": 108.0,
-            "prior_mm": 3.152,
-            "new_mm": 3.255
+            "Y_mm": 32.0,
+            "Z_mm": 86.0,
+            "prior_mm": 1.254,
+            "new_mm": 1.254
           },
           {
-            "Y_mm": 25.0,
-            "Z_mm": 92.0,
-            "prior_mm": 3.051,
-            "new_mm": 2.878
+            "Y_mm": 32.0,
+            "Z_mm": 90.0,
+            "prior_mm": 3.151,
+            "new_mm": 4.091
           },
           {
-            "Y_mm": 25.0,
-            "Z_mm": 96.0,
-            "prior_mm": 2.983,
-            "new_mm": 2.88
+            "Y_mm": 32.0,
+            "Z_mm": 94.0,
+            "prior_mm": 3.05,
+            "new_mm": 3.648
           },
           {
-            "Y_mm": 25.0,
-            "Z_mm": 100.0,
-            "prior_mm": 3.019,
-            "new_mm": 2.956
+            "Y_mm": 32.0,
+            "Z_mm": 98.0,
+            "prior_mm": 3.078,
+            "new_mm": 3.561
           },
           {
-            "Y_mm": 25.0,
+            "Y_mm": 32.0,
+            "Z_mm": 102.0,
+            "prior_mm": 3.173,
+            "new_mm": 3.547
+          },
+          {
+            "Y_mm": 32.0,
             "Z_mm": 104.0,
-            "prior_mm": 3.075,
-            "new_mm": 3.087
+            "prior_mm": 3.251,
+            "new_mm": 3.543
+          }
+        ]
+      },
+      "near_the_old_peg": {
+        "grid_count": 28,
+        "comparable_rays": 14,
+        "prior_mm": 3.5485565664064187,
+        "new_mm": 3.6039454560113695,
+        "samples": [
+          {
+            "Y_mm": -8.0,
+            "Z_mm": 105.0,
+            "prior_mm": 3.55,
+            "new_mm": 3.611
           },
           {
-            "Y_mm": 25.0,
+            "Y_mm": -8.0,
             "Z_mm": 108.0,
-            "prior_mm": 3.154,
-            "new_mm": 3.272
-          }
-        ]
-      },
-      "under_eye_cheeks": {
-        "common_samples": 16,
-        "prior_minimum_mm": 3.331,
-        "new_minimum_mm": 3.5,
-        "samples": [
-          {
-            "Y_mm": -48.0,
-            "Z_mm": 109.0,
-            "prior_mm": 6.156,
-            "new_mm": 5.794
+            "prior_mm": 3.681,
+            "new_mm": 3.616
           },
           {
-            "Y_mm": -48.0,
-            "Z_mm": 113.0,
-            "prior_mm": 5.795,
-            "new_mm": 5.69
+            "Y_mm": -8.0,
+            "Z_mm": 111.0,
+            "prior_mm": 3.847,
+            "new_mm": 3.695
           },
           {
-            "Y_mm": -48.0,
-            "Z_mm": 117.0,
-            "prior_mm": 5.254,
-            "new_mm": 5.362
+            "Y_mm": -8.0,
+            "Z_mm": 114.0,
+            "prior_mm": 4.992,
+            "new_mm": 4.893
           },
           {
-            "Y_mm": -40.0,
-            "Z_mm": 109.0,
-            "prior_mm": 3.845,
-            "new_mm": 4.045
+            "Y_mm": -5.0,
+            "Z_mm": 105.0,
+            "prior_mm": 3.931,
+            "new_mm": 3.945
           },
           {
-            "Y_mm": -40.0,
-            "Z_mm": 117.0,
-            "prior_mm": 6.644,
-            "new_mm": 6.447
+            "Y_mm": -5.0,
+            "Z_mm": 108.0,
+            "prior_mm": 4.002,
+            "new_mm": 3.988
           },
           {
-            "Y_mm": -32.0,
-            "Z_mm": 109.0,
-            "prior_mm": 3.334,
-            "new_mm": 3.505
+            "Y_mm": -2.0,
+            "Z_mm": 105.0,
+            "prior_mm": 4.696,
+            "new_mm": 4.7
           },
           {
-            "Y_mm": -32.0,
-            "Z_mm": 113.0,
-            "prior_mm": 3.451,
-            "new_mm": 3.737
-          },
-          {
-            "Y_mm": -32.0,
-            "Z_mm": 117.0,
-            "prior_mm": 3.634,
-            "new_mm": 3.823
-          },
-          {
-            "Y_mm": 32.0,
-            "Z_mm": 109.0,
-            "prior_mm": 3.331,
-            "new_mm": 3.5
-          },
-          {
-            "Y_mm": 32.0,
-            "Z_mm": 113.0,
-            "prior_mm": 3.463,
-            "new_mm": 3.733
-          },
-          {
-            "Y_mm": 32.0,
-            "Z_mm": 117.0,
-            "prior_mm": 3.625,
-            "new_mm": 3.821
-          },
-          {
-            "Y_mm": 40.0,
-            "Z_mm": 109.0,
-            "prior_mm": 3.846,
-            "new_mm": 4.045
-          },
-          {
-            "Y_mm": 40.0,
-            "Z_mm": 117.0,
-            "prior_mm": 6.463,
-            "new_mm": 6.349
-          },
-          {
-            "Y_mm": 48.0,
-            "Z_mm": 109.0,
-            "prior_mm": 6.159,
-            "new_mm": 5.793
-          },
-          {
-            "Y_mm": 48.0,
-            "Z_mm": 113.0,
-            "prior_mm": 5.798,
-            "new_mm": 5.698
-          },
-          {
-            "Y_mm": 48.0,
-            "Z_mm": 117.0,
-            "prior_mm": 5.256,
-            "new_mm": 5.363
-          }
-        ]
-      },
-      "inner_upper_orbits": {
-        "common_samples": 28,
-        "prior_minimum_mm": 3.049,
-        "new_minimum_mm": 3.049,
-        "samples": [
-          {
-            "Y_mm": -26.0,
-            "Z_mm": 171.0,
-            "prior_mm": 3.375,
-            "new_mm": 3.905
-          },
-          {
-            "Y_mm": -26.0,
-            "Z_mm": 175.0,
-            "prior_mm": 3.237,
-            "new_mm": 3.243
-          },
-          {
-            "Y_mm": -22.0,
-            "Z_mm": 167.0,
-            "prior_mm": 4.647,
-            "new_mm": 4.899
-          },
-          {
-            "Y_mm": -22.0,
-            "Z_mm": 171.0,
-            "prior_mm": 3.521,
-            "new_mm": 4.081
-          },
-          {
-            "Y_mm": -22.0,
-            "Z_mm": 175.0,
-            "prior_mm": 3.339,
-            "new_mm": 3.357
-          },
-          {
-            "Y_mm": -18.0,
-            "Z_mm": 163.0,
-            "prior_mm": 3.684,
-            "new_mm": 4.715
-          },
-          {
-            "Y_mm": -18.0,
-            "Z_mm": 167.0,
-            "prior_mm": 3.214,
-            "new_mm": 3.998
-          },
-          {
-            "Y_mm": -18.0,
-            "Z_mm": 171.0,
-            "prior_mm": 3.185,
-            "new_mm": 3.319
-          },
-          {
-            "Y_mm": -18.0,
-            "Z_mm": 175.0,
-            "prior_mm": 3.122,
-            "new_mm": 3.125
-          },
-          {
-            "Y_mm": -14.0,
-            "Z_mm": 159.0,
-            "prior_mm": 4.124,
-            "new_mm": 4.56
-          },
-          {
-            "Y_mm": -14.0,
-            "Z_mm": 163.0,
-            "prior_mm": 3.345,
-            "new_mm": 4.044
-          },
-          {
-            "Y_mm": -14.0,
-            "Z_mm": 167.0,
-            "prior_mm": 3.204,
-            "new_mm": 3.53
-          },
-          {
-            "Y_mm": -14.0,
-            "Z_mm": 171.0,
-            "prior_mm": 3.133,
-            "new_mm": 3.142
-          },
-          {
-            "Y_mm": -14.0,
-            "Z_mm": 175.0,
-            "prior_mm": 3.049,
-            "new_mm": 3.049
-          },
-          {
-            "Y_mm": 14.0,
-            "Z_mm": 159.0,
-            "prior_mm": 3.876,
-            "new_mm": 4.117
-          },
-          {
-            "Y_mm": 14.0,
-            "Z_mm": 163.0,
-            "prior_mm": 4.177,
-            "new_mm": 4.369
-          },
-          {
-            "Y_mm": 14.0,
-            "Z_mm": 167.0,
-            "prior_mm": 3.265,
-            "new_mm": 3.958
-          },
-          {
-            "Y_mm": 14.0,
-            "Z_mm": 171.0,
-            "prior_mm": 3.13,
-            "new_mm": 3.215
-          },
-          {
-            "Y_mm": 14.0,
-            "Z_mm": 175.0,
-            "prior_mm": 3.06,
-            "new_mm": 3.058
-          },
-          {
-            "Y_mm": 18.0,
-            "Z_mm": 163.0,
-            "prior_mm": 4.634,
+            "Y_mm": 2.0,
+            "Z_mm": 105.0,
+            "prior_mm": 4.74,
             "new_mm": 4.75
           },
           {
-            "Y_mm": 18.0,
-            "Z_mm": 167.0,
-            "prior_mm": 3.223,
-            "new_mm": 4.162
+            "Y_mm": 5.0,
+            "Z_mm": 105.0,
+            "prior_mm": 3.934,
+            "new_mm": 3.96
           },
           {
-            "Y_mm": 18.0,
-            "Z_mm": 171.0,
-            "prior_mm": 3.18,
-            "new_mm": 3.39
+            "Y_mm": 5.0,
+            "Z_mm": 108.0,
+            "prior_mm": 3.998,
+            "new_mm": 3.991
           },
           {
-            "Y_mm": 18.0,
-            "Z_mm": 175.0,
-            "prior_mm": 3.122,
-            "new_mm": 3.124
+            "Y_mm": 8.0,
+            "Z_mm": 105.0,
+            "prior_mm": 3.549,
+            "new_mm": 3.604
           },
           {
-            "Y_mm": 22.0,
-            "Z_mm": 167.0,
-            "prior_mm": 4.721,
-            "new_mm": 4.871
+            "Y_mm": 8.0,
+            "Z_mm": 108.0,
+            "prior_mm": 3.677,
+            "new_mm": 3.627
           },
           {
-            "Y_mm": 22.0,
-            "Z_mm": 171.0,
-            "prior_mm": 3.545,
-            "new_mm": 4.276
+            "Y_mm": 8.0,
+            "Z_mm": 111.0,
+            "prior_mm": 3.845,
+            "new_mm": 3.687
           },
           {
-            "Y_mm": 22.0,
-            "Z_mm": 175.0,
-            "prior_mm": 3.338,
-            "new_mm": 3.338
-          },
-          {
-            "Y_mm": 26.0,
-            "Z_mm": 171.0,
-            "prior_mm": 3.364,
-            "new_mm": 3.909
-          },
-          {
-            "Y_mm": 26.0,
-            "Z_mm": 175.0,
-            "prior_mm": 3.24,
-            "new_mm": 3.245
+            "Y_mm": 8.0,
+            "Z_mm": 114.0,
+            "prior_mm": 5.274,
+            "new_mm": 5.184
           }
         ]
       }
@@ -878,34 +760,65 @@
   },
   "archive_changed_entries": [
     "Document.xml",
-    "Ola_Cranium_MeshKernel.bms"
+    "Ola_Cranium_MeshKernel.bms",
+    "Ola_Nose_MeshKernel1.bms"
   ],
-  "inherited_verification": "380d3a3d for the unchanged eye and ear assemblies, hardware and rear interfaces",
+  "inherited_verification": "bb9ca88d for the unchanged eye and ear assemblies, hardware and rear interfaces",
   "physical_pass": false,
   "region_audit": {
-    "baseline_native_sha256": "380d3a3d85ff6df0f175d7a260d3a1d09612c0798c1d54de1176143a519c92aa",
-    "world_sha256": {
-      "Ola_Cranium": "0a177ad532a9c88b1f2714d6ca4b03cc5d9791677e20e368dc2ea1dbed622c96"
+    "mask": {
+      "preservation_window_mm": [
+        -258.0,
+        -61.2,
+        77.0,
+        -201.0,
+        61.2,
+        120.25
+      ],
+      "added_outside_mm3": 3.254804355211434e-06,
+      "removed_outside_mm3": 6.245513573006268e-06,
+      "exterior_addition_mm3": 7214.986765029142,
+      "exterior_removal_mm3": 8369.99821952841
     },
-    "muzzle_and_chin_bounds_mm": [
-      -255.0,
-      -61.0,
-      79.0,
-      -203.0,
-      61.0,
-      120.0
-    ],
-    "inner_orbits_bounds_mm": [
-      -255.0,
-      -35.2,
-      147.5,
-      -216.5,
-      35.2,
-      186.5
-    ],
-    "exterior_of_edit_region": {
-      "addition_mm3": 0.00017968244590977573,
-      "removal_mm3": 0.00013319105139899672
+    "cap": {
+      "preservation_window_mm": [
+        -249.0,
+        -7.0,
+        116.6,
+        -242.0,
+        7.0,
+        123.6
+      ],
+      "added_outside_mm3": 0.00047214931321984236,
+      "removed_outside_mm3": 0.00035066619168120457,
+      "exterior_addition_mm3": 0.000887912086011686,
+      "exterior_removal_mm3": 5.662644702822872
+    },
+    "reproduction": {
+      "source_file": "muzzle_finish.py",
+      "source_sha256": "41a3ca6e79f3a707bb0b37f3cd2a5f4cb03df9c6a40b0c2c0ac6096b115b12bb",
+      "cranium_oriented_triangles_identical": 198380,
+      "nose_world_sha256_identical": "d98225d40ec07669b584e3d7e984ee5c1e3e1bc06c632c010161b2b96cebaadc"
+    }
+  },
+  "nose_exterior_sight_lines": {
+    "skos": {
+      "pixels_with_prior_nose": 258,
+      "new_mask_first": 0,
+      "missing_first_housing_contact": 0,
+      "largest_depth_retreat_mm": 1.979
+    },
+    "skos-przeciwny": {
+      "pixels_with_prior_nose": 378,
+      "new_mask_first": 0,
+      "missing_first_housing_contact": 0,
+      "largest_depth_retreat_mm": 1.999
+    },
+    "gora-pyszczka": {
+      "pixels_with_prior_nose": 335,
+      "new_mask_first": 0,
+      "missing_first_housing_contact": 0,
+      "largest_depth_retreat_mm": 1.374
     }
   }
 }
