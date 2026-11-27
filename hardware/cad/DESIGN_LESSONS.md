@@ -48,6 +48,22 @@ Celem pozostaje prosty, zamknięty WAVEGO-kot do złożenia przez dwie osoby.
   niezależnie kąt boków i szerokość przy czubku, a z ukosa obrys i osadzenie nasady.
   W próbie z 26.11 dopasowanie szerokości zwiększyło rozwarcie boków do 83° zamiast
   71–72° i wprowadziło załamanie pod skosem, więc pozostawiono spójniejszą bryłę.
+  W próbie `40e71c3b` podobny obrys nosa z przodu i w jednym skosie ukrył różnicę
+  głębokości stron około 7 mm (p95). W `7155dc58` pomiar odbitych pierwszych trafień
+  z przodu na 769 wspólnych promieniach dał p95 0,128 mm i maksimum 0,238 mm.
+  Cień na zdjęciu nie wyznacza głębokości. Dla części symetrycznej według wzoru,
+  gdy poprawa jednego skosu może ukryć asymetrię, przed wyborem porównaj oba rzeczywiste
+  profile lub wykonaj krótki pomiar lustrzany w zmienianej strefie.
+  [Odbiór iteracji 3 i zastosowanie w iteracji 4](../HOBBY_COMPLETION_PLAN.md).
+
+  Przy widocznym szwie sprawdź całe przejście obu rzeczywistych części z obu
+  stron i pełną drogę montażu przed wygładzaniem pojedynczego elementu. Po
+  wygładzeniu lica nosa w `10e8c089` pozostał uskok na styku z maską. Krótsze
+  wspólne przejście w `1478e6ed` zmniejszyło go w przekroju Z123,55–123,60
+  z 0,342 do 0,135 mm, a rozpiętość kątów stycznych z ok. 57° do 21°, zachowując
+  pełny wsuw z dolną granicą luzu 0,135 mm w CAD. Dłuższe zakrycie odsłoniło
+  punktowy prześwit w obu profilach i odpadło. Profile Oli bez zdjęcia bocznego
+  oceniamy jako rekonstrukcję. [Odbiór w karcie](../HOBBY_COMPLETION_PLAN.md).
 - **LL18-5 — master odpowiada za kierunek i uczciwy postęp.** Odbieraj rozwiązany
   problem całości, nie liczbę plików, testów, lokalnych STL czy pozytywny tekst.
   Gdy iteracja nie zmniejsza głównej blokady, zmień następne zadanie.

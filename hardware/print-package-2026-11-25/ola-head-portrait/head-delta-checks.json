@@ -1,6 +1,6 @@
 {
   "native_file": "whole-cat26-ola-head-portrait.FCStd",
-  "native_sha256": "01255fd7d8dbdcb2e9bb6a16c3a9de5e5191609487020428e1a1f7c6159c12a6",
+  "native_sha256": "1478e6ed7f2cf53d569755725d02c283f3ef28bb8c381c53987f2630edc14323",
   "motion_degrees": {
     "yaw": [
       -20,
@@ -12,19 +12,19 @@
     ]
   },
   "relative_evidence": {
-    "nose_trial": "evidence/styk-nosa.json",
-    "jaw_static": "evidence/nos-optyka-i-grubosc.json",
-    "jaw_motion": "evidence/ruch-zuchwy.json",
     "retained_ear_motion": "evidence/ruch-skorupy-i-uszu.json",
     "retained_inlay_installation": "evidence/montaz-uszu.json",
     "complete_camera_support": "evidence/montaz-nosnika-m2.json",
     "csi_300_existing_route": "evidence/csi-300-dziewiec-poz.json",
-    "round_camera_insert": "evidence/okragla-oprawa-kamery.json"
+    "round_camera_insert": "evidence/okragla-oprawa-kamery.json",
+    "local_muzzle_change": "evidence/pyszczek-27-kontrole.json",
+    "nose_and_face_sections": "evidence/pyszczek-27-przekroje.json"
   },
   "named_digital_bounds_mm": {
-    "minimum_retained_head_collar_separation": 0.08,
-    "new_jaw_positive_material_vs_collar": 1.369,
-    "new_local_solid_normal_ray_sample_min": 2.5081701240091268
+    "retained_head_collar_source_bound": 0.08,
+    "new_positive_delta_vs_motion_neighbors_lower_bound": 61.146358745831684,
+    "optical_camera_overlap_mm3": 0.0,
+    "optical_tof_overlap_mm3": 0.0
   },
   "csi_stock_total_mm": 300,
   "csi_end_debits_total_mm": 10.0,
@@ -38,5 +38,10 @@
     "Inspect visible upper mask–nose joint during dry fit."
   ],
   "physical_pass": false,
-  "actual_cam_insert_effect_only": true
+  "actual_cam_insert_effect_only": false,
+  "latest_base_sha256": "01255fd7d8dbdcb2e9bb6a16c3a9de5e5191609487020428e1a1f7c6159c12a6",
+  "required_changes": [
+    "Ola_Cranium",
+    "Ola_Nose"
+  ]
 }
