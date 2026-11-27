@@ -88,6 +88,11 @@ Celem pozostaje prosty, zamknięty WAVEGO-kot do złożenia przez dwie osoby.
   Najpierw oceń cały kształt w kilku ujęciach i grubość w zmienionym przekroju.
   Dopiero wtedy dopracuj odchylenie rzutu na istniejącej powierzchni, jak w V23.
   [Odbiory i decyzja w karcie](../HOBBY_COMPLETION_PLAN.md#broda-tuż-pod-pyskiem-oli--praca-2711-do-2000-warszawa).
+
+  Gdy pod okiem widać wałek, ustal na przekrojach złożenia i w tych samych
+  ujęciach, co tworzy cień oprawy oka, a co jest wypukłością maski. Wygładzaj
+  potwierdzoną wypukłość maski przy zachowanych osadzeniach i polach optycznych.
+  [Przejście pod oczami](../HOBBY_COMPLETION_PLAN.md#przejście-pod-oczami-według-wzoru-oli).
 - **LL18-5 — master odpowiada za kierunek i uczciwy postęp.** Odbieraj rozwiązany
   problem całości, nie liczbę plików, testów, lokalnych STL czy pozytywny tekst.
   Gdy iteracja nie zmniejsza głównej blokady, zmień następne zadanie.

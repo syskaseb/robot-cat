@@ -4,6 +4,16 @@
 
 [FreeCAD](whole-cat26-ola-head-portrait.FCStd) · [Indeks 13 STL](head-print-index.json) · [Porównanie z Olą](comparison/wzor-i-nowa-glowa.png) · [Osiem ujęć głowy](comparison/profile-pyszczka.png) · [Osiem ujęć robota](comparison/osiem-ujec.png)
 
+## Wykończenie dolnego obrysu oczu
+
+Szeroki ciemny pas zamyka się pod bursztynową obręczą. W pionowym przekroju wystawiony kołnierz wkładki kamery ma 4,47 mm szerokości w rzucie, a kołnierz czujnika 0,94 mm. W przodzie i w obu skosach matowy grafit w kolorze maski osłabia ten drugi kontur. Łączenie wkładki z policzkiem nadal widać w skosie. Zestaw wykorzystuje aktualną geometrię FreeCAD i wszystkie 13 dotychczasowych STL.
+
+Przed włożeniem elektroniki wykończ matowym grafitem widoczny kołnierz obu wkładek od bursztynowej obręczy do maski. Środek oprawy zostaje ciemny. Osłoń powierzchnie wsuwu i oparcia. Dobierz kolor i mat do próbki wydrukowanej maski.
+
+[Porównanie trzech ujęć przed i po zmianie wykończenia](comparison/kolnierze-oczu-w-kolorze-maski.png) · [Mapa wykończenia obu wkładek](comparison/maska-malowania-wkladek-oczu.png)
+
+## Poduszki wąsowe
+
 Każda poduszka wąsowa tworzy pojedyncze, łagodne wyoblenie. W przodzie i w skosach zniknęła poprzeczna fala nad poduszkami. Obie powierzchnie przechodzą miękko w policzki i oprawy, z zachowaną linią domknięcia pod nosem.
 
 W środku obu poduszek udział próbek z krzywizną poniżej −0,015 mm⁻¹ w co najmniej jednym kierunku spadł z 30,9% do 4,4%. Typowe krzywizny główne nowego modelu w tym obszarze wynoszą 0,029 i 0,059 mm⁻¹. To pomiar powierzchni CAD na tej samej siatce i przy jednej skali 1,05 mm. Wzór Oli daje cel wizualny. [Porównanie matowe w tych samych ujęciach](comparison/porownanie-poduszek-mat.png)
