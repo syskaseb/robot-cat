@@ -14,6 +14,12 @@ raportów, nowych recenzji i odtwarzania starych testów. Sama kontrola procesu 
 wznawia zamkniętego okna CAD; aktualna zgoda i zakres są w bieżącej karcie poniżej.
 
 
+## Porównanie pyszczka i widoczności obu czujników — 28.11
+
+- Cel: ustalić, co marszczy pyszczek i co faktycznie widać przez oba oczy. LL18-4: porównać te same trzy widoki oraz odróżnić powierzchnię wydruku, cień i model czujnika. Hipoteza: obramowanie i głębokość okna zmieniają wygląd na skosie. Pierwszy test: widoki V30 i pierwsza powierzchnia na promieniu od obserwatora do środka każdego modułu.
+
+- Fakt: porównanie aktualnej V30 ze wzorem na wprost i z obu skosów ujawnia haczyk pod oprawą, dodatkowy ukośny refleks na poduszce i słabo czytelne oko ToF. Źródła: widoki tego samego modelu 00c324eb, audyt wizualny Astry oraz [zbliżenia obu oczu](porownanie-oczu-V30.png). Pierwsze trafienie od przodu i z obu skosów w środek kamery i trzy próbki powierzchni ToF dało 12/12 trafień w odpowiedni moduł. Eksport sceny stosuje jeden kolor na cały moduł. Kierunek wizualny: szeroki łuk od oprawy do policzka, dwie proste wypukłości pod nosem. Pełny kąt i działanie na sprzęcie wymagają przymiarki.
+
 ## Gładka twarz robota Oli — do 28.11, 09:00 Warszawa
 
 - **Cel.** Użytkownik ponownie wskazał pomarszczony wygląd całej twarzy. W aktualnej bazie CAD b0032e09 i dokumentacji 1e5d25b3 poprawiamy krzywiznę twarzy oraz faktyczne kąty przejść. Termin ludzkiej zgody 28.11 o 08:00 UTC. Jeden wykonawca CAD w roli Banacha, Astra. Oba ujęcia Oli w katalogu reference prowadzą kształt. Poza zakresem reszta robota, działanie ruchu i fizyczny odbiór.
