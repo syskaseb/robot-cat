@@ -1,69 +1,25 @@
 {
-  "native_sha256": "ccbaaf45aaa4f7d4c919a9cda2e9654b57ed03f2667b80feef05f6171ef1b2af",
-  "source_sha256": "69760b430650be3a06ec65b2e21c484c066bcbb49c99a51bce1e6ed6ad76ee6a",
+  "native_file": "whole-cat26-ola-head-portrait.FCStd",
+  "native_sha256": "61bbd8b6cc4af53ca18a1c3507c8d1e39c6467144f93dd4113a269245f313ec2",
+  "design_table": "pomiary-proporcji.json",
+  "target_build_cube_mm": [
+    256,
+    256,
+    256
+  ],
+  "quantity": 13,
+  "exact_unique_types": 13,
   "parts": [
     {
-      "native_name": "Ola_Cranium",
-      "filename": "STL/Ola_Cranium.stl",
-      "sha256": "675935934997f09c75d1dbf13cdb9eb09e34f66bb930b8f0ef0961c86601445a",
       "quantity": 1,
-      "replaces": "../ola-head/STL/Ola_Cranium.stl",
       "material": "PETG",
-      "color": "matowy ciemny grafit neutralny",
       "orientation": "tylna krawędź maski do stołu, pysk do góry",
-      "native_to_bed_rotation_xyzw_and_translation_mm": [
-        [
-          0.0,
-          0.7071067811865476,
-          0.0,
-          0.7071067811865476
-        ],
-        [
-          -73.15007781982423,
-          88.39968872070314,
-          -161.1499938964844
-        ]
-      ],
-      "stl_bounding_mm": [
-        169.5837,
-        176.7981,
-        88.3364
-      ],
-      "envelope_with_allowance_mm": [
-        185.5837,
-        192.7981,
-        96.3364
-      ],
-      "brim_mm_per_side": 8,
-      "support_height_allowance_mm": 8,
-      "resting_z_mm": 0.0,
-      "triangles": 471798,
-      "watertight": true,
-      "collapsed_zero_area_bed_facets_removed": 0,
-      "volume_mm3": 239115.276,
       "mounts": "Istniejące boczne i osiowe M2×16. Zachowane łożyska, wpusty i PitchBack.",
       "required_ops": [
         "Usuń podpory od wnętrza. Oczyść gniazda wkładek, kanały śrub i kieszenie nakrętek.",
         "Zmontuj na sucho z istniejącym nośnikiem i plecami głowy. Sprawdź swobodny dostęp śrubokrętem.",
         "Połóż taśmę w wybranej pętli. Sprawdź ruch ręką przed uruchomieniem."
       ],
-      "status": "revised",
-      "preview_rgb": [
-        51,
-        52,
-        53
-      ],
-      "geometry_vs_69760b43": "updated"
-    },
-    {
-      "native_name": "Ola_Nose",
-      "filename": "STL/Ola_Nose.stl",
-      "sha256": "cc5e951e8f21ba8f535673597084c0df81192d34130191088ff60142190d70c5",
-      "quantity": 1,
-      "replaces": "../ola-head/STL/Ola_Nose.stl",
-      "material": "PETG",
-      "color": "ciemny brąz z odcieniem brązu metalicznego",
-      "orientation": "kołek do stołu, podeprzyj tylko niewidoczny spód",
       "native_to_bed_rotation_xyzw_and_translation_mm": [
         [
           0.0,
@@ -72,203 +28,133 @@
           0.7071067811865476
         ],
         [
-          -107.7600021362305,
-          12.078989028930668,
-          -236.70841979980474
+          -157.83955001831055,
+          0.00556182861328125,
+          -161.14999389648438
         ]
       ],
-      "stl_bounding_mm": [
-        16.1396,
-        24.158,
-        13.7917
-      ],
-      "envelope_with_allowance_mm": [
-        32.1396,
-        40.158,
-        21.7917
-      ],
+      "color": "grafit",
+      "native_name": "Ola_Cranium",
+      "filename": "STL/Ola_Cranium.stl",
+      "sha256": "98350ca275bd2c698d460fa82d287c56e7d786724830a7ebaa99fe5653675511",
+      "watertight": true,
+      "closed_components": 1,
       "brim_mm_per_side": 8,
       "support_height_allowance_mm": 8,
-      "resting_z_mm": 0.0,
-      "triangles": 6476,
-      "watertight": true,
-      "collapsed_zero_area_bed_facets_removed": 0,
-      "volume_mm3": 932.292,
+      "stl_bounding_mm": [
+        169.7886,
+        176.7882,
+        96.2006
+      ],
+      "envelope_with_allowance_mm": [
+        185.7886,
+        192.7882,
+        104.2006
+      ],
+      "volume_mm3": 235159.965525,
+      "replacement_previous_filename": [
+        "22_Ear_L",
+        "22_Ear_R",
+        "22_Face"
+      ]
+    },
+    {
+      "quantity": 1,
+      "material": "PETG",
+      "orientation": "kołek do stołu, podeprzyj tylko niewidoczny spód",
       "mounts": "Kołek i profilowane siodło maski. Klej zgodny z rzeczywistym PETG.",
       "required_ops": [
         "Sprawdź wsunięcie osiowe na sucho. Usuń ślady podpór ze styku."
       ],
-      "status": "revised",
-      "preview_rgb": [
-        54,
-        37,
-        28
-      ],
-      "geometry_vs_69760b43": "updated"
-    },
-    {
-      "native_name": "Ola_Iris_Cam",
-      "filename": "STL/Ola_Iris_Cam.stl",
-      "sha256": "3cfaa59a628ac4c1d05d9f5072d176958b2afa830d81e4af3c82d1f90d3a645f",
-      "quantity": 1,
-      "replaces": "../ola-head/STL/Ola_Iris_Cam.stl",
-      "material": "PETG",
-      "color": "przygaszony złotobrązowy bursztyn",
-      "orientation": "ukrytą stroną ukośnej tęczówki do stołu",
       "native_to_bed_rotation_xyzw_and_translation_mm": [
         [
-          0.16176342310854389,
-          0.6883549919512506,
           0.0,
-          0.7071067811865477
+          0.7071067811865476,
+          0.0,
+          0.7071067811865476
         ],
         [
-          -115.79962344225517,
-          64.5917831784212,
-          -224.79943843354786
+          -107.71836090087893,
+          11.979531288146974,
+          -244.74459838867193
         ]
       ],
-      "stl_bounding_mm": [
-        39.3615,
-        40.3762,
-        3.3381
-      ],
-      "envelope_with_allowance_mm": [
-        55.3615,
-        56.3762,
-        11.3381
-      ],
+      "color": "ciemny brąz/grafit",
+      "native_name": "Ola_Nose",
+      "filename": "STL/Ola_Nose.stl",
+      "sha256": "789e23686645ef4a4fce2ef53270d74e8faca7b74b552cf717ac8698aa6df3a0",
+      "watertight": true,
+      "closed_components": 1,
       "brim_mm_per_side": 8,
       "support_height_allowance_mm": 8,
-      "resting_z_mm": 0.0,
-      "triangles": 2608,
-      "watertight": true,
-      "collapsed_zero_area_bed_facets_removed": 0,
-      "volume_mm3": 323.841,
-      "mounts": "Profilowany pierścień oparty o ciemną oprawę.",
-      "required_ops": [
-        "Przymierz przed klejeniem. Klej punktowo po zewnętrznej stronie pierścienia."
-      ],
-      "status": "revised",
-      "preview_rgb": [
-        171,
-        110,
-        53
-      ],
-      "geometry_vs_69760b43": "updated"
-    },
-    {
-      "native_name": "Ola_Iris_ToF",
-      "filename": "STL/Ola_Iris_ToF.stl",
-      "sha256": "327c8ef450451309a7aca95ec718d1da5a7b633d7538ca60779b296b080e18f7",
-      "quantity": 1,
-      "replaces": "../ola-head/STL/Ola_Iris_ToF.stl",
-      "material": "PETG",
-      "color": "przygaszony złotobrązowy bursztyn",
-      "orientation": "ukrytą stroną ukośnej tęczówki do stołu",
-      "native_to_bed_rotation_xyzw_and_translation_mm": [
-        [
-          -0.16176342310854389,
-          0.6883549919512506,
-          0.0,
-          0.7071067811865477
-        ],
-        [
-          -115.79962344225517,
-          -24.21554275807849,
-          -224.79943843354786
-        ]
-      ],
       "stl_bounding_mm": [
-        39.3615,
-        40.3762,
-        3.3381
+        16.1495,
+        23.9593,
+        14.054
       ],
       "envelope_with_allowance_mm": [
-        55.3615,
-        56.3762,
-        11.3381
+        32.1495,
+        39.9593,
+        22.054
       ],
-      "brim_mm_per_side": 8,
-      "support_height_allowance_mm": 8,
-      "resting_z_mm": 0.0,
-      "triangles": 2624,
-      "watertight": true,
-      "collapsed_zero_area_bed_facets_removed": 0,
-      "volume_mm3": 323.851,
-      "mounts": "Profilowany pierścień oparty o ciemną oprawę.",
-      "required_ops": [
-        "Przymierz przed klejeniem. Klej punktowo po zewnętrznej stronie pierścienia."
-      ],
-      "status": "revised",
-      "preview_rgb": [
-        171,
-        110,
-        53
-      ],
-      "geometry_vs_69760b43": "updated"
+      "volume_mm3": 1009.734047,
+      "replacement_previous_filename": [
+        "22_Nose.stl"
+      ]
     },
     {
-      "native_name": "Ola_Insert_Cam",
-      "filename": "STL/Ola_Insert_Cam.stl",
-      "sha256": "a77dfdaf5bc8a4914987fadc1d72545669fd212a41159e7fb51a701a8f40c8ad",
       "quantity": 1,
-      "replaces": "../ola-head/STL/Ola_Insert_Cam.stl",
       "material": "PETG",
-      "color": "matowy grafit prawie czarny",
       "orientation": "tylną stroną skośnego gniazda do stołu",
-      "native_to_bed_rotation_xyzw_and_translation_mm": [
-        [
-          0.16176342310854389,
-          0.6883549919512506,
-          0.0,
-          0.7071067811865477
-        ],
-        [
-          -114.98645162416612,
-          70.88032861041322,
-          -215.46169896520348
-        ]
-      ],
-      "stl_bounding_mm": [
-        46.8378,
-        53.7735,
-        18.3809
-      ],
-      "envelope_with_allowance_mm": [
-        62.8378,
-        69.7735,
-        26.3809
-      ],
-      "brim_mm_per_side": 8,
-      "support_height_allowance_mm": 8,
-      "resting_z_mm": 0.0,
-      "triangles": 29468,
-      "watertight": true,
-      "collapsed_zero_area_bed_facets_removed": 0,
-      "volume_mm3": 10165.078,
       "mounts": "Ciemna powieka i oprawa z oknem rzeczywistego sensora. Wsuń z przodu do stopnia maski.",
       "required_ops": [
         "Sprawdź odstęp od soczewki oraz pełne pole kamery.",
         "Mocuj poza oknem. Nie zalewaj krawędzi strefy optycznej."
       ],
-      "status": "revised",
-      "preview_rgb": [
-        20,
-        20,
-        21
+      "native_to_bed_rotation_xyzw_and_translation_mm": [
+        [
+          0.16176342310854389,
+          0.6883549919512506,
+          0.0,
+          0.7071067811865477
+        ],
+        [
+          -111.36747945683844,
+          71.28664904333928,
+          -218.72209948142725
+        ]
       ],
-      "geometry_vs_69760b43": "updated"
+      "color": "ciemny grafit",
+      "native_name": "Ola_Insert_Cam",
+      "filename": "STL/Ola_Insert_Cam.stl",
+      "sha256": "a148846dac703e330bfe2101ebe226988e7a223763af66cd7e1d887638464679",
+      "watertight": true,
+      "closed_components": 1,
+      "brim_mm_per_side": 8,
+      "support_height_allowance_mm": 8,
+      "stl_bounding_mm": [
+        50.4569,
+        54.1805,
+        15.1176
+      ],
+      "envelope_with_allowance_mm": [
+        66.4569,
+        70.1805,
+        23.1176
+      ],
+      "volume_mm3": 10808.34634,
+      "replacement_previous_filename": [
+        "22_Insert_Cam_L.stl"
+      ]
     },
     {
-      "native_name": "Ola_Insert_ToF",
-      "filename": "STL/Ola_Insert_ToF.stl",
-      "sha256": "b208f9e859636f3a9726ff8cd7e4d10e65232d4e1ea17193495f1e672cd8414a",
       "quantity": 1,
-      "replaces": "../ola-head/STL/Ola_Insert_ToF.stl",
       "material": "PETG",
-      "color": "matowy grafit prawie czarny",
       "orientation": "tylną stroną skośnego gniazda do stołu",
+      "mounts": "Ciemna powieka i oprawa z oknem rzeczywistego sensora. Wsuń z przodu do stopnia maski.",
+      "required_ops": [
+        "Sprawdź oba fabryczne okna. Klej poza ich wspólnym polem."
+      ],
       "native_to_bed_rotation_xyzw_and_translation_mm": [
         [
           -0.16176342310854389,
@@ -278,48 +164,218 @@
         ],
         [
           -114.98645162416612,
-          -17.108065636717846,
-          -214.91569383114518
+          -17.107437143384452,
+          -214.92537873088585
         ]
       ],
-      "stl_bounding_mm": [
-        46.8378,
-        54.1895,
-        18.9278
-      ],
-      "envelope_with_allowance_mm": [
-        62.8378,
-        70.1895,
-        26.9278
-      ],
+      "color": "ciemny grafit",
+      "native_name": "Ola_Insert_ToF",
+      "filename": "STL/Ola_Insert_ToF.stl",
+      "sha256": "233f2e0e00885f088a84c052ac072be83d287b5d28466f54e9d20aa64c9ed55b",
+      "watertight": true,
+      "closed_components": 1,
       "brim_mm_per_side": 8,
       "support_height_allowance_mm": 8,
-      "resting_z_mm": 0.0,
-      "triangles": 27062,
-      "watertight": true,
-      "collapsed_zero_area_bed_facets_removed": 6,
-      "volume_mm3": 9939.151,
-      "mounts": "Ciemna powieka i oprawa z oknem rzeczywistego sensora. Wsuń z przodu do stopnia maski.",
-      "required_ops": [
-        "Sprawdź oba fabryczne okna. Klej poza ich wspólnym polem."
+      "stl_bounding_mm": [
+        46.8379,
+        54.1896,
+        18.9122
       ],
-      "status": "revised",
-      "preview_rgb": [
-        20,
-        20,
-        21
+      "envelope_with_allowance_mm": [
+        62.8379,
+        70.1896,
+        26.9122
       ],
-      "geometry_vs_69760b43": "updated"
+      "volume_mm3": 9734.526266,
+      "replacement_previous_filename": [
+        "22_Insert_ToF_R.stl"
+      ]
     },
     {
-      "native_name": "Ola_Fore_Collar",
-      "filename": "STL/Ola_Fore_Collar.stl",
-      "sha256": "a10f677b9197fffcdbe355a670ae036206d68aacc1effe026548a61893db37e8",
       "quantity": 1,
-      "replaces": "../ola-head/STL/Ola_Fore_Collar.stl",
       "material": "PETG",
-      "color": "grafit poszycia",
+      "orientation": "ukrytą stroną ukośnej tęczówki do stołu",
+      "mounts": "Profilowany pierścień oparty o ciemną oprawę.",
+      "required_ops": [
+        "Przymierz przed klejeniem. Klej punktowo po zewnętrznej stronie pierścienia."
+      ],
+      "native_to_bed_rotation_xyzw_and_translation_mm": [
+        [
+          0.16176342310854389,
+          0.6883549919512506,
+          0.0,
+          0.7071067811865477
+        ],
+        [
+          -115.52591260897,
+          65.75651012857087,
+          -229.78511983840679
+        ]
+      ],
+      "color": "bursztyn",
+      "native_name": "Ola_Iris_Cam",
+      "filename": "STL/Ola_Iris_Cam.stl",
+      "sha256": "ad5efab64b572322860bd165e7dca228aa42bf6df17867b38d445442e577e30c",
+      "watertight": true,
+      "closed_components": 1,
+      "brim_mm_per_side": 8,
+      "support_height_allowance_mm": 8,
+      "stl_bounding_mm": [
+        39.3589,
+        40.3651,
+        3.5895
+      ],
+      "envelope_with_allowance_mm": [
+        55.3589,
+        56.3651,
+        11.5895
+      ],
+      "volume_mm3": 417.183493,
+      "replacement_previous_filename": [
+        "22_Iris_Cam_L.stl"
+      ]
+    },
+    {
+      "quantity": 1,
+      "material": "PETG",
+      "orientation": "ukrytą stroną ukośnej tęczówki do stołu",
+      "mounts": "Profilowany pierścień oparty o ciemną oprawę.",
+      "required_ops": [
+        "Przymierz przed klejeniem. Klej punktowo po zewnętrznej stronie pierścienia."
+      ],
+      "native_to_bed_rotation_xyzw_and_translation_mm": [
+        [
+          -0.16176342310854389,
+          0.6883549919512506,
+          0.0,
+          0.7071067811865477
+        ],
+        [
+          -115.80224034247392,
+          -24.21554275807849,
+          -224.64514152971813
+        ]
+      ],
+      "color": "bursztyn",
+      "native_name": "Ola_Iris_ToF",
+      "filename": "STL/Ola_Iris_ToF.stl",
+      "sha256": "c4b955031ca9d5641354b6fdd7a2080d67bed530ae88bb17c1b8b21b184d681e",
+      "watertight": true,
+      "closed_components": 1,
+      "brim_mm_per_side": 8,
+      "support_height_allowance_mm": 8,
+      "stl_bounding_mm": [
+        39.3589,
+        40.3651,
+        3.5895
+      ],
+      "envelope_with_allowance_mm": [
+        55.3589,
+        56.3651,
+        11.5895
+      ],
+      "volume_mm3": 417.333395,
+      "replacement_previous_filename": [
+        "22_Iris_ToF_R.stl"
+      ]
+    },
+    {
+      "quantity": 1,
+      "material": "PETG",
+      "orientation": "ukrytym spodem do stołu, na podporach",
+      "mounts": "Profilowana wkładka w zagłębieniu ucha, punktowy klej do PETG.",
+      "required_ops": [
+        "Przymierz stronę oznaczoną w indeksie, a po oczyszczeniu przyklej do wklęsłego dna."
+      ],
+      "native_to_bed_rotation_xyzw_and_translation_mm": [
+        [
+          0.0,
+          0.5429711422678015,
+          0.0,
+          0.8397513552620197
+        ],
+        [
+          -82.86325955184793,
+          -29.562047958374023,
+          -237.02355591039577
+        ]
+      ],
+      "color": "ciemny ciepły brąz",
+      "native_name": "Ola_Ear_Inlay_L",
+      "filename": "STL/Ola_Ear_Inlay_L.stl",
+      "sha256": "57bfb7dc1d1e65301716dd43455a50c03327879b94aec464992e9f29b1da1fc9",
+      "watertight": true,
+      "closed_components": 1,
+      "brim_mm_per_side": 8,
+      "support_height_allowance_mm": 8,
+      "stl_bounding_mm": [
+        62.9714,
+        53.7024,
+        25.4892
+      ],
+      "envelope_with_allowance_mm": [
+        78.9714,
+        69.7024,
+        33.4892
+      ],
+      "volume_mm3": 2042.809077,
+      "replacement_previous_filename": [
+        "22_Ear_Inlay_L.stl"
+      ]
+    },
+    {
+      "quantity": 1,
+      "material": "PETG",
+      "orientation": "ukrytym spodem do stołu, na podporach",
+      "mounts": "Profilowana wkładka w zagłębieniu ucha, punktowy klej do PETG.",
+      "required_ops": [
+        "Przymierz stronę oznaczoną w indeksie, a po oczyszczeniu przyklej do wklęsłego dna."
+      ],
+      "native_to_bed_rotation_xyzw_and_translation_mm": [
+        [
+          0.0,
+          0.5429711422678015,
+          0.0,
+          0.8397513552620197
+        ],
+        [
+          -82.85179861209363,
+          83.26484680175781,
+          -237.02488477550415
+        ]
+      ],
+      "color": "ciemny ciepły brąz",
+      "native_name": "Ola_Ear_Inlay_R",
+      "filename": "STL/Ola_Ear_Inlay_R.stl",
+      "sha256": "8489ed9ad27d62748944f55208a0e640f72b43de8e6c4cdac12d5004e6cb5cc7",
+      "watertight": true,
+      "closed_components": 1,
+      "brim_mm_per_side": 8,
+      "support_height_allowance_mm": 8,
+      "stl_bounding_mm": [
+        62.9839,
+        53.7032,
+        25.4844
+      ],
+      "envelope_with_allowance_mm": [
+        78.9839,
+        69.7032,
+        33.4844
+      ],
+      "volume_mm3": 2043.328955,
+      "replacement_previous_filename": [
+        "22_Ear_Inlay_R.stl"
+      ]
+    },
+    {
+      "quantity": 1,
+      "material": "PETG",
       "orientation": "spodem linii podziału do stołu",
+      "mounts": "Cztery oryginalne sprężyste języki przedniego poszycia. Nasada karku jest jednym elementem z poszyciem.",
+      "required_ops": [
+        "Oczyść wnętrze i cztery języki mocujące.",
+        "Załóż pionowo przy neutralnym ustawieniu głowy. Sprawdź ruch i oba położenia taśmy."
+      ],
       "native_to_bed_rotation_xyzw_and_translation_mm": [
         [
           0.0,
@@ -333,6 +389,14 @@
           -110.93606567382812
         ]
       ],
+      "color": "grafit poszycia",
+      "native_name": "Ola_Fore_Collar",
+      "filename": "STL/Ola_Fore_Collar.stl",
+      "sha256": "a10f677b9197fffcdbe355a670ae036206d68aacc1effe026548a61893db37e8",
+      "watertight": true,
+      "closed_components": 1,
+      "brim_mm_per_side": 8,
+      "support_height_allowance_mm": 8,
       "stl_bounding_mm": [
         189.9085,
         219.8885,
@@ -343,37 +407,20 @@
         235.8885,
         110.3174
       ],
-      "brim_mm_per_side": 8,
-      "support_height_allowance_mm": 8,
-      "resting_z_mm": 0.0,
-      "triangles": 34772,
-      "watertight": true,
-      "collapsed_zero_area_bed_facets_removed": 0,
-      "volume_mm3": 139246.325,
-      "mounts": "Cztery oryginalne sprężyste języki przedniego poszycia. Nasada karku jest jednym elementem z poszyciem.",
-      "required_ops": [
-        "Oczyść wnętrze i cztery języki mocujące.",
-        "Załóż pionowo przy neutralnym ustawieniu głowy. Sprawdź ruch i oba położenia taśmy."
-      ],
-      "status": "revised",
-      "preview_rgb": [
-        55,
-        58,
-        62
-      ],
-      "geometry_vs_69760b43": "updated"
+      "volume_mm3": 139246.32547,
+      "replacement_previous_filename": [
+        "Ola_Fore_Collar.stl"
+      ]
     },
     {
-      "native_name": "Ola_Neck_Sleeve",
-      "filename": "../ola-head/STL/Ola_Neck_Sleeve.stl",
-      "sha256": "2cd487e5089f1035a181db8838b67bc20d8c419623b2486f60dc65c097b137f7",
       "quantity": 1,
-      "replaces": [
-        "STL/24S_NeckFairing.stl"
-      ],
       "material": "PETG",
-      "color": "ciemny grafit",
       "orientation": "na boku, w orientacji języka bazowego",
+      "mounts": "Zachowany język siodła yaw. Krótki łuk nad taśmą stanowi część pokrywy.",
+      "required_ops": [
+        "Oczyść spód okapu i wycięcie taśmy przed zabudową.",
+        "Sprawdź przymiarkę pokrywy, pełnych śrub oraz taśmy na otwartym korpusie."
+      ],
       "native_to_bed_rotation_xyzw_and_translation_mm": [
         [
           0.7071067811865476,
@@ -387,6 +434,14 @@
           81.58430480957033
         ]
       ],
+      "color": "ciemny grafit",
+      "native_name": "Ola_Neck_Sleeve",
+      "filename": "STL/Ola_Neck_Sleeve.stl",
+      "sha256": "2cd487e5089f1035a181db8838b67bc20d8c419623b2486f60dc65c097b137f7",
+      "watertight": true,
+      "closed_components": 1,
+      "brim_mm_per_side": 8,
+      "support_height_allowance_mm": 8,
       "stl_bounding_mm": [
         114.2981,
         92.1805,
@@ -397,32 +452,19 @@
         108.1805,
         171.0907
       ],
-      "brim_mm_per_side": 8,
-      "support_height_allowance_mm": 8,
-      "resting_z_mm": 0.0,
-      "triangles": 14462,
-      "watertight": true,
-      "collapsed_zero_area_bed_facets_removed": 0,
-      "volume_mm3": 56556.541,
-      "mounts": "Zachowany język siodła yaw. Krótki łuk nad taśmą stanowi część pokrywy.",
-      "required_ops": [
-        "Oczyść spód okapu i wycięcie taśmy przed zabudową.",
-        "Sprawdź przymiarkę pokrywy, pełnych śrub oraz taśmy na otwartym korpusie."
-      ],
-      "status": "inherited",
-      "geometry_vs_69760b43": "identical"
+      "volume_mm3": 56556.540617,
+      "replacement_previous_filename": [
+        "24S_NeckFairing.stl"
+      ]
     },
     {
-      "native_name": "Ola_Pitchback",
-      "filename": "../ola-head/STL/Ola_Pitchback.stl",
-      "sha256": "d789d641b4789de5bec0e9bc6ae265883e87d74226fe237f94ae3b78b6c34eb3",
       "quantity": 1,
-      "replaces": [
-        "STL/22_PitchBack.stl"
-      ],
       "material": "PETG",
-      "color": "grafit",
       "orientation": "tylną stroną do stołu, z podparciem okapu",
+      "mounts": "Dwie źródłowe śruby i wpusty tyłu czaszki.",
+      "required_ops": [
+        "Usuń podpory z obu kanałów śrub oraz spod okapu. Sprawdź oba dostępy narzędziem."
+      ],
       "native_to_bed_rotation_xyzw_and_translation_mm": [
         [
           0.0,
@@ -436,6 +478,14 @@
           -120.76558685302737
         ]
       ],
+      "color": "grafit",
+      "native_name": "Ola_Pitchback",
+      "filename": "STL/Ola_Pitchback.stl",
+      "sha256": "d789d641b4789de5bec0e9bc6ae265883e87d74226fe237f94ae3b78b6c34eb3",
+      "watertight": true,
+      "closed_components": 1,
+      "brim_mm_per_side": 8,
+      "support_height_allowance_mm": 8,
       "stl_bounding_mm": [
         128.0,
         153.6686,
@@ -446,127 +496,99 @@
         169.6686,
         53.2344
       ],
-      "brim_mm_per_side": 8,
-      "support_height_allowance_mm": 8,
-      "resting_z_mm": 0.0,
-      "triangles": 15928,
-      "watertight": true,
-      "collapsed_zero_area_bed_facets_removed": 6,
-      "volume_mm3": 27345.453,
-      "mounts": "Dwie źródłowe śruby i wpusty tyłu czaszki.",
-      "required_ops": [
-        "Usuń podpory z obu kanałów śrub oraz spod okapu. Sprawdź oba dostępy narzędziem."
-      ],
-      "status": "inherited",
-      "geometry_vs_69760b43": "identical"
+      "volume_mm3": 27345.452622,
+      "replacement_previous_filename": [
+        "22_PitchBack.stl"
+      ]
     },
     {
-      "native_name": "Ola_Ear_Inlay_L",
-      "filename": "STL/Ola_Ear_Inlay_L.stl",
-      "sha256": "0b52a6395b9a09ffa79ab2375b5bd6533b66d817e68e9fb3c967c978b1996d86",
       "quantity": 1,
-      "replaces": "../ola-head/STL/Ola_Ear_Inlay_L.stl",
       "material": "PETG",
-      "color": "ciepły brąz prawie czarny",
-      "orientation": "ukrytym spodem do stołu, na podporach",
+      "orientation": "Płaskie dolne stopy nośnika do stołu.",
+      "mounts": "Nośnik obu czujników. Cała kamera na dwóch pełnych zestawach M2 i rzeczywisty ToF.",
+      "required_ops": [
+        "Oczyść otwory i oparcia podkładek. Złóż kamerę i oba pełne zestawy M2 przed wsunięciem nośnika od tyłu."
+      ],
       "native_to_bed_rotation_xyzw_and_translation_mm": [
         [
           0.0,
-          0.5429711422678015,
           0.0,
-          0.8397513552620197
+          0.0,
+          1.0
         ],
         [
-          -79.69370963326391,
-          -29.562047958374023,
-          -241.72634691234933
+          218.1820068359375,
+          49.20000076293945,
+          -92.0
         ]
       ],
-      "stl_bounding_mm": [
-        66.1409,
-        53.7024,
-        20.8547
-      ],
-      "envelope_with_allowance_mm": [
-        82.1409,
-        69.7024,
-        28.8547
-      ],
+      "color": "grafit neutralny",
+      "native_name": "D21_Carrier",
+      "filename": "STL/D21_Carrier.stl",
+      "sha256": "a6bf8e9e8a21ced17cbdd76ef1b2d7c08a5817744a147b8a33a68890d3793a8a",
+      "watertight": true,
+      "closed_components": 1,
       "brim_mm_per_side": 8,
       "support_height_allowance_mm": 8,
-      "resting_z_mm": 0.0,
-      "triangles": 30160,
-      "watertight": true,
-      "collapsed_zero_area_bed_facets_removed": 0,
-      "volume_mm3": 2427.95,
-      "mounts": "Profilowana wkładka w zagłębieniu ucha, punktowy klej do PETG.",
-      "required_ops": [
-        "Przymierz stronę oznaczoną w indeksie, a po oczyszczeniu przyklej do wklęsłego dna."
+      "stl_bounding_mm": [
+        72.182,
+        104.6,
+        67.15
       ],
-      "status": "revised",
-      "preview_rgb": [
-        29,
-        20,
-        16
+      "envelope_with_allowance_mm": [
+        88.182,
+        120.6,
+        75.15
       ],
-      "geometry_vs_69760b43": "updated"
+      "volume_mm3": 19317.405899,
+      "replacement_previous_filename": [
+        "22_OpticsCarrier.stl"
+      ]
     },
     {
-      "native_name": "Ola_Ear_Inlay_R",
-      "filename": "STL/Ola_Ear_Inlay_R.stl",
-      "sha256": "de36f29f552d0300d58926065f8c8b02b4ee03721f1f44e7f2a999562503884b",
       "quantity": 1,
-      "replaces": "../ola-head/STL/Ola_Ear_Inlay_R.stl",
-      "material": "PETG",
-      "color": "ciepły brąz prawie czarny",
-      "orientation": "ukrytym spodem do stołu, na podporach",
+      "material": "PETG (verify adhesive compatibility with actual filament)",
+      "orientation": "side of riser down",
+      "mounts": "Positive-Y lip of existing D20_POST_Aft_Slotted rail. Form-fitting shoe and thin cured compatible adhesive. Soft closure ties leave full cable slip.",
+      "required_ops": [
+        "Deburr shoe and wet-sand slip slot edges. Verify 7 mm movement in guide before applying adhesive.",
+        "Keep epoxy and tie out of POST adjustment and release envelope."
+      ],
       "native_to_bed_rotation_xyzw_and_translation_mm": [
         [
+          0.7071067811865476,
           0.0,
-          0.5429711422678015,
           0.0,
-          0.8397513552620197
+          0.7071067811865476
         ],
         [
-          -79.68097757489545,
-          83.26484680175781,
-          -241.72478775700486
+          130.20000000000002,
+          162.20000000000002,
+          28.200000000000042
         ]
       ],
-      "stl_bounding_mm": [
-        66.1548,
-        53.7032,
-        20.8572
-      ],
-      "envelope_with_allowance_mm": [
-        82.1548,
-        69.7032,
-        28.8572
-      ],
+      "color": "graphite",
+      "native_name": "D22_CSI_ParkingClip",
+      "filename": "STL/22_CSI_ParkingClip.stl",
+      "sha256": "caa75bc4178ed3eedfe868c4f40209cba550246eb278281e4bdaf9b312b78611",
+      "watertight": true,
+      "closed_components": 1,
       "brim_mm_per_side": 8,
       "support_height_allowance_mm": 8,
-      "resting_z_mm": 0.0,
-      "triangles": 30166,
-      "watertight": true,
-      "collapsed_zero_area_bed_facets_removed": 0,
-      "volume_mm3": 2427.509,
-      "mounts": "Profilowana wkładka w zagłębieniu ucha, punktowy klej do PETG.",
-      "required_ops": [
-        "Przymierz stronę oznaczoną w indeksie, a po oczyszczeniu przyklej do wklęsłego dna."
+      "stl_bounding_mm": [
+        22.0,
+        27.8,
+        23.6
       ],
-      "status": "revised",
-      "preview_rgb": [
-        29,
-        20,
-        16
+      "envelope_with_allowance_mm": [
+        38.0,
+        43.8,
+        31.6
       ],
-      "geometry_vs_69760b43": "updated"
+      "volume_mm3": 988.466979,
+      "replacement_previous_filename": []
     }
   ],
-  "retained_prints": [
-    "../STL/22_OpticsCarrier.stl",
-    "../STL/22_CSI_ParkingClip.stl"
-  ],
-  "replacement_count": 9,
+  "source_provenance_file": "evidence/zrodla-repozytorium.json",
   "physical_pass": false
 }
