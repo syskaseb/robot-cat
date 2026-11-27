@@ -1,6 +1,6 @@
 {
   "native_file": "whole-cat26-ola-head-portrait.FCStd",
-  "native_sha256": "61bbd8b6cc4af53ca18a1c3507c8d1e39c6467144f93dd4113a269245f313ec2",
+  "native_sha256": "01255fd7d8dbdcb2e9bb6a16c3a9de5e5191609487020428e1a1f7c6159c12a6",
   "design_table": "pomiary-proporcji.json",
   "target_build_cube_mm": [
     256,
@@ -106,10 +106,9 @@
       "quantity": 1,
       "material": "PETG",
       "orientation": "tylną stroną skośnego gniazda do stołu",
-      "mounts": "Ciemna powieka i oprawa z oknem rzeczywistego sensora. Wsuń z przodu do stopnia maski.",
+      "mounts": "Wsuwana od przodu. Tylny kołnierz obejmuje rzeczywistą soczewkę, a pierścień bursztynowy zachowuje pierwotne gniazdo.",
       "required_ops": [
-        "Sprawdź odstęp od soczewki oraz pełne pole kamery.",
-        "Mocuj poza oknem. Nie zalewaj krawędzi strefy optycznej."
+        "Usuń podpory i zadziory z wlotu. Sprawdź wejście na soczewkę bez nacisku i dopiero wtedy osadź niezmieniony pierścień."
       ],
       "native_to_bed_rotation_xyzw_and_translation_mm": [
         [
@@ -127,7 +126,7 @@
       "color": "ciemny grafit",
       "native_name": "Ola_Insert_Cam",
       "filename": "STL/Ola_Insert_Cam.stl",
-      "sha256": "a148846dac703e330bfe2101ebe226988e7a223763af66cd7e1d887638464679",
+      "sha256": "fdf1b82930761e895ae12ba73f2ef18fc8ef932d0375d85511ae6c63ca671851",
       "watertight": true,
       "closed_components": 1,
       "brim_mm_per_side": 8,
@@ -142,10 +141,12 @@
         70.1805,
         23.1176
       ],
-      "volume_mm3": 10808.34634,
+      "volume_mm3": 11245.010176,
       "replacement_previous_filename": [
-        "22_Insert_Cam_L.stl"
-      ]
+        "Ola_Insert_Cam.stl"
+      ],
+      "mantle_colour": "matowy neutralny grafit jak oprawa ToF",
+      "native_world_mesh_sha256": "c1a59c612bfd7781beb16c16eaf10ce4a2749c1890a7537dd933e35bd0cffd31"
     },
     {
       "quantity": 1,

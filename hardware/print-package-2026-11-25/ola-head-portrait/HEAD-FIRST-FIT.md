@@ -1,6 +1,6 @@
 # Głowa robota według projektu Oli
 
-**Złożenie 61bbd8b6 · 655 obiektów · cyfrowy zestaw do pierwszej przymiarki.**
+**Złożenie 01255fd7 · 655 obiektów · cyfrowy zestaw do pierwszej przymiarki.**
 
 [FreeCAD](whole-cat26-ola-head-portrait.FCStd) · [Indeks 13 STL](head-print-index.json) · [Porównanie z Olą](comparison/wzor-i-nowa-glowa.png) · [Osiem ujęć głowy](comparison/profile-pyszczka.png) · [Osiem ujęć robota](comparison/osiem-ujec.png)
 
@@ -14,6 +14,10 @@
 | Łuk brody w skosie, amplituda na wspólnym odcinku | 0,188 | 0,105 |
 
 Największa różnica pełnej szerokości w 14 przekrojach przodu wynosi 1,69 mm w skali rozstawu oczu 80 mm. W skosie łuk brody jest czytelniejszy. Poduszka bliższa i łuk brody nadal odbiegają od wzoru. Dalsza wkładka ucha jest szerzej odsłonięta. Na styku nosa i maski pozostaje drobna szczelina. Analiza trafień wykazała w jej osi głębszą ścianę. Próba ukrytego zakrycia poprawiła wyłącznie wygląd na wprost. Profile i spód są rekonstrukcją z dwóch źródeł fotograficznych. [Miary i niepewność](pomiary-proporcji.json) · [Styk nosa w zbliżeniu](evidence/styk-nosa-proba-odrzucona.png) · [Przekroje żuchwy](comparison/przekroje-zuchwy.png)
+
+## Okrągły wlot kamery
+
+Ciemna oprawa kamery ma teraz okrągły tylny wlot i łagodne przejście w stronę bursztynowego pierścienia. Rzut osiowy całej przysłony ma średnicę około 9,05 mm. Tylny kołnierz leży za czynną powierzchnią soczewki. Oba pełne pola pozostają wolne przy marginesie modelowym 0,12 mm. W obu skosach widać rzeczywistą soczewkę. W pomiarze obu ujęć oprawa zasłania płytkę i mocowania. Nominalny luz promieniowy przy soczewce wynosi 0,27 mm. Przy przymiarce sprawdź przejście kołnierza przez soczewkę i pełne osadzenie pierścienia. [Oko z trzech stron](comparison/porownanie-oprawy-kamery.png) · [Rzut przysłony](comparison/rzut-przeslony.png) · [Przekrój z prawdziwą soczewką](comparison/przekroj-okraglej-oprawy.png)
 
 ## Przymiarka bez zasilania
 
