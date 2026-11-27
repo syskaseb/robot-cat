@@ -1,8 +1,19 @@
 # Głowa robota według projektu Oli
 
-**Złożenie 36768583 · 655 obiektów · cyfrowy zestaw do pierwszej przymiarki.**
+**Złożenie b0032e09 · 655 obiektów · cyfrowy zestaw do pierwszej przymiarki.**
 
 [FreeCAD](whole-cat26-ola-head-portrait.FCStd) · [Indeks 13 STL](head-print-index.json) · [Porównanie z Olą](comparison/wzor-i-nowa-glowa.png) · [Osiem ujęć głowy](comparison/profile-pyszczka.png) · [Osiem ujęć robota](comparison/osiem-ujec.png)
+
+Każda poduszka wąsowa tworzy pojedyncze, łagodne wyoblenie. W przodzie i w skosach zniknęła poprzeczna fala nad poduszkami. Obie powierzchnie przechodzą miękko w policzki i oprawy, z zachowaną linią domknięcia pod nosem.
+
+W środku obu poduszek udział próbek z krzywizną poniżej −0,015 mm⁻¹ w co najmniej jednym kierunku spadł z 30,9% do 4,4%. Typowe krzywizny główne nowego modelu w tym obszarze wynoszą 0,029 i 0,059 mm⁻¹. To pomiar powierzchni CAD na tej samej siatce i przy jednej skali 1,05 mm. Wzór Oli daje cel wizualny. [Porównanie matowe w tych samych ujęciach](comparison/porownanie-poduszek-mat.png)
+
+Weryfikacja cyfrowa obejmuje aktualną maskę, styk brody, osadzenia i pola obu czujników. Zestaw jest przeznaczony do fizycznej przymiarki.
+
+
+[Pomiary krzywizny poduszek](evidence/krzywizny-poduszek.json) · [Wykres krzywizn](comparison/krzywizny-poduszek.png)
+
+## Broda i domknięcie z poprzedniej rewizji
 
 Górna linia biegnie po dolnym brzegu obu poduszek pod wąsami. Drugi, niższy łuk to obrys wypukłej brody. Poduszki i broda spotykają się w jednej powierzchni maski. Na obu skosach blisko styku widać krótki cień pod poduszką. Przód styka się w jednym punkcie, a od spodu powierzchnia schodzi bez dodatkowego zawinięcia.
 
@@ -25,6 +36,6 @@ Ciemna oprawa kamery ma teraz okrągły tylny wlot i łagodne przejście w stron
 2. Zamknij tył głowy i załóż kołnierz przy położeniu neutralnym. Sprawdź ręcznie skręt ±20° i pochylenie ±10°, pola widzenia i styk nosa. Dolne cyfrowe ograniczenie przy zachowanym kołnierzu wynosi 0,08 mm.
 3. Przymierz fabryczną taśmę CSI 300 mm. Model uwzględnia 10 mm na oba końce, 290 mm wolnego odcinka i około 7 mm ślizgu w prowadnicy. Sprawdź dojście do obu złączy i swobodny przesuw w skrajnych pozach po zamknięciu.
 
-Wszystkie 13 STL mieszczą się w polu 256 × 256 × 256 mm z rezerwą na 8 mm brimu na każdą stronę i 8 mm wysokości podpór. Obwiednia maski wynosi 187,62 × 192,79 × 99,34 mm. Kolory PETG są w indeksie. [Montaż i taśma](comparison/przekroj-optyki-i-csi.png) · [Kontrole cyfrowe](head-delta-checks.json) · [Zapis źródeł](evidence/zrodla-repozytorium.json)
+Wszystkie 13 STL mieszczą się w polu 256 × 256 × 256 mm z rezerwą na 8 mm brimu na każdą stronę i 8 mm wysokości podpór. Obwiednia maski wynosi 187,62 × 192,79 × 99,12 mm. Kolory PETG są w indeksie. [Montaż i taśma](comparison/przekroj-optyki-i-csi.png) · [Kontrole cyfrowe](head-delta-checks.json) · [Zapis źródeł](evidence/zrodla-repozytorium.json)
 
 [Zatwierdzony przód Oli](reference/approved-head-front-2026-11-26.jpg) · [Skos Oli](reference/ola-cat-reference.jpg) · [Sumy SHA-256](SHA256SUMS.txt) · [Odczyt native](native-head-readback.json)
