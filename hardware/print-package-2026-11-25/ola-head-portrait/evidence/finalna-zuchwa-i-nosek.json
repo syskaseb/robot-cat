@@ -1,0 +1,281 @@
+{
+  "selected_actual_native_readback": {
+    "sha256": "9f88f007788d87f12ff2c87af5cf590690a602e40d56848844075a42e98a8aa7",
+    "seed_sha256": "e9a9ec52d32048ae3885836627990f3ee1078a82895178487492a216f9a98f76",
+    "objects": 655,
+    "unchanged_native_archive_payloads": 3466,
+    "changed_print_meshes": {
+      "Ola_Nose": {
+        "sha256": "bd9d5b614f9e2443ffa13c4b10d9500ecaf431ee04caf37621de3472d3fde07b",
+        "faces": 34790,
+        "volume_mm3": 966.3795508877762,
+        "watertight": true,
+        "euler": 2,
+        "components": 1
+      }
+    },
+    "factory_camera_preserved": true,
+    "physical_pass": false
+  },
+  "named_current_digital_bounds": {
+    "jaw_motion_delta_lower_bound": 6.819264476424557,
+    "jaw_csi_delta_lower_bound": 45.80800515415251,
+    "jaw_carrier_delta_lower_bound": 4.389839020116161,
+    "nose_seat_axial_clearance": 0.135345458984375,
+    "optical_camera_overlap_mm3": 0.0,
+    "optical_tof_overlap_mm3": 0.0
+  },
+  "jaw": {
+    "status": "IDLE",
+    "iteration": 16,
+    "decision": "CANDIDATE_FOR_MASTER_INTEGRATION",
+    "native": "e71211be0dbbd14b5cd956575027bf5e9204468bca2cfdafe57ccb4ed02f7bbb",
+    "base_native": "1478e6ed7f2cf53d569755725d02c283f3ef28bb8c381c53987f2630edc14323",
+    "objects": 655,
+    "visual_pl": "W neutralnym macie widoczny dolny brzeg poduszek i cofnięty wspólny podbródek. Najczytelniejsze rozdzielenie na skosach oraz w obu profilach. Na skosie źródłowym Oli linia ma mocniejszy kontrast. Po korekcie od spodu wygaszono drugi łuk pierwszej próby.",
+    "geometry": "Single closed cranium. Shallow continuous bilateral turn under the fixed pads, modelled outer axial setback up to 1.85 mm. Local backing and one 0.00055 mm inner vertex correction.",
+    "reopened_facets_equal_stl": true,
+    "mesh_components": 1,
+    "watertight": true,
+    "consistently_oriented": true,
+    "faces": 465850,
+    "changed_native_archive_members": [
+      "Document.xml",
+      "Ola_Cranium_MeshKernel.bms"
+    ],
+    "checked_local_triangle_self_crossings_after_exact_separation": 0,
+    "thickness_normal_ray_samples": {
+      "chin_dense_min_mm": [
+        1.3223881590106676,
+        2.1395943110718725
+      ],
+      "covered_area_sample_min_mm": [
+        1.198145341934712,
+        1.2257914277670336
+      ],
+      "cheek_dense_min_mm": [
+        1.169709166331835,
+        1.202681192742915
+      ]
+    },
+    "thickness_is_sampled": true,
+    "carrier_changed_facets_gap_lower_bound_mm": 4.389839020116161,
+    "motion_lower_bound_mm": 6.819264476424557,
+    "CSI_tested_poses_lower_bound_mm": 45.80800515415251,
+    "changed_region_optical_intersections_mm3": {
+      "camera": 0.0,
+      "ToF": 0.0
+    },
+    "nose_sweep_vertical_gap_to_changed_zone_mm": 7.797721862792969,
+    "master_integrates": true,
+    "physical_pass": false,
+    "finished_utc": "2026-11-27T15:13:33.519097+01:00",
+    "evidence_sha256": {
+      "AB-mat.png": "7f26877ccd3bbed6a4caa53659d9692ce44c8d8c400aba6938aa967e3aa13204",
+      "AB-profile-spod.png": "1c13f9eca72f164c64a6971582775fdf7cfa91beab0fcf65085361659f7d83f2",
+      "Ola-AB.png": "998d8cd80fae8ab71b6632c14db60063eac75d87dd5acff6608bff409dc0a3d0",
+      "stock16.json": "8ead5709220bdfb96eefa01e1bc2f7b649b43637f2337f9d8d2c9339d569171c",
+      "cheek-stock.json": "42a1746f54de318b41353725f04fecd32a6cad3d66d3e491908ccf1e0598eccb",
+      "trial-delta.json": "3e3ef1cc5dd03e8b601c01da267d5d00da5d0c3be8645a4e429e7c8482c30555",
+      "carrier-local.json": "9cdfdf698de7ed02586c52a07621a9037724a6d219854ca0c3acd3a43af13ee3",
+      "intersection-exact.json": "b5abc8709da6e493501afd9a857c89cfdce413447c3ce98992b1f21bf70624da",
+      "native-readback.json": "591bf377d340f03ae5dd4e9c3e3340d2ceac28c373c060e78969330c6a7e8628",
+      "parts.json": "c613b579d715f01e7ec6ecdf427aa6ce39d02fa5b9c7f96089fcae05d458d436",
+      "Ola_Cranium.stl": "eac80172a1b8049942fd33094f68d349bbf313dae48b44879b9f6850c0db70da",
+      "Ola_Nose.stl": "8299b4b423583165e653be43ed116bb51c3fc15b20177ea45afe78fa8b991bee",
+      "make16.py": "4c579c476ee904df12f068ec8d148319410ed1074b395cdf24d556171a99f789",
+      "render16.py": "18b43027073969ad0ea11fdbf830a8163f88d2cf336590e7afdc1f8145d7566d",
+      "native16.py": "99fcbccf20eec4305c6a14dea78ea76ca04c44e5f063de8e414ab958e2cc4d47"
+    }
+  },
+  "nose": {
+    "status": "IDLE",
+    "iteration": 17,
+    "decision": "CANDIDATE_FOR_MASTER_INTEGRATION",
+    "native": "fe3e0f3bf4dd9a280dde87705316c7c90bef7bf9282dbef7c6975586f4b295e7",
+    "base_native": "e71211be0dbbd14b5cd956575027bf5e9204468bca2cfdafe57ccb4ed02f7bbb",
+    "objects": 655,
+    "changed_native_archive_members": [
+      "Document.xml",
+      "Ola_Nose_MeshKernel1.bms"
+    ],
+    "native_reopened_both_meshes_equal_world_stls": true,
+    "cranium_mesh_payload_byte_identical": true,
+    "geometry": {
+      "Ola_Cranium": {
+        "closed": true,
+        "bodies": 1,
+        "faces": 465850,
+        "euler": -28
+      },
+      "Ola_Nose": {
+        "closed": true,
+        "bodies": 1,
+        "faces": 34790,
+        "euler": 2
+      }
+    },
+    "blind_floors_axial_material_at_actual_centres_mm": [
+      4.064988597735265,
+      4.040928624111729
+    ],
+    "actual_centres_mm": [
+      [
+        -250.55477119407095,
+        5.22,
+        115.625
+      ],
+      [
+        -250.57490595528122,
+        -5.7175,
+        115.625
+      ]
+    ],
+    "full_insertion_axial_gap_mm": 0.135345458984375,
+    "optic_fields_common_mm3": {
+      "camera": 0.0,
+      "ToF": 0.0
+    },
+    "complete_insert_min_gaps_mm": {
+      "Ola_Insert_Cam": 15.098551954409428,
+      "Ola_Insert_ToF": 15.071211025949442
+    },
+    "normal_stock_min_samples_mm": {
+      "A": 2.7953780595666293,
+      "B": 2.644253094595611
+    },
+    "actual_center_to_brown_boundary_px": {
+      "przod": {
+        "1": 12.949468667875344,
+        "-1": 13.088941786072299
+      },
+      "skos": {
+        "near": 4.711167203389989,
+        "far": 3.0422569886439037
+      },
+      "skos-przeciwny": {
+        "far": 3.0511005821296386,
+        "near": 4.723408266000746
+      }
+    },
+    "quarter_strength_outer_region_min_brown_rim_px": {
+      "przod": {
+        "1": 9.286848146005475,
+        "-1": 8.324909670100427
+      },
+      "skos": {
+        "near": 3.4908732733833987,
+        "far": 1.4302648233163067
+      },
+      "skos-przeciwny": {
+        "far": 1.4851001453219157,
+        "near": 2.975721160866626
+      }
+    },
+    "footprint_method": "Connected region at 25% or 50% of the mean sagittal and transverse chord residual, from actual outer triangles. Registered material-ID depth test at 4x. Distances in the original reference photograph pixel scale. The opposite skew uses the mirrored scale.",
+    "shape_limitations_pl": "Rant w skosie jest czytelniejszy. W przodzie środki mają ok. 13 px od brzegu przy 3,4–4,5 px Oli. Dalszy środek w skosie ma ok. 3 px przy niepewnych 0,7 px źródła. Zdjęcie ma mocniej zacienione zagłębienia.",
+    "unchanged_inherited_self_crossing_pairs": 5,
+    "physical_pass": false,
+    "finished_utc": "2026-11-27T15:29:34.29474+01:00",
+    "evidence_sha256": {
+      "Ola-V16-V17.png": "de85f1fbda85c7ca5fc61a591ed7b1a611c5648d86d7fab48fa39b29c35297df",
+      "AB-jasny-skosy.png": "97a03e7eeca5cfd44e69aece18a4db0a936d6a983a87646a85814b97afe47982",
+      "AB-jasny-profile-spod.png": "fc096502e0b5ca8706ddd2f233bd79af9eaaa32f096e1e4f1dc95198dc93ca39",
+      "AB-mat-skosy.png": "16f8f5209631a05dd8f13db95f7ebb1a1bf9b0bbedc3cced6760ee1b63be4f77",
+      "AB-mat-profile-spod.png": "58b3fd70a078010efe5e201e63455f505b33a97ab4699383d524e5075b33e925",
+      "AB-material-ID.png": "78d20b189c276e0eeaedec6604e046424496bd6901f1b1d000b70e48c5978821",
+      "quarter-material-ID.png": "9a56f7ff1d45a03603b48eecff32a49f7907c0e0c326045a85ff3822713f9ab2",
+      "concavities.json": "45524d339489b744bf64cbd00ec945e703125bb940ce785c9812475fed1f9211",
+      "quarter-geometry.json": "83bc279e989b4128752e5047b47f128a5a193f3356e7b153d6f9b1301b9deed5",
+      "visible-margin.json": "a53579f0d0daaa88b75609ba6294951d43f0f3aeb49847c895815d5678135910",
+      "quarter-margin.json": "f36fc145ab63fad10758e22364a0e7ef48acd343b07da6cb030307be60efcd5a",
+      "verification.json": "254460c1cdc7b93173b58508d990d5d8e6c9629db5043c34ae0a1851aebed4de",
+      "insertion-sweep.json": "7f722f5c0eb3c653963a08ee182f10c06c41ce326967b389962ef55c715896b3",
+      "self-intersections.json": "8d771155729a9bb451b5408216137c2a7c7da75b06214f1cfa07dcb6027a5e1a",
+      "native-readback.json": "5dac3b7d0a72e438e0b3194118c4032b13b02045354377754df3eff222c394f6",
+      "parts.json": "8911a01f1983e071b363801d1c6c09515cea5a627de89e52361bd13f06bd8f02",
+      "make17.py": "686d7647ff3214d363c54f7a94112ac9a35c41d4b5fa7240d18bf1f60016678d",
+      "native-Ola_Nose.npz": "405086239af8b1176b64b2b04f8ac6a9ab2ea4a25979a4ffd7dba8cc0b03213b",
+      "native-Ola_Cranium.npz": "7e3e618066f5908a699f78920740ba41098516ebf8dec86e33eddfa4bf850c3f",
+      "Ola_Nose.stl": "a1070afa6184149daa053b4ea9462396e95a2bcd2762db48d27106e37464dbf6",
+      "Ola_Cranium.stl": "eac80172a1b8049942fd33094f68d349bbf313dae48b44879b9f6850c0db70da"
+    }
+  },
+  "physical_pass": false,
+  "nose_final_cleanup": {
+    "status": "IDLE",
+    "decision": "SELECT_V19",
+    "native": "9f88f007788d87f12ff2c87af5cf590690a602e40d56848844075a42e98a8aa7",
+    "base_native": "e9a9ec52d32048ae3885836627990f3ee1078a82895178487492a216f9a98f76",
+    "objects": 655,
+    "mask_payload_and_stl_byte_identical_to_e712": true,
+    "native_mask_and_nose_facets_verified_against_world_STLs": true,
+    "changed_native_members": [
+      "Document.xml",
+      "Ola_Nose_MeshKernel1.bms"
+    ],
+    "single_vertex_index": 5921,
+    "old_xyz_mm": [
+      -250.97421264648438,
+      1.500238060951233,
+      123.50023651123047
+    ],
+    "new_xyz_mm": [
+      -250.97422790527344,
+      1.500238060951233,
+      123.50023651123047
+    ],
+    "movement_mm": [
+      -1.52587890625e-05,
+      0.0,
+      0.0
+    ],
+    "changed_facets": [
+      10503,
+      10504,
+      27804
+    ],
+    "number_of_facets": 34790,
+    "bodies": 1,
+    "euler": 2,
+    "watertight": true,
+    "all_pairs": {
+      "V18": {
+        "inclusive_AABB_pairs": 250278,
+        "exact_intersections": [
+          [
+            10503,
+            27808
+          ],
+          [
+            10504,
+            27808
+          ]
+        ],
+        "faces": 34790
+      },
+      "V19": {
+        "inclusive_AABB_pairs": 250278,
+        "exact_intersections": [],
+        "faces": 34790
+      }
+    },
+    "full_axial_insertion_min_mm": 0.135345458984375,
+    "full_sweep_common_mm3": 0.0,
+    "physical_pass": false,
+    "finished_utc": "2026-11-27T15:40:04.573756+01:00",
+    "evidence_sha256": {
+      "Ola_Nose.stl": "bd9d5b614f9e2443ffa13c4b10d9500ecaf431ee04caf37621de3472d3fde07b",
+      "Ola_Cranium.stl": "eac80172a1b8049942fd33094f68d349bbf313dae48b44879b9f6850c0db70da",
+      "native-Ola_Nose.npz": "b2ca8866d07cde8618922c337c59eddbe72c48e6ad6efa2d2d6a4fb8a80cb745",
+      "native-Ola_Cranium.npz": "7e3e618066f5908a699f78920740ba41098516ebf8dec86e33eddfa4bf850c3f",
+      "exact-all-pairs.json": "2119e4ed0e64272f863077e2e19da41c1bed893b2f78137bed52971d1019a823",
+      "insertion-sweep.json": "c0489a8bd0d9a3fc14c0b48c133a3251130f9a39713db20f0d1c47d3491c8969",
+      "native-readback.json": "3555a856141e763070f41c71cfd4a671e225fbcdb3bf4b2c6ed2db3272ca22e4",
+      "make19.py": "de15b2e0ed1ca1f497282a974c818ff1fc6650d1ec9c43f96a49d533e7b0fbe8",
+      "exact19.py": "eb1030f635234c26667b5296f6b897bb4fe9e81e65c6534456d7d72c65a8153b"
+    }
+  },
+  "accepted_final_nose_self_crossing_pairs": 0,
+  "selected_native_sha256": "9f88f007788d87f12ff2c87af5cf590690a602e40d56848844075a42e98a8aa7"
+}

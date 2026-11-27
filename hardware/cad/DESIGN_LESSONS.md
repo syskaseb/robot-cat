@@ -64,6 +64,13 @@ Celem pozostaje prosty, zamknięty WAVEGO-kot do złożenia przez dwie osoby.
   pełny wsuw z dolną granicą luzu 0,135 mm w CAD. Dłuższe zakrycie odsłoniło
   punktowy prześwit w obu profilach i odpadło. Profile Oli bez zdjęcia bocznego
   oceniamy jako rekonstrukcję. [Odbiór w karcie](../HOBBY_COMPLETION_PLAN.md).
+
+  Po usunięciu formy ludzkich warg zachowaj kocią linię zamknięcia pyska.
+  Dwie dobrze uformowane poduszki i spokojny refleks brody mogą nadal zacierać
+  oddzielenie cofniętej żuchwy. Sprawdź jej granicę w przekroju i matowym skosie.
+  Osobna wkładka nosa może optycznie zlewać się z maską, gdy zagłębienia w rzucie
+  dochodzą do jej brzegu. W obu skosach sprawdź rzeczywisty obrys materiału nosa
+  i położenie zagłębień względem niego. [Korekta użytkownika w karcie](../HOBBY_COMPLETION_PLAN.md#korekta-pyszczka--linia-dolnej-szczęki-2711).
 - **LL18-5 — master odpowiada za kierunek i uczciwy postęp.** Odbieraj rozwiązany
   problem całości, nie liczbę plików, testów, lokalnych STL czy pozytywny tekst.
   Gdy iteracja nie zmniejsza głównej blokady, zmień następne zadanie.

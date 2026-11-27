@@ -1,6 +1,6 @@
 {
   "native_file": "whole-cat26-ola-head-portrait.FCStd",
-  "native_sha256": "1478e6ed7f2cf53d569755725d02c283f3ef28bb8c381c53987f2630edc14323",
+  "native_sha256": "9f88f007788d87f12ff2c87af5cf590690a602e40d56848844075a42e98a8aa7",
   "motion_degrees": {
     "yaw": [
       -20,
@@ -18,11 +18,14 @@
     "csi_300_existing_route": "evidence/csi-300-dziewiec-poz.json",
     "round_camera_insert": "evidence/okragla-oprawa-kamery.json",
     "local_muzzle_change": "evidence/pyszczek-27-kontrole.json",
-    "nose_and_face_sections": "evidence/pyszczek-27-przekroje.json"
+    "nose_and_face_sections": "evidence/pyszczek-27-przekroje.json",
+    "latest_local_face": "evidence/finalna-zuchwa-i-nosek.json"
   },
   "named_digital_bounds_mm": {
-    "retained_head_collar_source_bound": 0.08,
-    "new_positive_delta_vs_motion_neighbors_lower_bound": 61.146358745831684,
+    "jaw_motion_delta_lower_bound": 6.819264476424557,
+    "jaw_csi_delta_lower_bound": 45.80800515415251,
+    "jaw_carrier_delta_lower_bound": 4.389839020116161,
+    "nose_seat_axial_clearance": 0.135345458984375,
     "optical_camera_overlap_mm3": 0.0,
     "optical_tof_overlap_mm3": 0.0
   },
@@ -39,7 +42,7 @@
   ],
   "physical_pass": false,
   "actual_cam_insert_effect_only": false,
-  "latest_base_sha256": "01255fd7d8dbdcb2e9bb6a16c3a9de5e5191609487020428e1a1f7c6159c12a6",
+  "latest_base_sha256": "1478e6ed7f2cf53d569755725d02c283f3ef28bb8c381c53987f2630edc14323",
   "required_changes": [
     "Ola_Cranium",
     "Ola_Nose"

@@ -1,32 +1,17 @@
 # Głowa robota według projektu Oli
 
-**Złożenie 1478e6ed · 655 obiektów · cyfrowy zestaw do pierwszej przymiarki.**
+**Złożenie 9f88f007 · 655 obiektów · cyfrowy zestaw do pierwszej przymiarki.**
 
-[FreeCAD](whole-cat26-ola-head-portrait.FCStd) · [Indeks 13 STL](head-print-index.json) · [Porównanie pyszczka z Olą](comparison/wzor-i-nowa-glowa.png) · [Osiem ujęć głowy](comparison/profile-pyszczka.png) · [Osiem ujęć robota](comparison/osiem-ujec.png)
+[FreeCAD](whole-cat26-ola-head-portrait.FCStd) · [Indeks 13 STL](head-print-index.json) · [Porównanie z Olą](comparison/wzor-i-nowa-glowa.png) · [Osiem ujęć głowy](comparison/profile-pyszczka.png) · [Osiem ujęć robota](comparison/osiem-ujec.png)
 
-Nos ma jeden obły grzbiet i dwa płytsze boczne zawinięcia. Górna krawędź wyprzedza czubek o 1,81 mm, czyli o 6,54° od pionu. Oszacowanie z obu zdjęć Oli daje około 6–11°. W rzeczywistym profilu przejście maski w wymienny nos ma uskok 0,14 mm wobec wcześniejszych 0,34 mm. W najbliższym otoczeniu styku zakres zmiany kierunku stycznej spadł z 57° do 21°. Kołek i jego gniazdo są 6 mm głębiej niż w wyjściowym wariancie tej korekty.
+Pod obiema poduszkami pyszczka widać linię zamknięcia. Zaraz za nią dolna część cofa się miejscowo o 1,85 mm. Nadal jest jednym wydrukiem z maską. Efekt widać również w neutralnym macie. U Oli krawędź żuchwy ma mocniejszy kontrast. [Linia zamknięcia przed i po](comparison/linia-zamkniecia-przed-i-po.png)
 
-| Pomiar w rzucie | Wzór Oli | Ten model |
-|---|---:|---:|
-| Szerokość nosa do wysokości na wprost | 1,43 | 1,47 |
-| Szerokość w połowie wysokości na wprost względem maksymalnej | 93% | 91% |
-| Kąt dolnych boków na wprost od pionu | 46° | 45° |
-| Szerokość w połowie wysokości na skosie względem maksymalnej | 88% | 88% |
-| Kąt dolnych boków na skosie od pionu | 52° | 39° |
-| Kąt od dołu poduszki do środkowego styku na wprost | 23,8° i 23,3° | 23,1° i 22,6° |
+W osobnej wkładce nosa zagłębienia dostały ciągły brązowy brzeg. W skosie środek bliższego jest teraz około 4,7 px od widocznej krawędzi, wcześniej 1,6 px. W szerokim odczycie najwęższy widoczny pas ma około 1,4 px. Z przodu oba środki są głębiej wewnątrz obrysu niż u Oli. [Zbliżenia nosa z trzech stron](comparison/nosek-zblizenia.png) · [Zagłębienia i pas brązowego materiału](comparison/nosek-pas-materialu.png)
 
-Na skosie dolna końcówka nosa pozostaje bardziej spiczasta. Poduszki czytają się osobno, z lekkim refleksem na środku cofniętej brody w standardowym świetle. Zmierzone minimum maski pół milimetra od krawędzi wynosi 1,74 mm. Sama zwężająca się krawędź brązowej wkładki jest cienka, więc sprawdź jej wydruk i osadzenie. Minimalny sprawdzony luz osiowy wsuwania wynosi 0,135 mm. Oba pola optyczne są wolne w CAD. [Wykres proporcji oraz profilu](comparison/proporcje-nosa.png) · [Styk nosa przed i po](comparison/styk-nosa-profile.png)
+Oba wydruki pozostają zamkniętymi siatkami. Za ślepymi zagłębieniami pozostaje około 4,0 mm materiału po osi. Najcieńsza próbka maski przy brodzie ma 2,14 mm, a przy policzku 1,20 mm. Minimalny cyfrowy luz wsuwania nosa to 0,135 mm. Oba pola optyczne zostały sprawdzone. Po korekcie rantu pełny test siatki nosa potwierdził zero przecinających się par trójkątów. Po wydruku sprawdź osadzenie wkładki.
 
 
-[Porównanie wymiarów i kątów](pomiary-proporcji.json) · [Kontrole zmienionej powierzchni](evidence/pyszczek-27-kontrole.json) · [Przekroje i próbki grubości](evidence/pyszczek-27-przekroje.json)
-
-Przód i skos są porównane w skali rozstawu oczu. Widoki profilu i spodu pokazują rekonstrukcję z dwóch zdjęć. Wcześniejsze przekroje żuchwy i próba maskowania szczeliny pozostają materiałem porównawczym dla bazy.
-
-Dwa dopasowania po oczach dały na skosie około 7–9 px różnicy całego obrysu nosa i około 1,8 px po wyrównaniu środka. Położenie czubka względem oczu jest mniej pewne od zmierzonych proporcji obrysu. Niezależny odczyt granicy materiału daje dolny kąt około 43–45° z przodu i 39° w skosie. Wzór to około 46° i 52° w tych rzutach. Brak bocznego zdjęcia Oli ogranicza ocenę całego pochylenia w przestrzeni.
-
-Próbkowanie widocznej powierzchni po odbiciu względem osi nosa dało różnicę głębokości do 0,018 mm w 95% wspólnych punktów. Największa próbka różnicy wyniosła 0,091 mm.
-
-Gęstszy pomiar w ostatniej próbie objął środek brody i znalazł miejscową grubość 1,32 mm w wybranej masce. Próba jej dodatkowego wygładzenia dała mocniej skupiony refleks z przodu. Zostawiono gładsze w odbiorze przejście do dwóch poduszek. Przed pełnym montażem sprawdź na wydruku sztywność środka brody i osadzenie brązowej wkładki.
+[Pomiary na aktualnej powierzchni](evidence/finalna-zuchwa-i-nosek.json) · [Pomiary poprzedniego grzbietu](pomiary-proporcji.json) · [Porównanie poprzedniej korekty bocznego styku](comparison/styk-nosa-profile.png)
 
 ## Okrągły wlot kamery
 
