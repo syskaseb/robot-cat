@@ -1,18 +1,26 @@
 # Głowa robota według projektu Oli
 
-**Złożenie b0032e09 · 655 obiektów · cyfrowy zestaw do pierwszej przymiarki.**
+**Złożenie 00c324eb · 655 obiektów · cyfrowy zestaw do pierwszej przymiarki.**
 
 [FreeCAD](whole-cat26-ola-head-portrait.FCStd) · [Indeks 13 STL](head-print-index.json) · [Porównanie z Olą](comparison/wzor-i-nowa-glowa.png) · [Osiem ujęć głowy](comparison/profile-pyszczka.png) · [Osiem ujęć robota](comparison/osiem-ujec.png)
 
-## Wykończenie dolnego obrysu oczu
+## Gładkie przejście od czoła do nosa i policzków
 
-Szeroki ciemny pas zamyka się pod bursztynową obręczą. W pionowym przekroju wystawiony kołnierz wkładki kamery ma 4,47 mm szerokości w rzucie, a kołnierz czujnika 0,94 mm. W przodzie i w obu skosach matowy grafit w kolorze maski osłabia ten drugi kontur. Łączenie wkładki z policzkiem nadal widać w skosie. Zestaw wykorzystuje aktualną geometrię FreeCAD i wszystkie 13 dotychczasowych STL.
+Przebudowana powierzchnia łączy dolne czoło, grzbiet nosa, policzki i górę poduszek wąsowych. Trzy pionowe prowadnice ograniczają nawrót profilu nad nosem. W trzech stałych przekrojach CAD, od jednej strony przez środek do drugiej, nadmiar obrotu stycznej na odcinku Z126–151 mm spadł z 83°, 42° i 121° do 27°, 10° i 34°. Wzór Oli i CAD zachowują około 41° od środka oka do końca nosa w rzucie od przodu. Pomiary przekrojów dotyczą modelu 3D.
+
+[Korekta grzbietu w matowym świetle z obu stron](comparison/wygladzenie-twarzy-mat.png). Krótki próg nad noskiem i skos pod kamerą nadal są widoczne. Wydruk do wymiany to maska. Osadzenia obu wkładek, oba pola optyczne i wewnętrzna ścianka pozostały zgodne w kontrolach cyfrowych. Pierwsza przymiarka obejmuje pełne wsunięcie wkładek i ruch głowy.
+
+[Przekroje](comparison/przekroje-wygladzenia-twarzy.png) · [Mapa krzywizn](comparison/krzywizna-twarzy-przed-i-po.png) · [Wyniki pomiarów](evidence/wygladzenie-twarzy.json)
+
+## Wykończenie dolnego obrysu oczu w poprzedniej rewizji
+
+Szeroki ciemny pas zamyka się pod bursztynową obręczą. W pionowym przekroju wystawiony kołnierz wkładki kamery ma 4,47 mm szerokości w rzucie, a kołnierz czujnika 0,94 mm. W przodzie i w obu skosach matowy grafit w kolorze maski osłabia ten drugi kontur. Łączenie wkładki z policzkiem nadal widać w skosie. Plansza pokazuje test samej barwy na masce b0032e09.
 
 Przed włożeniem elektroniki wykończ matowym grafitem widoczny kołnierz obu wkładek od bursztynowej obręczy do maski. Środek oprawy zostaje ciemny. Osłoń powierzchnie wsuwu i oparcia. Dobierz kolor i mat do próbki wydrukowanej maski.
 
 [Porównanie trzech ujęć przed i po zmianie wykończenia](comparison/kolnierze-oczu-w-kolorze-maski.png) · [Mapa wykończenia obu wkładek](comparison/maska-malowania-wkladek-oczu.png)
 
-## Poduszki wąsowe
+## Poduszki wąsowe w poprzedniej rewizji
 
 Każda poduszka wąsowa tworzy pojedyncze, łagodne wyoblenie. W przodzie i w skosach zniknęła poprzeczna fala nad poduszkami. Obie powierzchnie przechodzą miękko w policzki i oprawy, z zachowaną linią domknięcia pod nosem.
 
@@ -46,6 +54,6 @@ Ciemna oprawa kamery ma teraz okrągły tylny wlot i łagodne przejście w stron
 2. Zamknij tył głowy i załóż kołnierz przy położeniu neutralnym. Sprawdź ręcznie skręt ±20° i pochylenie ±10°, pola widzenia i styk nosa. Dolne cyfrowe ograniczenie przy zachowanym kołnierzu wynosi 0,08 mm.
 3. Przymierz fabryczną taśmę CSI 300 mm. Model uwzględnia 10 mm na oba końce, 290 mm wolnego odcinka i około 7 mm ślizgu w prowadnicy. Sprawdź dojście do obu złączy i swobodny przesuw w skrajnych pozach po zamknięciu.
 
-Wszystkie 13 STL mieszczą się w polu 256 × 256 × 256 mm z rezerwą na 8 mm brimu na każdą stronę i 8 mm wysokości podpór. Obwiednia maski wynosi 187,62 × 192,79 × 99,12 mm. Kolory PETG są w indeksie. [Montaż i taśma](comparison/przekroj-optyki-i-csi.png) · [Kontrole cyfrowe](head-delta-checks.json) · [Zapis źródeł](evidence/zrodla-repozytorium.json)
+Wszystkie 13 STL mieszczą się w polu 256 × 256 × 256 mm z rezerwą na 8 mm brimu na każdą stronę i 8 mm wysokości podpór. Obwiednia maski wynosi 187,62 × 192,79 × 99,09 mm. Kolory PETG są w indeksie. [Montaż i taśma](comparison/przekroj-optyki-i-csi.png) · [Kontrole cyfrowe](head-delta-checks.json) · [Zapis źródeł](evidence/zrodla-repozytorium.json)
 
 [Zatwierdzony przód Oli](reference/approved-head-front-2026-11-26.jpg) · [Skos Oli](reference/ola-cat-reference.jpg) · [Sumy SHA-256](SHA256SUMS.txt) · [Odczyt native](native-head-readback.json)

@@ -93,6 +93,14 @@ Celem pozostaje prosty, zamknięty WAVEGO-kot do złożenia przez dwie osoby.
   ujęciach, co tworzy cień oprawy oka, a co jest wypukłością maski. Wygładzaj
   potwierdzoną wypukłość maski przy zachowanych osadzeniach i polach optycznych.
   [Przejście pod oczami](../HOBBY_COMPLETION_PLAN.md#przejście-pod-oczami-według-wzoru-oli).
+
+  Próby V26 i V27 pod oczami pozostawiły fałdy. Na tej samej geometrii V25
+  matowy grafit kołnierzy osłabił ciemny pas, a uskok i krzywizna pozostały.
+  Po odrzuceniu wyglądu całej twarzy prowadź jedną powierzchnię powłoki przez
+  policzki, boki nosa i okolice opraw, z zachowaniem rzeczywistych osadzeń.
+  W tych samych ujęciach sprawdź czytelność celowych szwów. Na wspólnych
+  przekrojach CAD osobno sprawdź ciągłość stycznych i krótkie fale powierzchni.
+  [Zlecenie całej twarzy](../HOBBY_COMPLETION_PLAN.md#gładka-twarz-robota-oli--do-2811-0900-warszawa).
 - **LL18-5 — master odpowiada za kierunek i uczciwy postęp.** Odbieraj rozwiązany
   problem całości, nie liczbę plików, testów, lokalnych STL czy pozytywny tekst.
   Gdy iteracja nie zmniejsza głównej blokady, zmień następne zadanie.
