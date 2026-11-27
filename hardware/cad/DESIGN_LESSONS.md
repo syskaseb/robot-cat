@@ -71,6 +71,23 @@ Celem pozostaje prosty, zamknięty WAVEGO-kot do złożenia przez dwie osoby.
   Osobna wkładka nosa może optycznie zlewać się z maską, gdy zagłębienia w rzucie
   dochodzą do jej brzegu. W obu skosach sprawdź rzeczywisty obrys materiału nosa
   i położenie zagłębień względem niego. [Korekta użytkownika w karcie](../HOBBY_COMPLETION_PLAN.md#korekta-pyszczka--linia-dolnej-szczęki-2711).
+
+  Przed pomiarem i zleceniem zaznacz osobno dolny brzeg poduszki (górny,
+  jasnoniebieski łuk na planszy) oraz rzeczywisty dolny obrys brody.
+  Pas 20–25 px w kolumnach x1015–1055 określa relację łuków w skosie.
+  Głębokość 3D pozostaje z tego zdjęcia nieznana. Poprzednia korekta odsunęła
+  linię od poduszki, a użytkownik wskazał na pełną bryłę brody tuż pod nią.
+  Oceniaj oba łuki i przyleganie brody do poduszek, bo mocniejsza kreska
+  i głębsze cofnięcie samej strefy nie rozstrzygają kształtu.
+  [Korekta w karcie](../HOBBY_COMPLETION_PLAN.md#broda-tuż-pod-pyskiem-oli--praca-2711-do-2000-warszawa).
+
+  W V21 pas przy dalszej poduszce zbliżył się do wzoru, lecz pojawiła się druga
+  fałda w przodzie i obu skosach, a lokalna ścianka spadła z 1,21 do 1,12 mm.
+  W V22 (`a29e7e99`) wspólna powierzchnia poduszek i brody usunęła fałdę
+  i zachowała ściankę ok. 1,20 mm, przy różnicy pasa o 3–5 px w jednym rzucie.
+  Najpierw oceń cały kształt w kilku ujęciach i grubość w zmienionym przekroju.
+  Dopiero wtedy dopracuj odchylenie rzutu na istniejącej powierzchni, jak w V23.
+  [Odbiory i decyzja w karcie](../HOBBY_COMPLETION_PLAN.md#broda-tuż-pod-pyskiem-oli--praca-2711-do-2000-warszawa).
 - **LL18-5 — master odpowiada za kierunek i uczciwy postęp.** Odbieraj rozwiązany
   problem całości, nie liczbę plików, testów, lokalnych STL czy pozytywny tekst.
   Gdy iteracja nie zmniejsza głównej blokady, zmień następne zadanie.

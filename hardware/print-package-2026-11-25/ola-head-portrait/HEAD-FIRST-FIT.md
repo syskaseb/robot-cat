@@ -1,17 +1,19 @@
 # Głowa robota według projektu Oli
 
-**Złożenie 9f88f007 · 655 obiektów · cyfrowy zestaw do pierwszej przymiarki.**
+**Złożenie 36768583 · 655 obiektów · cyfrowy zestaw do pierwszej przymiarki.**
 
 [FreeCAD](whole-cat26-ola-head-portrait.FCStd) · [Indeks 13 STL](head-print-index.json) · [Porównanie z Olą](comparison/wzor-i-nowa-glowa.png) · [Osiem ujęć głowy](comparison/profile-pyszczka.png) · [Osiem ujęć robota](comparison/osiem-ujec.png)
 
-Pod obiema poduszkami pyszczka widać linię zamknięcia. Zaraz za nią dolna część cofa się miejscowo o 1,85 mm. Nadal jest jednym wydrukiem z maską. Efekt widać również w neutralnym macie. U Oli krawędź żuchwy ma mocniejszy kontrast. [Linia zamknięcia przed i po](comparison/linia-zamkniecia-przed-i-po.png)
+Górna linia biegnie po dolnym brzegu obu poduszek pod wąsami. Drugi, niższy łuk to obrys wypukłej brody. Poduszki i broda spotykają się w jednej powierzchni maski. Na obu skosach blisko styku widać krótki cień pod poduszką. Przód styka się w jednym punkcie, a od spodu powierzchnia schodzi bez dodatkowego zawinięcia.
 
-W osobnej wkładce nosa zagłębienia dostały ciągły brązowy brzeg. W skosie środek bliższego jest teraz około 4,7 px od widocznej krawędzi, wcześniej 1,6 px. W szerokim odczycie najwęższy widoczny pas ma około 1,4 px. Z przodu oba środki są głębiej wewnątrz obrysu niż u Oli. [Zbliżenia nosa z trzech stron](comparison/nosek-zblizenia.png) · [Zagłębienia i pas brązowego materiału](comparison/nosek-pas-materialu.png)
+W sześciu przekrojach CAD cofnięcie brody przy linii pyska względem poduszek zmalało z 16,5–17,3 do 7,4–8,9 mm. W skosie przy dalszej poduszce pas mierzy około 27 px, przy około 23–25 px na zdjęciu Oli. Niewielkie zmiany kąta kamery wpływają szczególnie na najdalszy punkt przebiegu. Głębokość profilu bocznego jest rekonstrukcją z dwóch dostępnych rzutów.
 
-Oba wydruki pozostają zamkniętymi siatkami. Za ślepymi zagłębieniami pozostaje około 4,0 mm materiału po osi. Najcieńsza próbka maski przy brodzie ma 2,14 mm, a przy policzku 1,20 mm. Minimalny cyfrowy luz wsuwania nosa to 0,135 mm. Oba pola optyczne zostały sprawdzone. Po korekcie rantu pełny test siatki nosa potwierdził zero przecinających się par trójkątów. Po wydruku sprawdź osadzenie wkładki.
+[Domknięcie w obu skosach i z przodu](comparison/domkniecie-brody.png) · [Dwa łuki u Oli i w CAD](comparison/broda-dwie-krzywe.png) · [Oznaczenia na zdjęciu Oli](comparison/broda-krzywe-wzoru.png) · [Rzeczywiste przekroje maski](comparison/broda-profile.png)
+
+Najmniejsza próbka ściany wynosi 1,20 mm. Cyfrowa dolna granica prześwitu dla zmiany w ruchu wynosi 1,54 mm przy przedniej ramie. W istniejącej orientacji maski pyskiem do góry zmiana nie dodała powierzchni skierowanej w dół o nachyleniu poniżej 45° względem stołu. Przymiarka pozostaje fizyczna.
 
 
-[Pomiary na aktualnej powierzchni](evidence/finalna-zuchwa-i-nosek.json) · [Pomiary poprzedniego grzbietu](pomiary-proporcji.json) · [Porównanie poprzedniej korekty bocznego styku](comparison/styk-nosa-profile.png)
+[Pomiary aktualnej brody](evidence/broda-pod-poduszkami.json) · [Poprzedni etap żuchwy i nosa](evidence/finalna-zuchwa-i-nosek.json) · [Proporcje z wcześniejszych etapów](pomiary-proporcji.json)
 
 ## Okrągły wlot kamery
 
@@ -23,6 +25,6 @@ Ciemna oprawa kamery ma teraz okrągły tylny wlot i łagodne przejście w stron
 2. Zamknij tył głowy i załóż kołnierz przy położeniu neutralnym. Sprawdź ręcznie skręt ±20° i pochylenie ±10°, pola widzenia i styk nosa. Dolne cyfrowe ograniczenie przy zachowanym kołnierzu wynosi 0,08 mm.
 3. Przymierz fabryczną taśmę CSI 300 mm. Model uwzględnia 10 mm na oba końce, 290 mm wolnego odcinka i około 7 mm ślizgu w prowadnicy. Sprawdź dojście do obu złączy i swobodny przesuw w skrajnych pozach po zamknięciu.
 
-Wszystkie 13 STL mieszczą się w polu 256 × 256 × 256 mm z rezerwą na 8 mm brimu na każdą stronę i 8 mm wysokości podpór. Obwiednia maski wynosi 185,79 × 192,79 × 99,34 mm. Kolory PETG są w indeksie. [Montaż i taśma](comparison/przekroj-optyki-i-csi.png) · [Kontrole cyfrowe](head-delta-checks.json) · [Zapis źródeł](evidence/zrodla-repozytorium.json)
+Wszystkie 13 STL mieszczą się w polu 256 × 256 × 256 mm z rezerwą na 8 mm brimu na każdą stronę i 8 mm wysokości podpór. Obwiednia maski wynosi 187,62 × 192,79 × 99,34 mm. Kolory PETG są w indeksie. [Montaż i taśma](comparison/przekroj-optyki-i-csi.png) · [Kontrole cyfrowe](head-delta-checks.json) · [Zapis źródeł](evidence/zrodla-repozytorium.json)
 
 [Zatwierdzony przód Oli](reference/approved-head-front-2026-11-26.jpg) · [Skos Oli](reference/ola-cat-reference.jpg) · [Sumy SHA-256](SHA256SUMS.txt) · [Odczyt native](native-head-readback.json)
