@@ -1,6 +1,6 @@
 # Głowa Mruczka według planszy Oli
 
-[Cały robot w FreeCAD](Glowa-Oli.FCStd) · [Porównanie z Olą](widoki/Ola-i-CAD.png) · [Obrys na oryginale](widoki/obrys-Ola-CAD.png) · [Kark w ruchu](widoki/kark-i-ruch.png) · [Dziewięć STL](STL/)
+[Cały robot w FreeCAD](Glowa-Oli.FCStd) · [Ola, V45 i nowy profil](widoki/Ola-V45-nowa-glowa.png) · [Przód i bok z Olą](widoki/Ola-i-CAD.png) · [Obrys na oryginale](widoki/obrys-Ola-CAD.png) · [Kark w ruchu](widoki/kark-i-ruch.png) · [Dziewięć STL](STL/)
 
 **Wzór i wynik.** Jedynym źródłem proporcji jest panel „Wymiary” na stronie 6 projektu Oli. Kotwy to środki oczu i wysokość uszu. Rozstaw 21 px odpowiada 80 mm. W skosie 17°/4° średnia odległość obrysu czoło–nos–broda od śladu na planszy wynosi 1.06 px. W profilu 0°/0° wynosi 3.08 px. Kąt oryginalnej kamery i głębokość policzków są przybliżone. W wierszach 14 i 16 wewnętrzny brzeg uszu wypada 11,93 i 10,72 px od osi. Zagłębienie muszli za cięciwą rantu wynosi tam 7,0 i 9,8 mm. [Plansza źródłowa](referencja/plansza-wymiarowa.png) · [Dwa światła](widoki/oba-swiatla.png)
 
@@ -11,6 +11,8 @@
 **Weryfikacja cyfrowa.** Ponowne otwarcie potwierdziło dziewięć zamkniętych części i 289 osadzonych elementów korpusu. Kołnierz ma jedną składową po krawędziach. Największy wymiar pojedynczego STL wynosi 237.8 mm na stole 256 mm, z rezerwą na brim i podpory. Lokalne pomiary ścian wynoszą 2.52–3.36 mm. W pozycji neutralnej tuleja skrętu i adapter D20_F0 nachodzą na siebie o **176.6 mm³**. Na tym samym adapterze pierwotna tuleja miała 176.8 mm³ przecięcia. Pełny ruch pozostaje warunkowy. [Pomiar na niesimplifikowanym modelu](pomiary/dokladne-styki.json). Przez szczeliny ruchowe miejscami widać osprzęt, m.in. serwo pochylenia (90 px w skosie neutralnym 760 × 740). [Orientacje STL](STL/orientacje.json) · [Ściany](pomiary/probki-sciany.json) · [Osłony](pomiary/przeswity-oslon.json) · [Widoczność części](pomiary/widocznosc-w-szczelinach.json)
 
 **Do sprawdzenia bez zasilania.** CSI ma 300 mm, w tym 290 mm wolnej taśmy. Przy −20°/+5° odstęp od modelowanej obwiedni 16,8 × 1,8 mm wynosi 0.002 mm. Tu potrzebna jest rzeczywista przymiarka. Zmierzyć oddzielnie EXT011–014 do JP3. Projekt z końcami wymaga około 656, 644, 657, 641 mm. Cztery izolacje w modelu mijają klips CSI o co najmniej 0.338 mm. Przy +20°/−10° żyły EXT013 i EXT014 przecinają tylny brzeg stałej osłony. Największe przecięcie wynosi 19.7 mm³ na EXT013. Przy przymiarce sprawdzić też prowadzenie w tym miejscu. [Cztery rzeczywiste średnice przy osłonie](pomiary/zyly-przy-kolnierzu.json). [CSI przy dachu](pomiary/csi-przy-dachu.json) · [Przewody ToF](pomiary/ToF-przebieg.json)
+
+**Granica gotowości.** Głowę można ocenić wizualnie i przymierzyć bez zasilania. Wycięcie miejsca na nieruchomy uchwyt bezpiecznika F0 otworzyło tuleję na łuku 62,5°. Przy skrajnym położeniu dodatkowe miejsce dla przewodu EXT013 zostawiło 0,23 mm z początkowych 2,21 mm ścianki kołnierza. Z tego powodu dołączony model zachowuje pełne ścianki. Przed montażem ruchomym trzeba zmienić wzajemne położenie uchwytu i tulei oraz sposób przeprowadzenia dwóch żył obok kołnierza. [Przekroje obu miejsc](widoki/przekroj-tulei-i-kolnierza.png) · [Pomiary próby](pomiary/proba-przeswitu-tulei.json)
 
 ## Odtworzenie z checkoutu
 
