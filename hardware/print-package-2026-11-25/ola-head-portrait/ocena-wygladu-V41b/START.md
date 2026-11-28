@@ -8,6 +8,10 @@ W V41b wspólny łuk Béziera łączy boki gniazda i wkładki z zachowaniem kier
 
 [Wykres krawędzi obu wkładek w milimetrach](przekroje.png) · [Przód i oba skosy](przod-i-skosy.png) · [Oba profile](oba-profile.png) · [Pięć pełnych ujęć](widoki)
 
+## Przymiarka i kontrola tyłu
+
+[Jedna para do przymiarki prawego ucha](kupon-prawego-ucha/PRZYMIARKA.md) odtwarza najmniejszy odstęp 0,092 mm przy dolnej nasadzie. [Tył, góra, oba tylne skosy i cały kot](tyl-gora-caly-kot.png) pokazują wszystkie 424 widoczne części V41b w stałym oświetleniu. Z tyłu ogon i tułów przesłaniają środkową część karku. Na obu skosach grzbiety uszu biegną pojedynczym łukiem. Za nasadą widać rzeczywistą granicę czaszki i osłony Ola_Pitchback.
+
 ## Kształt i osadzenie
 
 - W poziomych przekrojach czaszki od Z 224,70 do 242,70 mm przednie, tylne i boczne skrajne punkty pokrywają się z V41. W obu uszach oś końcowych 3,85 mm nadal przesuwa się o 1,51 mm ku nosowi. Materiał w rzędzie 180 na obu skosach nadal zajmuje 94 z 210 pikseli dla dalszej wkładki.
