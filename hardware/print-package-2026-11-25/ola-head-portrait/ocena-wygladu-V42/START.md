@@ -2,6 +2,10 @@
 
 [Otwórz złożenie FreeCAD](V42-uszy.FCStd) · [Porównaj V41b i V42 w tej samej skali](V41b-V42-przod-skos-profile.png) · [Pięć widoków z ponownego odczytu](widoki)
 
+[Cała głowa Oli obok V41b i V42](Ola-V41b-V42-porownanie-glowy.png) · [Nos, poduszki wąsowe i broda Oli obok V42](Ola-V42-nos-poduszki-broda.png)
+
+W obu porównaniach skalę i położenie wyznaczają środki oczu. Przednie ujęcie Oli jest ucięte u dołu. Dolny obrys brody widać na skosie w dolnym rzędzie zbliżenia.
+
 [Obrót głowy V42, MP4, 7,3 s](V42-obrot-glowy.mp4) · [Cały kot V42 w ujęciu trzy czwarte](V42-caly-kot.png)
 
 Kamera przechodzi od lewego profilu przez przód do prawego profilu, 6° ponad poziomem. Kadr i światło są stałe. Po odczycie MP4 potwierdzono lewy profil w klatce 1, przód w klatce 37 i prawy profil w klatce 73.
