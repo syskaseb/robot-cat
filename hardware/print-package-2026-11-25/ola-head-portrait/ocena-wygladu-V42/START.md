@@ -2,6 +2,10 @@
 
 [Otwórz złożenie FreeCAD](V42-uszy.FCStd) · [Porównaj V41b i V42 w tej samej skali](V41b-V42-przod-skos-profile.png) · [Pięć widoków z ponownego odczytu](widoki)
 
+[Obrót głowy V42, MP4, 7,3 s](V42-obrot-glowy.mp4) · [Cały kot V42 w ujęciu trzy czwarte](V42-caly-kot.png)
+
+Kamera przechodzi od lewego profilu przez przód do prawego profilu, 6° ponad poziomem. Kadr i światło są stałe. Po odczycie MP4 potwierdzono lewy profil w klatce 1, przód w klatce 37 i prawy profil w klatce 73.
+
 Oba czubki muszli podniesiono z 242,7495 do **245,7495 mm**. Ich pozycje X i Y oraz rozstaw 140,9043 mm pokrywają się z V41b. Szczyty obu wymiennych wkładek podniosły się z 237,0639 do 240,0639 mm.
 
 Wysokość rośnie płynnie od powierzchni położonej nad nasadami. Ten sam przyrost zależny od |Y| i Z zastosowano do muszli, gniazd i wkładek. Powyżej dawnej wysokości 233 mm cała geometria jest przesunięta sztywno o 3 mm. Czubki obu uszu na ostatnich 3,85 mm kierują się o 1,51 mm ku nosowi. Górne krawędzie obu wkładek mają pojedynczy łuk.
