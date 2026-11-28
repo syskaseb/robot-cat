@@ -1,0 +1,918 @@
+{
+  "Ola_Cranium": {
+    "tested_bed_oriented_triangles_identical": true,
+    "byte_identical": false
+  },
+  "Ola_Ear_Inlay_L": {
+    "tested_bed_oriented_triangles_identical": true,
+    "byte_identical": false
+  },
+  "Ola_Ear_Inlay_R": {
+    "tested_bed_oriented_triangles_identical": true,
+    "byte_identical": false
+  },
+  "native-readback": {
+    "sha256": "a2c0664ce8903041618c12b7638138c706bb4fd5c92bde0ce724c15722b1a123",
+    "seed_sha256": "42d9dd6d0caf28be6b641717d1b6132cf659d851367697743562fb639e7f6591",
+    "objects": 655,
+    "unchanged_native_archive_payloads": 3464,
+    "changed_print_meshes": {
+      "Ola_Cranium": {
+        "sha256": "0eaa3a8386a7c9ff4b9c18d4f03e3a72a4ec454e0a3a312dc2c43787847c0f95",
+        "faces": 684880,
+        "old_faces_removed": 130003,
+        "new_faces": 232673,
+        "unchanged_seed": 452207,
+        "changed_bounds": [
+          [
+            -221.1739044189453,
+            -86.58660888671875,
+            155.19503784179688
+          ],
+          [
+            -163.76651000976562,
+            86.58660888671875,
+            242.74949645996094
+          ]
+        ]
+      },
+      "Ola_Ear_Inlay_L": {
+        "sha256": "2e4a729052df1165b364b64988cbbadab5f6fc991afd7a3d3c64f268fe782878",
+        "faces": 36864,
+        "old_faces_removed": 70620,
+        "new_faces": 36864,
+        "unchanged_seed": 0,
+        "changed_bounds": [
+          [
+            -193.50233459472656,
+            45.16671371459961,
+            173.5916748046875
+          ],
+          [
+            -179.22767639160156,
+            82.24007415771484,
+            239.38462829589844
+          ]
+        ]
+      },
+      "Ola_Ear_Inlay_R": {
+        "sha256": "fee068f75cddc9cb4f0e74933c9f0e22435ec1ef6e386be0d1d5d6713f70d3c3",
+        "faces": 36864,
+        "old_faces_removed": 71626,
+        "new_faces": 36864,
+        "unchanged_seed": 0,
+        "changed_bounds": [
+          [
+            -193.50250244140625,
+            -82.24007415771484,
+            173.54750061035156
+          ],
+          [
+            -179.22767639160156,
+            -45.16609573364258,
+            239.38462829589844
+          ]
+        ]
+      }
+    },
+    "supplier_ToF_appearance_sha256": "f0be67ce8f7ac932477fb6a287f405cb678d4891e850e96b255a4c84ac992e67",
+    "ToF_faces": 921,
+    "changed_members": [
+      "Document.xml",
+      "Ola_Cranium_MeshKernel.bms",
+      "Ola_Ear_Inlay_L_MeshKernel9.bms",
+      "Ola_Ear_Inlay_R_MeshKernel10.bms"
+    ],
+    "factory_camera_preserved": true,
+    "physical_pass": false
+  },
+  "print-delta": {
+    "Ola_Cranium": {
+      "stl_sha256": "b4596f0395172eb3a0eb42ae94259169b33c04ac5b4e4aa2ad220fabcaedb7b8",
+      "world_stl_sha256": "0eaa3a8386a7c9ff4b9c18d4f03e3a72a4ec454e0a3a312dc2c43787847c0f95",
+      "oriented_native_faces_match_world_STL": true,
+      "faces": 684880,
+      "bed_dimensions_mm": [
+        171.63648986816406,
+        176.7882080078125,
+        91.03083801269531
+      ],
+      "with_allowance_mm": [
+        187.63648986816406,
+        192.7882080078125,
+        99.03083801269531
+      ],
+      "rotation_xyzw": [
+        0.0,
+        0.7071067811865476,
+        0.0,
+        0.7071067811865476
+      ],
+      "translation_mm": [
+        -156.9312553405762,
+        0.00556182861328125,
+        -161.1499938964844
+      ],
+      "max_bed_roundoff_mm": 3.8146972514141453e-06
+    },
+    "Ola_Ear_Inlay_L": {
+      "stl_sha256": "6e00a1e429ea5ac6cd86662b2928e8bc17380d6c52b4fdc1cb03b855abd7c20d",
+      "world_stl_sha256": "2e4a729052df1165b364b64988cbbadab5f6fc991afd7a3d3c64f268fe782878",
+      "oriented_native_faces_match_world_STL": true,
+      "faces": 36864,
+      "bed_dimensions_mm": [
+        59.14800262451172,
+        37.073360443115234,
+        32.3241081237793
+      ],
+      "with_allowance_mm": [
+        75.14800262451172,
+        53.073360443115234,
+        40.3241081237793
+      ],
+      "rotation_xyzw": [
+        0.0,
+        0.5429711422678015,
+        0.0,
+        0.8397513552620197
+      ],
+      "translation_mm": [
+        -111.85974603917138,
+        -63.70339393615723,
+        -238.95577865432
+      ],
+      "max_bed_roundoff_mm": 1.712805101306003e-06
+    },
+    "Ola_Ear_Inlay_R": {
+      "stl_sha256": "98947dddce9181e33834cc2be2f88cc89315c31c5264951a776f318d0252524f",
+      "world_stl_sha256": "fee068f75cddc9cb4f0e74933c9f0e22435ec1ef6e386be0d1d5d6713f70d3c3",
+      "oriented_native_faces_match_world_STL": true,
+      "faces": 36864,
+      "bed_dimensions_mm": [
+        59.167320251464844,
+        37.073978424072266,
+        32.34577178955078
+      ],
+      "with_allowance_mm": [
+        75.16732025146484,
+        53.073978424072266,
+        40.34577178955078
+      ],
+      "rotation_xyzw": [
+        0.0,
+        0.5429711422678015,
+        0.0,
+        0.8397513552620197
+      ],
+      "translation_mm": [
+        -111.85013750954856,
+        63.70308494567871,
+        -238.9341167615713
+      ],
+      "max_bed_roundoff_mm": 1.855416172702462e-06
+    }
+  },
+  "continuous-fit": {
+    "V41": {
+      "Ola_Ear_Inlay_L": {
+        "min_signed_axial_gap_mm": 0.36695653680750245,
+        "tightest_yz_mm": [
+          70.40775054170267,
+          184.51208556369588
+        ],
+        "broadphase_detailed_pairs": 308034,
+        "cutoff_mm": 0.5
+      },
+      "Ola_Ear_Inlay_R": {
+        "min_signed_axial_gap_mm": 0.3654653928136387,
+        "tightest_yz_mm": [
+          -70.42764285764326,
+          184.4240863358017
+        ],
+        "broadphase_detailed_pairs": 302037,
+        "cutoff_mm": 0.5
+      }
+    }
+  },
+  "inlay-step-fit": {
+    "Ola_Ear_Inlay_L": {
+      "overlap_mm3_at_x": {
+        "-25.0": 0.0,
+        "-17.0": 0.0,
+        "-12.0": 0.0,
+        "-8.0": 0.0,
+        "-5.0": 0.0,
+        "-3.0": 0.0,
+        "-2.0": 0.0,
+        "-1.0": 0.0,
+        "-0.5": 0.0,
+        "-0.2": 0.0,
+        "0.0": 0.0
+      },
+      "seated_nearest_3D_gap_mm": 0.09788511535484597
+    },
+    "Ola_Ear_Inlay_R": {
+      "overlap_mm3_at_x": {
+        "-25.0": 0.0,
+        "-17.0": 0.0,
+        "-12.0": 0.0,
+        "-8.0": 0.0,
+        "-5.0": 0.0,
+        "-3.0": 0.0,
+        "-2.0": 0.0,
+        "-1.0": 0.0,
+        "-0.5": 0.0,
+        "-0.2": 0.0,
+        "0.0": 0.0
+      },
+      "seated_nearest_3D_gap_mm": 0.09180377506887347
+    }
+  },
+  "wall-certified": {
+    "Ola_Ear_Inlay_L": {
+      "rear_face_samples": 2000,
+      "normal_liner": {
+        "n": 2000,
+        "min_mm": 0.8100640374531008,
+        "q05_mm": 0.9127597805239497,
+        "median_mm": 1.118478611872797
+      },
+      "normal_floor_back": {
+        "n": 2000,
+        "min_mm": 1.6490440582690893,
+        "q05_mm": 4.62512017326794,
+        "median_mm": 6.945152874869613
+      },
+      "seat_ray": {
+        "n": 2000,
+        "min_mm": 0.24404941189214138,
+        "q05_mm": 0.28375332820382393,
+        "median_mm": 0.34635650958666475
+      },
+      "closest_floor_exit": [
+        1.6490440582690893,
+        [
+          -185.05719707944664,
+          73.04467706520111,
+          235.90756128041502
+        ],
+        [
+          -183.7444575913613,
+          73.86609391920457,
+          236.47442607425313
+        ]
+      ]
+    },
+    "Ola_Ear_Inlay_R": {
+      "rear_face_samples": 2000,
+      "normal_liner": {
+        "n": 2000,
+        "min_mm": 0.8067481613711065,
+        "q05_mm": 0.9116285605061539,
+        "median_mm": 1.1195054281217394
+      },
+      "normal_floor_back": {
+        "n": 2000,
+        "min_mm": 1.6018884026027442,
+        "q05_mm": 4.60275156162187,
+        "median_mm": 6.941230156243597
+      },
+      "seat_ray": {
+        "n": 2000,
+        "min_mm": 0.24497024602951573,
+        "q05_mm": 0.28344395227110414,
+        "median_mm": 0.3462046854868909
+      },
+      "closest_floor_exit": [
+        1.6018884026027442,
+        [
+          -183.42073568685777,
+          -69.79855755868087,
+          235.2539603757149
+        ],
+        [
+          -181.965318042008,
+          -70.02461308554847,
+          235.88380546160963
+        ]
+      ]
+    }
+  },
+  "world-exact": {
+    "worldOla_Cranium1": {
+      "active": 116582,
+      "near": 131069,
+      "result": {
+        "inclusive_AABB_pairs": 989681,
+        "exact_intersections": [],
+        "faces": 131069
+      }
+    },
+    "worldOla_Cranium-1": {
+      "active": 116091,
+      "near": 132172,
+      "result": {
+        "inclusive_AABB_pairs": 986271,
+        "exact_intersections": [],
+        "faces": 132172
+      }
+    },
+    "worldOla_Ear_Inlay_L1": {
+      "active": 36864,
+      "near": 36864,
+      "result": {
+        "inclusive_AABB_pairs": 380713,
+        "exact_intersections": [],
+        "faces": 36864
+      }
+    },
+    "worldOla_Ear_Inlay_R-1": {
+      "active": 36864,
+      "near": 36864,
+      "result": {
+        "inclusive_AABB_pairs": 380780,
+        "exact_intersections": [],
+        "faces": 36864
+      }
+    }
+  },
+  "bed-exact": {
+    "bedOla_Cranium1": {
+      "active": 116582,
+      "near": 131069,
+      "result": {
+        "inclusive_AABB_pairs": 989681,
+        "exact_intersections": [],
+        "faces": 131069
+      }
+    },
+    "bedOla_Cranium-1": {
+      "active": 116091,
+      "near": 132172,
+      "result": {
+        "inclusive_AABB_pairs": 986271,
+        "exact_intersections": [],
+        "faces": 132172
+      }
+    },
+    "bedOla_Ear_Inlay_L1": {
+      "active": 36864,
+      "near": 36864,
+      "result": {
+        "inclusive_AABB_pairs": 368879,
+        "exact_intersections": [],
+        "faces": 36864
+      }
+    },
+    "bedOla_Ear_Inlay_R-1": {
+      "active": 36864,
+      "near": 36864,
+      "result": {
+        "inclusive_AABB_pairs": 368933,
+        "exact_intersections": [],
+        "faces": 36864
+      }
+    }
+  },
+  "measure-base": {
+    "skos": {
+      "y": 180,
+      "bands": [
+        [
+          712,
+          739,
+          "Ola_Cranium"
+        ],
+        [
+          740,
+          874,
+          "Ola_Ear_Inlay_R"
+        ],
+        [
+          875,
+          883,
+          "Ola_Cranium"
+        ]
+      ],
+      "total": 172,
+      "inlay": 135,
+      "fraction": 0.7848837209302325
+    },
+    "przeciwskos": {
+      "y": 180,
+      "bands": [
+        [
+          266,
+          274,
+          "Ola_Cranium"
+        ],
+        [
+          275,
+          409,
+          "Ola_Ear_Inlay_L"
+        ],
+        [
+          410,
+          437,
+          "Ola_Cranium"
+        ]
+      ],
+      "total": 172,
+      "inlay": 135,
+      "fraction": 0.7848837209302325
+    },
+    "przod-lewy": {
+      "y": 220,
+      "bands": [
+        [
+          157,
+          173,
+          "Ola_Cranium"
+        ],
+        [
+          174,
+          370,
+          "Ola_Ear_Inlay_L"
+        ],
+        [
+          371,
+          393,
+          "Ola_Cranium"
+        ]
+      ],
+      "total": 237,
+      "inlay": 197,
+      "fraction": 0.8312236286919831
+    },
+    "przod-prawy": {
+      "y": 220,
+      "bands": [
+        [
+          756,
+          778,
+          "Ola_Cranium"
+        ],
+        [
+          779,
+          975,
+          "Ola_Ear_Inlay_R"
+        ],
+        [
+          976,
+          992,
+          "Ola_Cranium"
+        ]
+      ],
+      "total": 237,
+      "inlay": 197,
+      "fraction": 0.8312236286919831
+    },
+    "tip1": [
+      {
+        "z_mm": 231.9,
+        "front_x": -189.79882223012368,
+        "rear_x": -177.25070504695645,
+        "center_x": -183.52476363854007
+      },
+      {
+        "z_mm": 232.7,
+        "front_x": -189.7321646584572,
+        "rear_x": -177.43819161706838,
+        "center_x": -183.5851781377628
+      },
+      {
+        "z_mm": 234.7,
+        "front_x": -189.44117840060653,
+        "rear_x": -178.2877008352327,
+        "center_x": -183.86443961791963
+      },
+      {
+        "z_mm": 236.7,
+        "front_x": -189.1411912995003,
+        "rear_x": -180.02968611957536,
+        "center_x": -184.5854387095378
+      },
+      {
+        "z_mm": 238.7,
+        "front_x": -188.7879046540069,
+        "rear_x": -181.9501893222963,
+        "center_x": -185.36904698815158
+      },
+      {
+        "z_mm": 240.7,
+        "front_x": -187.7016497392958,
+        "rear_x": -181.91786452225548,
+        "center_x": -184.80975713077564
+      },
+      {
+        "z_mm": 241.7,
+        "front_x": -186.6167916747742,
+        "rear_x": -182.0731415550658,
+        "center_x": -184.34496661492
+      },
+      {
+        "z_mm": 242.3,
+        "front_x": -185.72829396573238,
+        "rear_x": -182.44122034402258,
+        "center_x": -184.08475715487748
+      },
+      {
+        "z_mm": 242.55,
+        "front_x": -185.20893059876457,
+        "rear_x": -182.73366791207258,
+        "center_x": -183.97129925541856
+      }
+    ],
+    "tip-1": [
+      {
+        "z_mm": 231.9,
+        "front_x": -189.8290124776852,
+        "rear_x": -177.24563969729297,
+        "center_x": -183.53732608748908
+      },
+      {
+        "z_mm": 232.7,
+        "front_x": -189.74414166314364,
+        "rear_x": -177.4446020781203,
+        "center_x": -183.59437187063196
+      },
+      {
+        "z_mm": 234.7,
+        "front_x": -189.4332685953805,
+        "rear_x": -178.27079758524883,
+        "center_x": -183.85203309031465
+      },
+      {
+        "z_mm": 236.7,
+        "front_x": -189.16065334108362,
+        "rear_x": -180.0503018265387,
+        "center_x": -184.60547758381117
+      },
+      {
+        "z_mm": 238.7,
+        "front_x": -188.79974100163253,
+        "rear_x": -181.94292769528627,
+        "center_x": -185.3713343484594
+      },
+      {
+        "z_mm": 240.7,
+        "front_x": -187.7053313328315,
+        "rear_x": -181.92463021985043,
+        "center_x": -184.81498077634097
+      },
+      {
+        "z_mm": 241.7,
+        "front_x": -186.6076771527544,
+        "rear_x": -182.07870722275104,
+        "center_x": -184.34319218775272
+      },
+      {
+        "z_mm": 242.3,
+        "front_x": -185.73515279720093,
+        "rear_x": -182.43208178349494,
+        "center_x": -184.08361729034795
+      },
+      {
+        "z_mm": 242.55,
+        "front_x": -185.19021714163617,
+        "rear_x": -182.73450439453126,
+        "center_x": -183.96236076808373
+      }
+    ]
+  },
+  "measure-reopened": {
+    "skos": {
+      "y": 180,
+      "bands": [
+        [
+          676,
+          779,
+          "Ola_Cranium"
+        ],
+        [
+          780,
+          873,
+          "Ola_Ear_Inlay_R"
+        ],
+        [
+          874,
+          885,
+          "Ola_Cranium"
+        ]
+      ],
+      "total": 210,
+      "inlay": 94,
+      "fraction": 0.44761904761904764
+    },
+    "przeciwskos": {
+      "y": 180,
+      "bands": [
+        [
+          264,
+          275,
+          "Ola_Cranium"
+        ],
+        [
+          276,
+          369,
+          "Ola_Ear_Inlay_L"
+        ],
+        [
+          370,
+          473,
+          "Ola_Cranium"
+        ]
+      ],
+      "total": 210,
+      "inlay": 94,
+      "fraction": 0.44761904761904764
+    },
+    "przod-lewy": {
+      "y": 220,
+      "bands": [
+        [
+          157,
+          176,
+          "Ola_Cranium"
+        ],
+        [
+          177,
+          317,
+          "Ola_Ear_Inlay_L"
+        ],
+        [
+          318,
+          393,
+          "Ola_Cranium"
+        ]
+      ],
+      "total": 237,
+      "inlay": 141,
+      "fraction": 0.5949367088607594
+    },
+    "przod-prawy": {
+      "y": 220,
+      "bands": [
+        [
+          756,
+          831,
+          "Ola_Cranium"
+        ],
+        [
+          832,
+          972,
+          "Ola_Ear_Inlay_R"
+        ],
+        [
+          973,
+          992,
+          "Ola_Cranium"
+        ]
+      ],
+      "total": 237,
+      "inlay": 141,
+      "fraction": 0.5949367088607594
+    },
+    "tip1": [
+      {
+        "z_mm": 231.9,
+        "front_x": -191.84175937068412,
+        "rear_x": -177.26227645092567,
+        "center_x": -184.5520179108049
+      },
+      {
+        "z_mm": 232.7,
+        "front_x": -191.7785828965613,
+        "rear_x": -177.80816857597037,
+        "center_x": -184.79337573626583
+      },
+      {
+        "z_mm": 234.7,
+        "front_x": -191.69866553016593,
+        "rear_x": -179.35126148405527,
+        "center_x": -185.5249635071106
+      },
+      {
+        "z_mm": 236.7,
+        "front_x": -191.61616768880606,
+        "rear_x": -181.07976750984287,
+        "center_x": -186.34796759932448
+      },
+      {
+        "z_mm": 238.7,
+        "front_x": -191.3633523298806,
+        "rear_x": -182.91920993046065,
+        "center_x": -187.14128113017063
+      },
+      {
+        "z_mm": 240.7,
+        "front_x": -190.83640264409954,
+        "rear_x": -185.00778342136286,
+        "center_x": -187.9220930327312
+      },
+      {
+        "z_mm": 241.7,
+        "front_x": -190.35200076076092,
+        "rear_x": -186.2788977472499,
+        "center_x": -188.31544925400542
+      },
+      {
+        "z_mm": 242.3,
+        "front_x": -189.853926522871,
+        "rear_x": -187.2503873187644,
+        "center_x": -188.5521569208177
+      },
+      {
+        "z_mm": 242.55,
+        "front_x": -189.50497021088515,
+        "rear_x": -187.79786154767518,
+        "center_x": -188.65141587928017
+      }
+    ],
+    "tip-1": [
+      {
+        "z_mm": 231.9,
+        "front_x": -191.84175937068412,
+        "rear_x": -177.26227645092567,
+        "center_x": -184.5520179108049
+      },
+      {
+        "z_mm": 232.7,
+        "front_x": -191.7785828965613,
+        "rear_x": -177.80816857597037,
+        "center_x": -184.79337573626583
+      },
+      {
+        "z_mm": 234.7,
+        "front_x": -191.69866553016593,
+        "rear_x": -179.35126148405527,
+        "center_x": -185.5249635071106
+      },
+      {
+        "z_mm": 236.7,
+        "front_x": -191.61616768880606,
+        "rear_x": -181.07976750984287,
+        "center_x": -186.34796759932448
+      },
+      {
+        "z_mm": 238.7,
+        "front_x": -191.3633523298806,
+        "rear_x": -182.91920993046065,
+        "center_x": -187.14128113017063
+      },
+      {
+        "z_mm": 240.7,
+        "front_x": -190.83640264409954,
+        "rear_x": -185.00778342136286,
+        "center_x": -187.9220930327312
+      },
+      {
+        "z_mm": 241.7,
+        "front_x": -190.35200076076092,
+        "rear_x": -186.2788977472499,
+        "center_x": -188.31544925400542
+      },
+      {
+        "z_mm": 242.3,
+        "front_x": -189.853926522871,
+        "rear_x": -187.2503873187644,
+        "center_x": -188.5521569208177
+      },
+      {
+        "z_mm": 242.55,
+        "front_x": -189.50497021088515,
+        "rear_x": -187.79786154767518,
+        "center_x": -188.65141587928017
+      }
+    ]
+  },
+  "neighbor-reopened": {
+    "D21_Carrier": {
+      "base_mm3": 0.0,
+      "candidate_mm3": 0.0,
+      "new_mm3": 0.0
+    },
+    "D22_Root_L_HeadWasher": {
+      "base_mm3": 0.0,
+      "candidate_mm3": 0.0,
+      "new_mm3": 0.0
+    },
+    "D22_Root_L_Screw": {
+      "base_mm3": 0.0,
+      "candidate_mm3": 0.0,
+      "new_mm3": 0.0
+    },
+    "D22_Root_L_NutWasher": {
+      "base_mm3": 0.0,
+      "candidate_mm3": 0.0,
+      "new_mm3": 0.0
+    },
+    "D22_Root_L_Nut": {
+      "base_mm3": 0.0,
+      "candidate_mm3": 0.0,
+      "new_mm3": 0.0
+    },
+    "Ola_Pitchback": {
+      "base_mm3": 1.4324503487805128e-06,
+      "candidate_mm3": 1.4324503487805128e-06,
+      "new_mm3": 7.771561172376096e-16
+    }
+  },
+  "motion-added": {
+    "Ola_Fore_Collar": {
+      "cells": 303,
+      "local_facets": 521198,
+      "smallest_sample_mm": 2.539020824445828,
+      "guaranteed_clearance_mm": 0.1437434751642317,
+      "yaw_deg": [
+        -20.0,
+        20.0
+      ],
+      "pitch_deg": [
+        -10,
+        10
+      ]
+    },
+    "H19_FrontFrame_Print": {
+      "cells": 255,
+      "local_facets": 514144,
+      "smallest_sample_mm": 8.0,
+      "guaranteed_clearance_mm": 1.0,
+      "yaw_deg": [
+        -20.0,
+        20.0
+      ],
+      "pitch_deg": [
+        -10,
+        10
+      ]
+    },
+    "Ola_Neck_Sleeve": {
+      "cells": 9,
+      "local_facets": 191256,
+      "smallest_sample_mm": 4.113807337348502,
+      "guaranteed_clearance_mm": 1.0,
+      "yaw_deg": [
+        -0.0,
+        0.0
+      ],
+      "pitch_deg": [
+        -10,
+        10
+      ]
+    },
+    "D19D_YawSaddle": {
+      "cells": 0,
+      "guaranteed_clearance_mm": 1.0,
+      "method": "conservative swept box"
+    },
+    "MG92B_Head_pitch": {
+      "cells": 0,
+      "guaranteed_clearance_mm": 1.0,
+      "method": "conservative swept box"
+    }
+  },
+  "local-triangle-repair": {
+    "original_pairs": 72,
+    "remaining": [],
+    "vertices_moved": 21,
+    "max_move_mm": 0.00010789593218788873
+  },
+  "V41-scene": {
+    "Ola_Cranium": {
+      "replaced_old_faces": 274750,
+      "actual_faces": 684880,
+      "sha256_reopened_npz": "fc875081378784725292e1fb18a078820ca338741cc3304ddc21c31b444910f2",
+      "remaining_old_faces": 0
+    },
+    "Ola_Ear_Inlay_L": {
+      "replaced_old_faces": 30160,
+      "actual_faces": 36864,
+      "sha256_reopened_npz": "377c42265674b9d580d798d0c6d1cee7200c697ba885b8e7fac626974c5cb400",
+      "remaining_old_faces": 0
+    },
+    "Ola_Ear_Inlay_R": {
+      "replaced_old_faces": 30166,
+      "actual_faces": 36864,
+      "sha256_reopened_npz": "774e5bdc456ea0e55844a4cacd46beea3f54e295aeeffc37c39f97cef4ee7818",
+      "remaining_old_faces": 0
+    },
+    "Ola_Insert_Cam": {
+      "replaced_old_faces": 29122,
+      "actual_faces": 216924,
+      "sha256_reopened_npz": "a1c432b0072e43d626e9bdfd3afb81010cf863ed06f49391d58f87ff130630aa",
+      "remaining_old_faces": 0
+    },
+    "Ola_Nose": {
+      "replaced_old_faces": 8406,
+      "actual_faces": 34790,
+      "sha256_reopened_npz": "b2ca8866d07cde8618922c337c59eddbe72c48e6ad6efa2d2d6a4fb8a80cb745",
+      "remaining_old_faces": 0
+    },
+    "D21_ToF": {
+      "replaced_old_faces": 24472,
+      "supplier_geometry_sha256": "92c946a4a5b54a1636c84925cd3263fd961dc4b5d230fec5875a8c292355bf39",
+      "source_BRep_faces": 921
+    }
+  }
+}
