@@ -1,14 +1,30 @@
 # Głowa robota według projektu Oli
 
-**Złożenie 00c324eb · 655 obiektów · cyfrowy zestaw do pierwszej przymiarki.**
+**Wersja V34 · złożenie 43797f91 · 655 obiektów · 13 STL do pierwszej przymiarki.**
 
-[FreeCAD](whole-cat26-ola-head-portrait.FCStd) · [Indeks 13 STL](head-print-index.json) · [Porównanie z Olą](comparison/wzor-i-nowa-glowa.png) · [Osiem ujęć głowy](comparison/profile-pyszczka.png) · [Osiem ujęć robota](comparison/osiem-ujec.png)
+[Złożenie FreeCAD](whole-cat26-ola-head-portrait.FCStd) · [Indeks i pozycje druku](head-print-index.json) · [Zdjęcia Oli i model](comparison/wzor-i-nowa-glowa.png) · [Osiem ujęć głowy](comparison/profile-pyszczka.png) · [Osiem ujęć robota](comparison/osiem-ujec.png)
 
-## Gładkie przejście od czoła do nosa i policzków
+## Części do wymiany
+
+Względem V30 wymień maskę i wkładkę kamery. Użyj wersji obu części z tego samego indeksu. Wkładka ToF pochodzi z V30. Zaokrąglenie dolnej oprawy kamery i przyległy policzek mają wspólną prowadnicę. W osi dolnej oprawy różnica wysunięcia zmalała z 9,92 do 0,41 mm. Szew pozostaje widoczny na skosie. Po stronie ToF zachowano więcej materiału przy bocznym końcu gniazda. Tam nadal widać głębsze przejście.
+
+Poduszki mają łagodniejszy powrót do policzków. Na obu przekrojach przez wcześniejszą ukośną fałdę krzywizna utrzymuje jeden znak. Niżej przy bocznym brzegu pozostaje słabe załamanie, wyraźniejsze od strony ToF. Przekroje przez grzbiet nosa i środkowy styk ust pokrywają się z V30 w granicach dokładności obliczeń.
+
+[Wspólne światło i trzy pozy](comparison/twarz-V30-V34.png) · [Trzy pozy w macie](comparison/twarz-V30-V34-mat.png) · [Światło boczne](comparison/twarz-V30-V34-boczne.png) · [Przekroje połączeń](comparison/przekroje-opraw-i-poduszek.png) · [Dolny brzeg obu poduszek](comparison/dolna-krawedz-poduszek.png)
+
+## Przymiarka i optyka
+
+Wsuń od przodu wkładki, a następnie pierścienie. Sprawdź pełne oparcie od tyłu, swobodę wejścia i widok przez oba oczy. W cyfrowej próbie zmieniona geometria pozostawia wolną drogę montażu i oba modelowane pola optyczne. Najmniejsza zmierzona odległość na zmienionej podpartej ściance wynosi 1,53 mm. Dolna granica prześwitu względem H19 w zachowanym zakresie ruchu wynosi 1,539 mm. Działanie czujników i dopasowanie wydruków wymagają próby na sprzęcie.
+
+Widoki i plik FreeCAD pokazują rzeczywiste powierzchnie modułu Pololu 3417. Na zamocowanej płytce obszary optyczne leżą jeden nad drugim. Kolory pochodzą z dopasowania 921 ścian modelu producenta. Dokumentacja dostawcy jest dostępna pod adresem <https://www.pololu.com/product/3417/resources>.
+
+[Wyniki pomiarów i wsuwu](evidence/pomiary-V34.json) · [Indeksy zmienionych trójkątów FreeCAD](evidence/zmienione-trojkaty-V34.npz) · [Sumy plików](SHA256SUMS.txt)
+
+## Prowadnice grzbietu nosa w poprzedniej rewizji V30
 
 Przebudowana powierzchnia łączy dolne czoło, grzbiet nosa, policzki i górę poduszek wąsowych. Trzy pionowe prowadnice ograniczają nawrót profilu nad nosem. W trzech stałych przekrojach CAD, od jednej strony przez środek do drugiej, nadmiar obrotu stycznej na odcinku Z126–151 mm spadł z 83°, 42° i 121° do 27°, 10° i 34°. Wzór Oli i CAD zachowują około 41° od środka oka do końca nosa w rzucie od przodu. Pomiary przekrojów dotyczą modelu 3D.
 
-[Korekta grzbietu w matowym świetle z obu stron](comparison/wygladzenie-twarzy-mat.png). Krótki próg nad noskiem i skos pod kamerą nadal są widoczne. Wydruk do wymiany to maska. Osadzenia obu wkładek, oba pola optyczne i wewnętrzna ścianka pozostały zgodne w kontrolach cyfrowych. Pierwsza przymiarka obejmuje pełne wsunięcie wkładek i ruch głowy.
+[Korekta grzbietu w matowym świetle z obu stron](comparison/wygladzenie-twarzy-mat.png). Krótki próg nad noskiem i skos pod kamerą nadal są widoczne. W V30 wymieniono maskę. Osadzenia obu wkładek, oba pola optyczne i wewnętrzna ścianka pozostały zgodne w kontrolach cyfrowych. Pierwsza przymiarka obejmuje pełne wsunięcie wkładek i ruch głowy.
 
 [Przekroje](comparison/przekroje-wygladzenia-twarzy.png) · [Mapa krzywizn](comparison/krzywizna-twarzy-przed-i-po.png) · [Wyniki pomiarów](evidence/wygladzenie-twarzy.json)
 
