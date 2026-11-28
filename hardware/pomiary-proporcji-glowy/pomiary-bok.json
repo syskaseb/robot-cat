@@ -1,0 +1,709 @@
+{
+  "commit": "83691472ff29a0b8ec7398d152cf19624a6da06c",
+  "native_sha256": "75bea10342882ad59646ef52d0dc2501fc14e208c93bf865c378ef933f077f57",
+  "plansza_sha256": "aca317b06113a340837280a19868b88420f50a8a715a0b9ef02022abec61598b",
+  "kadr_xyxy": [
+    959,
+    75,
+    1030,
+    155
+  ],
+  "uklad": "Współrzędne środków pikseli w wycinku 71 × 80. Nos po lewej. u rośnie ku tyłowi, v w dół. Błąd dodatni = CAD dalej w prawo na tym samym v.",
+  "pomiar": "Źródło: interpolowane przecięcie luminancji 125/255; widoczny tył tylko v28..46. CAD: przecięcia krawędzi sylwetkowych wszystkich trójkątów ruchomej powłoki (oczy i nosek włącznie) z tą samą prostą v. Skrajne u przodu/tyłu zmierzone oddzielnie. Wspólne v w skosie oznacza wspólną wysokość obrazu; tylko w prawdziwym boku jest to płaszczyzna stałego Z. Tył widoczny: ostatni piksel części głowy w buforze głębi całego złożenia, krok 0,25 mm.",
+  "rejestracja": {
+    "kotwa": [
+      24.0,
+      41.0
+    ],
+    "opis": "Środek widocznego oka odczytany ręcznie w źródle, w CAD środek obwiedni widocznych pikseli bliższej ciemnej oprawy ToF. Każda kamera rejestrowana osobno. Bez dopasowania do nosa/brody. Jedna skala izotropowa.",
+    "skala_mm_na_px_umowna": 3.9516702203269367,
+    "pochodzenie_skali": "80/21 z rozstawu oczu CAD i frontu planszy, razy stosunek odcinków oko–ucho 34,75/33,5 z rzutów na planszy. Wymiary autora pozostają w px.",
+    "skala_bok_px_na_E": 20.244604316546763
+  },
+  "landmarki": {
+    "Ola": {
+      "E_oko": [
+        24.0,
+        41.0
+      ],
+      "T_ucho_bliskie": [
+        40.5,
+        7.229
+      ],
+      "F_ucho_dalsze": [
+        28.5,
+        7.929
+      ],
+      "N_najbardziej_przedni": [
+        7.982,
+        49.0
+      ],
+      "G_stop_umowny": [
+        15.356,
+        42.312
+      ],
+      "B_poczatek_spodu_10deg": [
+        18.25,
+        60.674
+      ],
+      "R_tyl_w_pasmie_28_46": [
+        58.241,
+        43.0
+      ],
+      "R_plaskie_wiersze_do_0_25px": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ]
+    },
+    "bok_0_0": {
+      "E_oko": [
+        24.0,
+        41.0
+      ],
+      "T_ucho_bliskie": [
+        45.333,
+        7.305
+      ],
+      "F_ucho_dalsze": [
+        45.333,
+        7.316
+      ],
+      "N_najbardziej_przedni": [
+        11.116,
+        49.003
+      ],
+      "N_czesc": "Nos",
+      "N_osobny_nosek": [
+        11.116,
+        49.003
+      ],
+      "G_stop_umowny": [
+        19.825,
+        42.679
+      ],
+      "B_poczatek_spodu_10deg": [
+        23.75,
+        61.274
+      ],
+      "R_tyl_w_pasmie_28_46": [
+        56.963,
+        39.25
+      ],
+      "os_konstrukcyjna_oprawy_xy_px": [
+        22.798,
+        40.905
+      ]
+    },
+    "skos_17_4": {
+      "E_oko": [
+        24.0,
+        41.0
+      ],
+      "T_ucho_bliskie": [
+        47.636,
+        7.704
+      ],
+      "F_ucho_dalsze": [
+        35.435,
+        4.932
+      ],
+      "N_najbardziej_przedni": [
+        8.531,
+        48.478
+      ],
+      "N_czesc": "Nos",
+      "N_osobny_nosek": [
+        8.531,
+        48.478
+      ],
+      "G_stop_umowny": [
+        17.138,
+        43.304
+      ],
+      "B_poczatek_spodu_10deg": [
+        20.75,
+        60.575
+      ],
+      "R_tyl_w_pasmie_28_46": [
+        55.476,
+        29.875
+      ],
+      "os_konstrukcyjna_oprawy_xy_px": [
+        22.956,
+        40.968
+      ]
+    },
+    "skos_17_0": {
+      "E_oko": [
+        24.0,
+        41.0
+      ],
+      "T_ucho_bliskie": [
+        47.636,
+        7.305
+      ],
+      "F_ucho_dalsze": [
+        35.467,
+        7.316
+      ],
+      "N_najbardziej_przedni": [
+        8.531,
+        48.996
+      ],
+      "N_czesc": "Nos",
+      "N_osobny_nosek": [
+        8.531,
+        48.996
+      ],
+      "G_stop_umowny": [
+        17.187,
+        42.619
+      ],
+      "B_poczatek_spodu_10deg": [
+        21.0,
+        61.296
+      ],
+      "R_tyl_w_pasmie_28_46": [
+        55.476,
+        30.0
+      ],
+      "os_konstrukcyjna_oprawy_xy_px": [
+        22.956,
+        40.905
+      ]
+    }
+  },
+  "definicje": {
+    "G": "Przecięcie prostych dopasowanych do u(v) w pasmach v36–40 i 44–47. Wirtualna kotwa stopu, brak ostrego załamania. Null gdy przecięcie poza v38–46.",
+    "B": "Pierwsza styczna do rzeczywistego dolnego obrysu o nachyleniu ≤10° przez 2 kolejne px, liczona z cięciwy 2 px. Własne (u,v) każdego rzutu. Koniec brody przy szyi nie ma osobnej krawędzi CAD.",
+    "R": "Maksimum u na widocznym w obu opisach zakresie źródła v28–46. Nie jest to globalna głębokość głowy od nosa po kark.",
+    "T_F": "Najwyższe punkty dwu fizycznych uszu. W prawdziwym boku CAD rzuty nakładają się; dalszy czubek nie jest odrębnym widocznym punktem. Nasada w CAD przechodzi płynnie w czaszkę; brak homologicznego twardego szwu."
+  },
+  "kamera": {
+    "nominalna_yaw_pitch_deg": [
+      17,
+      4
+    ],
+    "prawdziwy_bok_CAD": [
+      0,
+      0
+    ],
+    "warianty_yaw": [
+      12,
+      17,
+      22
+    ],
+    "warianty_pitch": [
+      -2,
+      0,
+      2,
+      4,
+      6
+    ],
+    "niezalezny_test_uszu": {
+      "rozstaw_CAD_mm": 164.9,
+      "Ola_delta_bliskie_minus_dalsze_px": [
+        12.0,
+        -0.699
+      ],
+      "warunkowy_yaw_pitch_deg": [
+        16.712,
+        -1.003
+      ],
+      "zalozenie": "Lustrzane uszy jak w CAD, jednakowe X i Z czubków; przy tej skali różnica pozioma sprawdza yaw, pionowa pitch. Wynik nie identyfikuje rzeczywistej kamery."
+    }
+  },
+  "niepewnosc": {
+    "opis": "Zakresy scenariuszy, nie przedziały ufności. Próg luminancji 100–150, ręczna kotwa ±1 px w poziomie i pionie, skala ±4%. Interpretacja łagodnego przejścia stopu/brody dodatkowo ok. 1–2 px. W pobliżu poziomego spodu błąd u jest szczególnie wrażliwy na wybór wiersza. Zakres skali i kotwy oddzielony od zakresu kamer.",
+    "stacje": [
+      {
+        "v": 26,
+        "blad_przodu_zmiana_kamery_px": [
+          -3.834,
+          3.069
+        ],
+        "blad_przodu_skala_4proc_px": [
+          -2.11,
+          -0.342
+        ],
+        "blad_przodu_skala_i_kotwa_px": [
+          -4.442,
+          2.748
+        ],
+        "Ola_u_progi_100_150_px": [
+          27.191,
+          27.723
+        ],
+        "blad_tyl_kamery_px": null
+      },
+      {
+        "v": 30,
+        "blad_przodu_zmiana_kamery_px": [
+          -2.344,
+          2.579
+        ],
+        "blad_przodu_skala_4proc_px": [
+          -0.791,
+          0.171
+        ],
+        "blad_przodu_skala_i_kotwa_px": [
+          -2.562,
+          2.161
+        ],
+        "Ola_u_progi_100_150_px": [
+          21.59,
+          22.029
+        ],
+        "blad_tyl_kamery_px": [
+          1.32,
+          1.612
+        ]
+      },
+      {
+        "v": 35,
+        "blad_przodu_zmiana_kamery_px": [
+          -0.397,
+          3.016
+        ],
+        "blad_przodu_skala_4proc_px": [
+          0.845,
+          1.409
+        ],
+        "blad_przodu_skala_i_kotwa_px": [
+          -0.379,
+          2.768
+        ],
+        "Ola_u_progi_100_150_px": [
+          17.248,
+          17.584
+        ],
+        "blad_tyl_kamery_px": [
+          -2.878,
+          -1.872
+        ]
+      },
+      {
+        "v": 39,
+        "blad_przodu_zmiana_kamery_px": [
+          -0.008,
+          2.92
+        ],
+        "blad_przodu_skala_4proc_px": [
+          1.472,
+          1.993
+        ],
+        "blad_przodu_skala_i_kotwa_px": [
+          0.316,
+          3.087
+        ],
+        "Ola_u_progi_100_150_px": [
+          15.814,
+          16.242
+        ],
+        "blad_tyl_kamery_px": [
+          -5.447,
+          -2.276
+        ]
+      },
+      {
+        "v": 42,
+        "blad_przodu_zmiana_kamery_px": [
+          0.517,
+          2.854
+        ],
+        "blad_przodu_skala_4proc_px": [
+          1.083,
+          1.607
+        ],
+        "blad_przodu_skala_i_kotwa_px": [
+          -0.714,
+          3.379
+        ],
+        "Ola_u_progi_100_150_px": [
+          15.098,
+          15.448
+        ],
+        "blad_tyl_kamery_px": [
+          -4.665,
+          -3.862
+        ]
+      },
+      {
+        "v": 45,
+        "blad_przodu_zmiana_kamery_px": [
+          1.85,
+          4.017
+        ],
+        "blad_przodu_skala_4proc_px": [
+          2.384,
+          2.834
+        ],
+        "blad_przodu_skala_i_kotwa_px": [
+          0.227,
+          4.714
+        ],
+        "Ola_u_progi_100_150_px": [
+          11.468,
+          11.871
+        ],
+        "blad_tyl_kamery_px": [
+          -3.864,
+          -3.503
+        ]
+      },
+      {
+        "v": 48,
+        "blad_przodu_zmiana_kamery_px": [
+          -0.318,
+          1.273
+        ],
+        "blad_przodu_skala_4proc_px": [
+          -0.264,
+          0.841
+        ],
+        "blad_przodu_skala_i_kotwa_px": [
+          -1.399,
+          4.029
+        ],
+        "Ola_u_progi_100_150_px": [
+          8.123,
+          8.466
+        ],
+        "blad_tyl_kamery_px": null
+      },
+      {
+        "v": 49,
+        "blad_przodu_zmiana_kamery_px": [
+          -0.026,
+          1.393
+        ],
+        "blad_przodu_skala_4proc_px": [
+          -0.086,
+          1.291
+        ],
+        "blad_przodu_skala_i_kotwa_px": [
+          -0.952,
+          2.637
+        ],
+        "Ola_u_progi_100_150_px": [
+          7.761,
+          8.187
+        ],
+        "blad_tyl_kamery_px": null
+      },
+      {
+        "v": 52,
+        "blad_przodu_zmiana_kamery_px": [
+          -1.42,
+          1.039
+        ],
+        "blad_przodu_skala_4proc_px": [
+          -1.108,
+          0.571
+        ],
+        "blad_przodu_skala_i_kotwa_px": [
+          -2.146,
+          2.458
+        ],
+        "Ola_u_progi_100_150_px": [
+          9.377,
+          9.719
+        ],
+        "blad_tyl_kamery_px": null
+      },
+      {
+        "v": 55,
+        "blad_przodu_zmiana_kamery_px": [
+          -0.707,
+          1.915
+        ],
+        "blad_przodu_skala_4proc_px": [
+          -0.096,
+          1.808
+        ],
+        "blad_przodu_skala_i_kotwa_px": [
+          -1.817,
+          3.746
+        ],
+        "Ola_u_progi_100_150_px": [
+          10.556,
+          10.926
+        ],
+        "blad_tyl_kamery_px": null
+      },
+      {
+        "v": 58,
+        "blad_przodu_zmiana_kamery_px": [
+          -0.629,
+          2.352
+        ],
+        "blad_przodu_skala_4proc_px": [
+          -0.23,
+          2.362
+        ],
+        "blad_przodu_skala_i_kotwa_px": [
+          -2.292,
+          5.311
+        ],
+        "Ola_u_progi_100_150_px": [
+          13.49,
+          13.821
+        ],
+        "blad_tyl_kamery_px": null
+      },
+      {
+        "v": 60,
+        "blad_przodu_zmiana_kamery_px": [
+          -0.657,
+          4.297
+        ],
+        "blad_przodu_skala_4proc_px": [
+          -0.02,
+          5.818
+        ],
+        "blad_przodu_skala_i_kotwa_px": [
+          -2.693,
+          19.085
+        ],
+        "Ola_u_progi_100_150_px": [
+          16.03,
+          16.788
+        ],
+        "blad_tyl_kamery_px": null
+      }
+    ],
+    "obrys_ucha": "Czubki uszu mają szeroki wierzchołek na kilku kolumnach rastra. Pomiar różnicy v bliski–dalszy −0,70 px jest porównywalny z niepewnością odczytu pojedynczego piksela. Nominalne 4° pozostaje scenariuszem porównawczym."
+  },
+  "wektory_od_oka": {
+    "osie": "W prawo = w tył, w dół = poniżej oka. Jednostki mm tylko dla CAD; skos to odległości ekranowe w mm modelu.",
+    "Ola": {
+      "N_najbardziej_przedni": {
+        "du_dv_px": [
+          -16.018,
+          8.0
+        ]
+      },
+      "G_stop_umowny": {
+        "du_dv_px": [
+          -8.644,
+          1.312
+        ]
+      },
+      "B_poczatek_spodu_10deg": {
+        "du_dv_px": [
+          -5.75,
+          19.674
+        ]
+      },
+      "T_ucho_bliskie": {
+        "du_dv_px": [
+          16.5,
+          -33.771
+        ]
+      },
+      "F_ucho_dalsze": {
+        "du_dv_px": [
+          4.5,
+          -33.071
+        ]
+      },
+      "R_tyl_w_pasmie_28_46": {
+        "du_dv_px": [
+          34.241,
+          2.0
+        ]
+      }
+    },
+    "bok_0_0": {
+      "N_najbardziej_przedni": {
+        "du_dv_px": [
+          -12.884,
+          8.003
+        ],
+        "du_dv_mm_rzutu": [
+          -50.913,
+          31.625
+        ]
+      },
+      "G_stop_umowny": {
+        "du_dv_px": [
+          -4.175,
+          1.679
+        ],
+        "du_dv_mm_rzutu": [
+          -16.498,
+          6.635
+        ]
+      },
+      "B_poczatek_spodu_10deg": {
+        "du_dv_px": [
+          -0.25,
+          20.274
+        ],
+        "du_dv_mm_rzutu": [
+          -0.988,
+          80.116
+        ]
+      },
+      "T_ucho_bliskie": {
+        "du_dv_px": [
+          21.333,
+          -33.695
+        ],
+        "du_dv_mm_rzutu": [
+          84.301,
+          -133.152
+        ]
+      },
+      "F_ucho_dalsze": {
+        "du_dv_px": [
+          21.333,
+          -33.684
+        ],
+        "du_dv_mm_rzutu": [
+          84.301,
+          -133.108
+        ]
+      },
+      "R_tyl_w_pasmie_28_46": {
+        "du_dv_px": [
+          32.963,
+          -1.75
+        ],
+        "du_dv_mm_rzutu": [
+          130.259,
+          -6.915
+        ]
+      }
+    },
+    "skos_17_4": {
+      "N_najbardziej_przedni": {
+        "du_dv_px": [
+          -15.469,
+          7.478
+        ],
+        "du_dv_mm_rzutu": [
+          -61.128,
+          29.551
+        ]
+      },
+      "G_stop_umowny": {
+        "du_dv_px": [
+          -6.862,
+          2.304
+        ],
+        "du_dv_mm_rzutu": [
+          -27.116,
+          9.105
+        ]
+      },
+      "B_poczatek_spodu_10deg": {
+        "du_dv_px": [
+          -3.25,
+          19.575
+        ],
+        "du_dv_mm_rzutu": [
+          -12.843,
+          77.354
+        ]
+      },
+      "T_ucho_bliskie": {
+        "du_dv_px": [
+          23.636,
+          -33.296
+        ],
+        "du_dv_mm_rzutu": [
+          93.402,
+          -131.575
+        ]
+      },
+      "F_ucho_dalsze": {
+        "du_dv_px": [
+          11.435,
+          -36.068
+        ],
+        "du_dv_mm_rzutu": [
+          45.187,
+          -142.529
+        ]
+      },
+      "R_tyl_w_pasmie_28_46": {
+        "du_dv_px": [
+          31.476,
+          -11.125
+        ],
+        "du_dv_mm_rzutu": [
+          124.383,
+          -43.962
+        ]
+      }
+    },
+    "skos_17_0": {
+      "N_najbardziej_przedni": {
+        "du_dv_px": [
+          -15.469,
+          7.996
+        ],
+        "du_dv_mm_rzutu": [
+          -61.128,
+          31.598
+        ]
+      },
+      "G_stop_umowny": {
+        "du_dv_px": [
+          -6.813,
+          1.619
+        ],
+        "du_dv_mm_rzutu": [
+          -26.923,
+          6.398
+        ]
+      },
+      "B_poczatek_spodu_10deg": {
+        "du_dv_px": [
+          -3.0,
+          20.296
+        ],
+        "du_dv_mm_rzutu": [
+          -11.855,
+          80.203
+        ]
+      },
+      "T_ucho_bliskie": {
+        "du_dv_px": [
+          23.636,
+          -33.695
+        ],
+        "du_dv_mm_rzutu": [
+          93.402,
+          -133.152
+        ]
+      },
+      "F_ucho_dalsze": {
+        "du_dv_px": [
+          11.467,
+          -33.684
+        ],
+        "du_dv_mm_rzutu": [
+          45.314,
+          -133.108
+        ]
+      },
+      "R_tyl_w_pasmie_28_46": {
+        "du_dv_px": [
+          31.476,
+          -11.0
+        ],
+        "du_dv_mm_rzutu": [
+          124.383,
+          -43.468
+        ]
+      }
+    }
+  },
+  "sprawdzenie": "Niezależne przecięcie wszystkich trójkątów płaszczyznami projekcji na 12 wysokościach w obu rzutach potwierdziło 24 przednie i 10 porównywanych tylnych skrajnych współrzędnych z dokładnością do zaokrąglenia CSV (0,0005 px). Nie jest to dokładność referencji."
+}

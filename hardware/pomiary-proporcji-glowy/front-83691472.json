@@ -1,0 +1,965 @@
+{
+  "identyfikacja": {
+    "ola": {
+      "pdf": "C:\\Users\\Sysq\\Downloads\\ROBOT - KOT.pdf",
+      "sha256_pdf": "e2f9442b32a3159e4b3d511e3536cc4d11beaa7ffba2c16e6eb66912f5f45b48",
+      "strona": 6,
+      "obraz_xref": 86,
+      "pole": "Wymiary • front",
+      "sha256_RGB_bez_naglowka": "982e82d66b2beb4f65ead23e37d4248024875dac384764736c882d79ba40f7b4"
+    },
+    "CAD": {
+      "commit": "83691472ff29a0b8ec7398d152cf19624a6da06c",
+      "sciezka_git": "hardware/glowa-od-nowa/widoki/front.png",
+      "blob_git": "78df74809d83076fad7192ab82f8169917f6f4d2",
+      "sha256_png": "67590d55c58c7571fec295aff292dbeaa1a62b3fa3f0ab10733aa0535cbe1023"
+    }
+  },
+  "uklad": "Pełne oryginalne rastry; (0,0) środek lewego górnego piksela; +x w prawo, +y w dół. L/P według obrazu. (xE,yE)=(xy-środek kotew)/E. Skala wyłącznie obrazu.",
+  "niepewnosc": "Przedział odczytu, nie statystyczny. Uwzględnia wybór granicy i E±2 px; dla pól tonalnych dodatkowo test wiersza i progu. Pełna krzywa przez nieczytelne fragmenty nie została domknięta.",
+  "metoda_pola_poduszki": "Przekrój na +0,57 E; liniowa interpolacja szerokości przy 50% kontrastu dominującego jasnego płata względem mediany tła bocznego od 0,70 do 0,81 E od osi. Luma PIL L, filtr Gaussa sigma=max(0,5 px;0,025 E); maksimum w pasie 0,08–0,65 E. Próba wrażliwości: sąsiednie wiersze ±0,04 E i progi 40/50/60%. Przy lewym płacie Oli maksimum przechodzi na sąsiednią plamkę. Zakres podany jawnie.",
+  "porownanie_oczodolow": "Pole ciemne jest porównywalne wizualnie. Zewnętrzny łuk Oli jest granicą światła, a w CAD brzegiem oprawy. Pomiar wysokości obu dotyczy różnych rodzajów granicy.",
+  "ola": {
+    "rozmiar_px": [
+      1218,
+      1292
+    ],
+    "kotwy_L_P_xy": [
+      [
+        889.5,
+        114
+      ],
+      [
+        910.5,
+        114
+      ]
+    ],
+    "srodek_xy": [
+      900.0,
+      114
+    ],
+    "E_px": 21.0,
+    "E_plus_minus_px": 2,
+    "pomiary": {
+      "ciemne_pole_L": {
+        "definicja": "Zasięg ciemnego skupiska na poziomie kotwy, razem z cieniem górnej oprawy. Refleks wewnętrzny pozostaje w polu.",
+        "od": [
+          882.5,
+          114
+        ],
+        "do": [
+          897.5,
+          114
+        ],
+        "os": "x",
+        "px": 15.0,
+        "plus_minus_px": 2,
+        "E": 0.714,
+        "zakres_E": [
+          0.565,
+          0.895
+        ]
+      },
+      "dol_zewnetrznego_luku_L": {
+        "definicja": "Najniższy widoczny fragment jasnego łuku względem linii oczu.",
+        "od": [
+          889.5,
+          114
+        ],
+        "do": [
+          889.5,
+          122.5
+        ],
+        "os": "y",
+        "px": 8.5,
+        "plus_minus_px": 2,
+        "E": 0.405,
+        "zakres_E": [
+          0.283,
+          0.553
+        ]
+      },
+      "ciemne_pole_P": {
+        "definicja": "Zasięg ciemnego skupiska na poziomie kotwy, razem z cieniem górnej oprawy. Refleks wewnętrzny pozostaje w polu.",
+        "od": [
+          902.5,
+          114
+        ],
+        "do": [
+          918,
+          114
+        ],
+        "os": "x",
+        "px": 15.5,
+        "plus_minus_px": 2,
+        "E": 0.738,
+        "zakres_E": [
+          0.587,
+          0.921
+        ]
+      },
+      "dol_zewnetrznego_luku_P": {
+        "definicja": "Najniższy widoczny fragment jasnego łuku względem linii oczu.",
+        "od": [
+          910.5,
+          114
+        ],
+        "do": [
+          910.5,
+          122.5
+        ],
+        "os": "y",
+        "px": 8.5,
+        "plus_minus_px": 2,
+        "E": 0.405,
+        "zakres_E": [
+          0.283,
+          0.553
+        ]
+      },
+      "szerokosc_nosa": {
+        "definicja": "Szerokość w najszerszym widocznym pasie noska.",
+        "od": [
+          896,
+          123.5
+        ],
+        "do": [
+          903,
+          123.5
+        ],
+        "os": "x",
+        "px": 7,
+        "plus_minus_px": 1.5,
+        "E": 0.333,
+        "zakres_E": [
+          0.239,
+          0.447
+        ]
+      },
+      "nos_czubek_dx": {
+        "definicja": "Czubek nosa względem środka oczu; znak dodatni ku prawej stronie obrazu.",
+        "od": [
+          900.0,
+          114
+        ],
+        "do": [
+          900,
+          126.5
+        ],
+        "os": "x",
+        "px": 0.0,
+        "plus_minus_px": 1.5,
+        "E": 0.0,
+        "zakres_E": [
+          -0.079,
+          0.079
+        ]
+      },
+      "nos_czubek_dy": {
+        "definicja": "Spadek z linii oczu do dolnego czubka noska.",
+        "od": [
+          900,
+          114
+        ],
+        "do": [
+          900,
+          126.5
+        ],
+        "os": "y",
+        "px": 12.5,
+        "plus_minus_px": 1.5,
+        "E": 0.595,
+        "zakres_E": [
+          0.478,
+          0.737
+        ]
+      },
+      "nos_wysokosc": {
+        "definicja": "Od górnej krawędzi do dolnego czubka noska.",
+        "od": [
+          900,
+          123
+        ],
+        "do": [
+          900,
+          126.5
+        ],
+        "os": "y",
+        "px": 3.5,
+        "plus_minus_px": 1.5,
+        "E": 0.167,
+        "zakres_E": [
+          0.087,
+          0.263
+        ]
+      },
+      "rozdzial_poduszek": {
+        "definicja": "Ciemny środek pod nosem do przejścia w jasny środek nad brodą.",
+        "od": [
+          900,
+          126.5
+        ],
+        "do": [
+          900,
+          130.5
+        ],
+        "os": "y",
+        "px": 4.0,
+        "plus_minus_px": 2,
+        "E": 0.19,
+        "zakres_E": [
+          0.087,
+          0.316
+        ]
+      },
+      "jasny_fragment_brody": {
+        "definicja": "Wysokość centralnego rozjaśnienia przed zanikiem przewagi nad bokami. Wymiar tonalny.",
+        "od": [
+          900,
+          130.5
+        ],
+        "do": [
+          900,
+          132.5
+        ],
+        "os": "y",
+        "px": 2.0,
+        "plus_minus_px": 1.5,
+        "E": 0.095,
+        "zakres_E": [
+          0.022,
+          0.184
+        ]
+      },
+      "jasny_fragment_brody_szerokosc": {
+        "definicja": "Widoczny jasny pas na osi, między ciemniejszymi bokami.",
+        "od": [
+          897.5,
+          132
+        ],
+        "do": [
+          902.5,
+          132
+        ],
+        "os": "x",
+        "px": 5.0,
+        "plus_minus_px": 2,
+        "E": 0.238,
+        "zakres_E": [
+          0.13,
+          0.368
+        ]
+      },
+      "pole_poduszki_L": {
+        "definicja": "Szerokość przekroju oświetlonego płata przy połowie lokalnego kontrastu. Nie jest szerokością bryły.",
+        "od": [
+          892.5,
+          126
+        ],
+        "do": [
+          898.17,
+          126
+        ],
+        "os": "x",
+        "px": 5.67,
+        "plus_minus_px": 4.85,
+        "E": 0.27,
+        "zakres_E": [
+          0.036,
+          0.554
+        ],
+        "zakres_testowanych_szerokosci_px": [
+          1.32,
+          6.38
+        ],
+        "centrum_dx_E": -0.222,
+        "zakres_centrum_dx_E": [
+          -0.548,
+          -0.118
+        ]
+      },
+      "pole_poduszki_P": {
+        "definicja": "Szerokość przekroju oświetlonego płata przy połowie lokalnego kontrastu. Nie jest szerokością bryły.",
+        "od": [
+          901.57,
+          126
+        ],
+        "do": [
+          908.88,
+          126
+        ],
+        "os": "x",
+        "px": 7.31,
+        "plus_minus_px": 1.54,
+        "E": 0.348,
+        "zakres_E": [
+          0.251,
+          0.466
+        ],
+        "zakres_testowanych_szerokosci_px": [
+          6.62,
+          8.36
+        ],
+        "centrum_dx_E": 0.249,
+        "zakres_centrum_dx_E": [
+          0.196,
+          0.367
+        ]
+      }
+    },
+    "luki": {
+      "L": {
+        "xy": [
+          [
+            882,
+            114.5
+          ],
+          [
+            883.5,
+            118.5
+          ],
+          [
+            886,
+            121
+          ],
+          [
+            889.5,
+            122.5
+          ],
+          [
+            892.5,
+            122.5
+          ]
+        ],
+        "plus_minus_px": 1.5,
+        "definicja": "Tylko widoczny dolny odcinek zewnętrznego pasa światła wokół oka. Reszta obrysu otwarta."
+      },
+      "P": {
+        "xy": [
+          [
+            902.5,
+            117
+          ],
+          [
+            904.5,
+            120
+          ],
+          [
+            907.5,
+            122
+          ],
+          [
+            910.5,
+            122.5
+          ],
+          [
+            914,
+            121.5
+          ],
+          [
+            917,
+            118.5
+          ],
+          [
+            918,
+            115.5
+          ]
+        ],
+        "plus_minus_px": 1.5,
+        "definicja": "Tylko widoczny dolny odcinek zewnętrznego pasa światła wokół oka. Reszta obrysu otwarta."
+      }
+    },
+    "nierozstrzygalne": {
+      "srednica_fizyczna_soczewki": null,
+      "pelny_zewnetrzny_obrys_powierzchni_oczodolu": null,
+      "szerokosc_anatomiczna_poduszki": null,
+      "wysokosc_geometryczna_brody": null,
+      "srednica_wneki_wewnatrz_rantu": null
+    },
+    "probki_brody": [
+      {
+        "y": 126,
+        "x_L_os_P": [
+          897,
+          900,
+          903
+        ],
+        "jasnosc_0_255": [
+          44,
+          2,
+          77
+        ]
+      },
+      {
+        "y": 127,
+        "x_L_os_P": [
+          897,
+          900,
+          903
+        ],
+        "jasnosc_0_255": [
+          28,
+          4,
+          42
+        ]
+      },
+      {
+        "y": 128,
+        "x_L_os_P": [
+          897,
+          900,
+          903
+        ],
+        "jasnosc_0_255": [
+          21,
+          8,
+          20
+        ]
+      },
+      {
+        "y": 129,
+        "x_L_os_P": [
+          897,
+          900,
+          903
+        ],
+        "jasnosc_0_255": [
+          14,
+          8,
+          20
+        ]
+      },
+      {
+        "y": 130,
+        "x_L_os_P": [
+          897,
+          900,
+          903
+        ],
+        "jasnosc_0_255": [
+          13,
+          3,
+          13
+        ]
+      },
+      {
+        "y": 131,
+        "x_L_os_P": [
+          897,
+          900,
+          903
+        ],
+        "jasnosc_0_255": [
+          7,
+          34,
+          7
+        ]
+      },
+      {
+        "y": 132,
+        "x_L_os_P": [
+          897,
+          900,
+          903
+        ],
+        "jasnosc_0_255": [
+          18,
+          44,
+          17
+        ]
+      },
+      {
+        "y": 133,
+        "x_L_os_P": [
+          897,
+          900,
+          903
+        ],
+        "jasnosc_0_255": [
+          38,
+          30,
+          30
+        ]
+      },
+      {
+        "y": 134,
+        "x_L_os_P": [
+          897,
+          900,
+          903
+        ],
+        "jasnosc_0_255": [
+          19,
+          14,
+          25
+        ]
+      }
+    ]
+  },
+  "cad": {
+    "rozmiar_px": [
+      760,
+      740
+    ],
+    "kotwy_L_P_xy": [
+      [
+        271,
+        425
+      ],
+      [
+        489,
+        425
+      ]
+    ],
+    "srodek_xy": [
+      380.0,
+      425
+    ],
+    "E_px": 218,
+    "E_plus_minus_px": 2,
+    "pomiary": {
+      "ciemne_pole_L": {
+        "definicja": "Zasięg całego ciemnego zespołu ocznego w osi. Jego zewnętrzna granica pokrywa się z rantem.",
+        "od": [
+          204.5,
+          425
+        ],
+        "do": [
+          336.5,
+          425
+        ],
+        "os": "x",
+        "px": 132.0,
+        "plus_minus_px": 1.5,
+        "E": 0.606,
+        "zakres_E": [
+          0.593,
+          0.618
+        ]
+      },
+      "ciemna_wnęka_wewnatrz_rantu_L": {
+        "definicja": "Odcinek między przejściami wewnątrz rantu, obejmuje wnękę z widocznym osprzętem; granica na ciemnym materiale.",
+        "od": [
+          226,
+          425
+        ],
+        "do": [
+          312,
+          425
+        ],
+        "os": "x",
+        "px": 86,
+        "plus_minus_px": 3,
+        "E": 0.394,
+        "zakres_E": [
+          0.377,
+          0.412
+        ]
+      },
+      "dol_zewnetrznego_luku_L": {
+        "definicja": "Spód twardego rantu względem linii oczu.",
+        "od": [
+          270.5,
+          425
+        ],
+        "do": [
+          270.5,
+          484.5
+        ],
+        "os": "y",
+        "px": 59.5,
+        "plus_minus_px": 2,
+        "E": 0.273,
+        "zakres_E": [
+          0.261,
+          0.285
+        ]
+      },
+      "ciemne_pole_P": {
+        "definicja": "Zasięg całego ciemnego zespołu ocznego w osi. Jego zewnętrzna granica pokrywa się z rantem.",
+        "od": [
+          422.5,
+          425
+        ],
+        "do": [
+          555.5,
+          425
+        ],
+        "os": "x",
+        "px": 133.0,
+        "plus_minus_px": 1.5,
+        "E": 0.61,
+        "zakres_E": [
+          0.598,
+          0.623
+        ]
+      },
+      "ciemna_wnęka_wewnatrz_rantu_P": {
+        "definicja": "Odcinek między przejściami wewnątrz rantu, obejmuje wnękę z widocznym osprzętem; granica na ciemnym materiale.",
+        "od": [
+          447,
+          425
+        ],
+        "do": [
+          534,
+          425
+        ],
+        "os": "x",
+        "px": 87,
+        "plus_minus_px": 3,
+        "E": 0.399,
+        "zakres_E": [
+          0.382,
+          0.417
+        ]
+      },
+      "dol_zewnetrznego_luku_P": {
+        "definicja": "Spód twardego rantu względem linii oczu.",
+        "od": [
+          489.0,
+          425
+        ],
+        "do": [
+          489.0,
+          484.5
+        ],
+        "os": "y",
+        "px": 59.5,
+        "plus_minus_px": 2,
+        "E": 0.273,
+        "zakres_E": [
+          0.261,
+          0.285
+        ]
+      },
+      "szerokosc_nosa": {
+        "definicja": "Szerokość w najszerszym widocznym pasie noska.",
+        "od": [
+          345.5,
+          506
+        ],
+        "do": [
+          413.5,
+          506
+        ],
+        "os": "x",
+        "px": 68.0,
+        "plus_minus_px": 1.5,
+        "E": 0.312,
+        "zakres_E": [
+          0.302,
+          0.322
+        ]
+      },
+      "nos_czubek_dx": {
+        "definicja": "Czubek nosa względem środka oczu; znak dodatni ku prawej stronie obrazu.",
+        "od": [
+          380.0,
+          425
+        ],
+        "do": [
+          379.5,
+          544
+        ],
+        "os": "x",
+        "px": -0.5,
+        "plus_minus_px": 2,
+        "E": -0.002,
+        "zakres_E": [
+          -0.012,
+          0.007
+        ]
+      },
+      "nos_czubek_dy": {
+        "definicja": "Spadek z linii oczu do dolnego czubka noska.",
+        "od": [
+          379.5,
+          425
+        ],
+        "do": [
+          379.5,
+          544
+        ],
+        "os": "y",
+        "px": 119,
+        "plus_minus_px": 2,
+        "E": 0.546,
+        "zakres_E": [
+          0.532,
+          0.56
+        ]
+      },
+      "nos_wysokosc": {
+        "definicja": "Od górnej krawędzi do dolnego czubka noska.",
+        "od": [
+          379.5,
+          496.5
+        ],
+        "do": [
+          379.5,
+          544
+        ],
+        "os": "y",
+        "px": 47.5,
+        "plus_minus_px": 1.5,
+        "E": 0.218,
+        "zakres_E": [
+          0.209,
+          0.227
+        ]
+      },
+      "pole_poduszki_L": {
+        "definicja": "Szerokość przekroju oświetlonego płata przy połowie lokalnego kontrastu. Nie jest szerokością bryły.",
+        "od": [
+          251.3,
+          550
+        ],
+        "do": [
+          319.16,
+          550
+        ],
+        "os": "x",
+        "px": 67.86,
+        "plus_minus_px": 37.77,
+        "E": 0.311,
+        "zakres_E": [
+          0.137,
+          0.489
+        ],
+        "zakres_testowanych_szerokosci_px": [
+          34.8,
+          105.13
+        ],
+        "centrum_dx_E": -0.435,
+        "zakres_centrum_dx_E": [
+          -0.504,
+          -0.391
+        ]
+      },
+      "pole_poduszki_P": {
+        "definicja": "Szerokość przekroju oświetlonego płata przy połowie lokalnego kontrastu. Nie jest szerokością bryły.",
+        "od": [
+          439.86,
+          550
+        ],
+        "do": [
+          514.54,
+          550
+        ],
+        "os": "x",
+        "px": 74.68,
+        "plus_minus_px": 37.14,
+        "E": 0.343,
+        "zakres_E": [
+          0.171,
+          0.518
+        ],
+        "zakres_testowanych_szerokosci_px": [
+          38.05,
+          106.73
+        ],
+        "centrum_dx_E": 0.446,
+        "zakres_centrum_dx_E": [
+          0.402,
+          0.48
+        ]
+      }
+    },
+    "luki": {
+      "L": {
+        "xy": [
+          [
+            204.5,
+            425
+          ],
+          [
+            216.5,
+            459
+          ],
+          [
+            237.5,
+            477
+          ],
+          [
+            270.5,
+            484.5
+          ],
+          [
+            303.5,
+            477
+          ],
+          [
+            324.5,
+            459
+          ],
+          [
+            336.5,
+            425
+          ]
+        ],
+        "plus_minus_px": 2,
+        "definicja": "Dolna część zewnętrznego rantu oprawy, szkic po punktach. Otaczająca powierzchnia twarzy ma rozmyte przejście."
+      },
+      "P": {
+        "xy": [
+          [
+            422.5,
+            425
+          ],
+          [
+            435.0,
+            459
+          ],
+          [
+            456.0,
+            477
+          ],
+          [
+            489.0,
+            484.5
+          ],
+          [
+            522.0,
+            477
+          ],
+          [
+            543.0,
+            459
+          ],
+          [
+            555.5,
+            425
+          ]
+        ],
+        "plus_minus_px": 2,
+        "definicja": "Dolna część zewnętrznego rantu oprawy, szkic po punktach. Otaczająca powierzchnia twarzy ma rozmyte przejście."
+      }
+    },
+    "nierozstrzygalne": {
+      "srednica_fizyczna_soczewki": null,
+      "pelny_zewnetrzny_obrys_powierzchni_oczodolu": null,
+      "szerokosc_anatomiczna_poduszki": null,
+      "wysokosc_geometryczna_brody": null,
+      "koniec_rozdzialu_poduszek_i_granica_brody": null
+    },
+    "probki_brody": [
+      {
+        "y": 549,
+        "x_L_os_P": [
+          349,
+          380,
+          411
+        ],
+        "jasnosc_0_255": [
+          41,
+          41,
+          42
+        ]
+      },
+      {
+        "y": 560,
+        "x_L_os_P": [
+          349,
+          380,
+          411
+        ],
+        "jasnosc_0_255": [
+          31,
+          36,
+          33
+        ]
+      },
+      {
+        "y": 571,
+        "x_L_os_P": [
+          349,
+          380,
+          411
+        ],
+        "jasnosc_0_255": [
+          26,
+          32,
+          30
+        ]
+      },
+      {
+        "y": 580,
+        "x_L_os_P": [
+          349,
+          380,
+          411
+        ],
+        "jasnosc_0_255": [
+          26,
+          29,
+          29
+        ]
+      },
+      {
+        "y": 591,
+        "x_L_os_P": [
+          349,
+          380,
+          411
+        ],
+        "jasnosc_0_255": [
+          27,
+          25,
+          28
+        ]
+      },
+      {
+        "y": 602,
+        "x_L_os_P": [
+          349,
+          380,
+          411
+        ],
+        "jasnosc_0_255": [
+          27,
+          21,
+          27
+        ]
+      },
+      {
+        "y": 612,
+        "x_L_os_P": [
+          349,
+          380,
+          411
+        ],
+        "jasnosc_0_255": [
+          27,
+          19,
+          26
+        ]
+      },
+      {
+        "y": 621,
+        "x_L_os_P": [
+          349,
+          380,
+          411
+        ],
+        "jasnosc_0_255": [
+          26,
+          19,
+          24
+        ]
+      },
+      {
+        "y": 632,
+        "x_L_os_P": [
+          349,
+          380,
+          411
+        ],
+        "jasnosc_0_255": [
+          24,
+          19,
+          19
+        ]
+      }
+    ]
+  }
+}
