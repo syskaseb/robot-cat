@@ -1,24 +1,24 @@
 # Głowa robota według projektu Oli
 
-**Wersja V34 · złożenie 43797f91 · 655 obiektów · 13 STL do pierwszej przymiarki.**
+**V35b · złożenie f588ca5a · 655 obiektów · 13 STL do pierwszej przymiarki.**
 
-[Złożenie FreeCAD](whole-cat26-ola-head-portrait.FCStd) · [Indeks i pozycje druku](head-print-index.json) · [Zdjęcia Oli i model](comparison/wzor-i-nowa-glowa.png) · [Osiem ujęć głowy](comparison/profile-pyszczka.png) · [Osiem ujęć robota](comparison/osiem-ujec.png)
+[FreeCAD](whole-cat26-ola-head-portrait.FCStd) · [Indeks wydruków](head-print-index.json) · [Zdjęcia Oli i model](comparison/wzor-i-nowa-glowa.png) · [Osiem widoków głowy](comparison/profile-pyszczka.png) · [Osiem widoków robota](comparison/osiem-ujec.png)
 
-## Części do wymiany
+## Policzki i dolny brzeg otworu kamery
 
-Względem V30 wymień maskę i wkładkę kamery. Użyj wersji obu części z tego samego indeksu. Wkładka ToF pochodzi z V30. Zaokrąglenie dolnej oprawy kamery i przyległy policzek mają wspólną prowadnicę. W osi dolnej oprawy różnica wysunięcia zmalała z 9,92 do 0,41 mm. Szew pozostaje widoczny na skosie. Po stronie ToF zachowano więcej materiału przy bocznym końcu gniazda. Tam nadal widać głębsze przejście.
+Szeroka powierzchnia V35 prowadzi światło od opraw przez policzki do obu poduszek. Przy nosie największy obrót stycznej na milimetr w badanych przekrojach zmalał po stronie kamery z 23,1 do 3,5°, a po stronie ToF z 16,7 do 4,3°. [Porównanie V34 i V35](comparison/V34-V35-standard.png) · [Przekroje](comparison/przekroje-policzka-V35.png)
 
-Poduszki mają łagodniejszy powrót do policzków. Na obu przekrojach przez wcześniejszą ukośną fałdę krzywizna utrzymuje jeden znak. Niżej przy bocznym brzegu pozostaje słabe załamanie, wyraźniejsze od strony ToF. Przekroje przez grzbiet nosa i środkowy styk ust pokrywają się z V30 w granicach dokładności obliczeń.
+W V35b na krótkim odcinku pod kamerą płat łączy się z odsłoniętym licem przy wsuwanej wkładce. Wewnętrzny koniec nowego profilu leży 0,44 mm poza obrysem wsuwu. Po obu końcach odcinka profil przejmuje pozycję, nachylenie i krzywiznę sąsiedniej powierzchni. Przemieszczenie osiowe zmienionych wierzchołków wynosi od −0,428 do +0,246 mm. W skosie 1150 × 1080 wskazany punkt leży 2.27 mm poza rzutem wkładki. Na kolumnie 567 głębokości dla rzędów 788–792 wynoszą kolejno 46,012 → 46,087 → 46,157 → 46,225 → 46,290 mm. Krótki jasny ślad ustąpił. Widoczny podział przy czarnym pierścieniu odpowiada stykowi dwóch drukowanych części.
 
-[Wspólne światło i trzy pozy](comparison/twarz-V30-V34.png) · [Trzy pozy w macie](comparison/twarz-V30-V34-mat.png) · [Światło boczne](comparison/twarz-V30-V34-boczne.png) · [Przekroje połączeń](comparison/przekroje-opraw-i-poduszek.png) · [Dolny brzeg obu poduszek](comparison/dolna-krawedz-poduszek.png)
+[Zbliżenie przed i po](comparison/slad-pod-kamera-V35b.png) · [Trzy pozy w macie](comparison/V35-V35b-mat.png) · [Światło boczne](comparison/V35-V35b-boczne.png) · [Światło standardowe](comparison/V35-V35b-standard.png)
 
-## Przymiarka i optyka
+## Montaż i weryfikacja cyfrowa
 
-Wsuń od przodu wkładki, a następnie pierścienie. Sprawdź pełne oparcie od tyłu, swobodę wejścia i widok przez oba oczy. W cyfrowej próbie zmieniona geometria pozostawia wolną drogę montażu i oba modelowane pola optyczne. Najmniejsza zmierzona odległość na zmienionej podpartej ściance wynosi 1,53 mm. Dolna granica prześwitu względem H19 w zachowanym zakresie ruchu wynosi 1,539 mm. Działanie czujników i dopasowanie wydruków wymagają próby na sprzęcie.
+Wsuń obie wkładki od przodu i osadź pierścienie. Przed zamknięciem sprawdź oparcie, ruch i widok przez oba oczy. W modelu 168 badanych promieni trafiło w odpowiednie elementy. Sprawdzenie przyrostu materiału dało wolny tor wsuwu i zachowane pola optyki. W obszarze poprawki najmniejsza zmierzona grubość po normalnej wynosi 2.351 mm. Na całym szerszym płacie V35 poprzednie minimum pomiarowe wynosiło 1.240 mm. Próba z wydrukami pozostaje do wykonania.
 
-Widoki i plik FreeCAD pokazują rzeczywiste powierzchnie modułu Pololu 3417. Na zamocowanej płytce obszary optyczne leżą jeden nad drugim. Kolory pochodzą z dopasowania 921 ścian modelu producenta. Dokumentacja dostawcy jest dostępna pod adresem <https://www.pololu.com/product/3417/resources>.
+Widoki pokazują rzeczywiste powierzchnie modułu Pololu 3417. Wygląd przypisano do 921 ścian modelu dostawcy. Na zamocowanej płytce obszary optyczne leżą jeden nad drugim. <https://www.pololu.com/product/3417/resources>
 
-[Wyniki pomiarów i wsuwu](evidence/pomiary-V34.json) · [Indeksy zmienionych trójkątów FreeCAD](evidence/zmienione-trojkaty-V34.npz) · [Sumy plików](SHA256SUMS.txt)
+[Pomiary najnowszego odcinka](evidence/pomiary-V35b.json) · [Indeksy zmienionych trójkątów](evidence/zmienione-trojkaty-V35b.npz) · [Pomiary szerszej powierzchni](evidence/pomiary-V35.json) · [Sumy plików](SHA256SUMS.txt)
 
 ## Prowadnice grzbietu nosa w poprzedniej rewizji V30
 
