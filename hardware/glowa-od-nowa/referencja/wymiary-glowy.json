@@ -1,0 +1,1647 @@
+{
+  "format": "1.0",
+  "zrodlo": {
+    "pdf": "ROBOT - KOT.pdf",
+    "strona_od_1": 6,
+    "xref": 86,
+    "indeks_grafiki_na_stronie_od_1": 1,
+    "rozmiar_px": [
+      1218,
+      1292
+    ],
+    "panel": "WYMIARY (orientacyjne), front z lewej, bok z prawej",
+    "pdf_sha256": "e2f9442b32a3159e4b3d511e3536cc4d11beaa7ffba2c16e6eb66912f5f45b48",
+    "plik_porownany_pikselowo": "oryginal-plansza.png",
+    "png_sha256": "aca317b06113a340837280a19868b88420f50a8a715a0b9ef02022abec61598b",
+    "zgodnosc_rgb_z_osadzonym_obrazem": true,
+    "slad_profilu": "obrys-planszy.json",
+    "slad_sha256": "4af5d7c9772fa4b8d3f6503fec2baa34522bf60f63e437193b31b99354fb19e3"
+  },
+  "uklad": {
+    "wspolrzedne": "Środki pikseli rastra źródłowego, początek w lewym górnym pikselu, +x w prawo, +y w dół. W boku przód kota jest po lewej. Prostokąty kadrowania mają prawy i dolny brzeg wyłączny.",
+    "pochodzenie": "piksel planszy = punkt lokalny + lewy górny róg kadru",
+    "normalizacja": "Osobna dla każdego widoku. W boku jednostką D jest głębokość od czubka nosa do tylnej krawędzi czaszki, we froncie W jest szerokością policzków na y=43. Wartości względne to przesunięcia od N w boku lub środka między oczami we froncie, w osiach obrazu.",
+    "katy": "Kąty cięciw skierowanych A→B w rzucie. atan2(-dy, dx), 0° w prawo, +90° do góry. Nachylenie ostre pomija zwrot.",
+    "luki": "Centra i końce w lokalnych pikselach. Dodatni sweep oznacza obrót zgodny z ruchem wskazówek zegara na obrazie (+y w dół).",
+    "skala_mm_na_px": null,
+    "kalibracja": "Osobno w każdym rzucie po potwierdzeniu odpowiadającego rozstawu/gabarytu montażem. Na przykład W_mm / W_px we froncie. Długości i promienie mnożyć przez potwierdzony współczynnik. Nie wyznaczać D/W z dwóch oddzielnych ilustracji bez wspólnej kalibracji.",
+    "ograniczenia": "Rysunki poglądowe, kąt kamery i ogniskowa nieznane; na boku widać też dalsze ucho. Głębokość gniazd, promienie 3D, przekroje poprzeczne, mechanizm i płaszczyzna symetrii nie są mierzalne. Liczby 50/22/60 cm na planszy opisują orientacyjnie całego kota. Błąd odczytu pikseli nie obejmuje perspektywy."
+  },
+  "rzuty": {
+    "bok": {
+      "kadr_xyxy": [
+        959,
+        75,
+        1030,
+        155
+      ],
+      "jednostka_px": 50.29,
+      "zero_wzgledne_px": [
+        7.965,
+        49.0
+      ],
+      "kotwy": {
+        "C": {
+          "opis": "Czoło przy nasadzie dalszego ucha",
+          "xy_px": [
+            27.436,
+            26.0
+          ],
+          "xy_planszy_px": [
+            986.436,
+            101.0
+          ],
+          "xy_wzgledne": [
+            0.387,
+            -0.457
+          ],
+          "orientacyjna_niepewnosc_px": 1
+        },
+        "G": {
+          "opis": "Nasada grzbietu nosa, umowny koniec stromej partii czoła",
+          "xy_px": [
+            15.259,
+            42.0
+          ],
+          "xy_planszy_px": [
+            974.259,
+            117.0
+          ],
+          "xy_wzgledne": [
+            0.145,
+            -0.139
+          ],
+          "orientacyjna_niepewnosc_px": 1.5
+        },
+        "N": {
+          "opis": "Najdalej wysunięty punkt nosa",
+          "xy_px": [
+            7.965,
+            49.0
+          ],
+          "xy_planszy_px": [
+            966.965,
+            124.0
+          ],
+          "xy_wzgledne": [
+            0.0,
+            0.0
+          ],
+          "orientacyjna_niepewnosc_px": 1
+        },
+        "B": {
+          "opis": "Dolny łuk przechodzi w płaski spód brody",
+          "xy_px": [
+            21.0,
+            60.627
+          ],
+          "xy_planszy_px": [
+            980.0,
+            135.627
+          ],
+          "xy_wzgledne": [
+            0.259,
+            0.231
+          ],
+          "orientacyjna_niepewnosc_px": 1
+        },
+        "K": {
+          "opis": "Koniec czytelnego spodu brody przed szyją",
+          "xy_px": [
+            33.0,
+            61.49
+          ],
+          "xy_planszy_px": [
+            992.0,
+            136.49
+          ],
+          "xy_wzgledne": [
+            0.498,
+            0.248
+          ],
+          "orientacyjna_niepewnosc_px": 1.5
+        },
+        "E": {
+          "opis": "Środek widocznego oka",
+          "xy_px": [
+            24.0,
+            41.0
+          ],
+          "xy_planszy_px": [
+            983.0,
+            116.0
+          ],
+          "xy_wzgledne": [
+            0.319,
+            -0.159
+          ],
+          "orientacyjna_niepewnosc_px": 1.5
+        },
+        "T": {
+          "opis": "Czubek bliższego ucha",
+          "xy_px": [
+            40.5,
+            7.5
+          ],
+          "xy_planszy_px": [
+            999.5,
+            82.5
+          ],
+          "xy_wzgledne": [
+            0.647,
+            -0.825
+          ],
+          "orientacyjna_niepewnosc_px": 1
+        },
+        "U": {
+          "opis": "Umowny środek nasady bliższego ucha, między punktami I i J",
+          "xy_px": [
+            43.5,
+            31.5
+          ],
+          "xy_planszy_px": [
+            1002.5,
+            106.5
+          ],
+          "xy_wzgledne": [
+            0.707,
+            -0.348
+          ],
+          "orientacyjna_niepewnosc_px": 2
+        },
+        "I": {
+          "opis": "Przedni koniec widocznej nasady ucha",
+          "xy_px": [
+            35.5,
+            28.5
+          ],
+          "xy_planszy_px": [
+            994.5,
+            103.5
+          ],
+          "xy_wzgledne": [
+            0.548,
+            -0.408
+          ],
+          "orientacyjna_niepewnosc_px": 2
+        },
+        "J": {
+          "opis": "Tylny koniec widocznej nasady ucha",
+          "xy_px": [
+            51.5,
+            34.5
+          ],
+          "xy_planszy_px": [
+            1010.5,
+            109.5
+          ],
+          "xy_wzgledne": [
+            0.866,
+            -0.288
+          ],
+          "orientacyjna_niepewnosc_px": 2
+        },
+        "R": {
+          "opis": "Tylny zasięg czaszki ponad szyją (x z obwiedni, y reprezentatywne)",
+          "xy_px": [
+            58.255,
+            42.0
+          ],
+          "xy_planszy_px": [
+            1017.255,
+            117.0
+          ],
+          "xy_wzgledne": [
+            1.0,
+            -0.139
+          ],
+          "orientacyjna_niepewnosc_px": 1.5
+        },
+        "F": {
+          "opis": "Czubek dalszego ucha",
+          "xy_px": [
+            28.0,
+            8.0
+          ],
+          "xy_planszy_px": [
+            987.0,
+            83.0
+          ],
+          "xy_wzgledne": [
+            0.398,
+            -0.815
+          ],
+          "orientacyjna_niepewnosc_px": 1
+        }
+      },
+      "wymiary": {
+        "D": {
+          "od_do": [
+            "N",
+            "R"
+          ],
+          "os": "x",
+          "px": 50.29,
+          "wzgledem_jednostki": 1.0
+        },
+        "ucho_do_spodu_brody": {
+          "od_do": [
+            "T",
+            "K"
+          ],
+          "os": "y",
+          "px": 53.99,
+          "wzgledem_jednostki": 1.074
+        },
+        "czolo_do_spodu_brody": {
+          "od_do": [
+            "C",
+            "K"
+          ],
+          "os": "y",
+          "px": 35.49,
+          "wzgledem_jednostki": 0.706
+        },
+        "wysuniecie_nosa_wzgledem_oka": {
+          "od_do": [
+            "N",
+            "E"
+          ],
+          "os": "x",
+          "px": 16.04,
+          "wzgledem_jednostki": 0.319
+        },
+        "oko_do_czubka_nosa": {
+          "od_do": [
+            "E",
+            "N"
+          ],
+          "os": "y",
+          "px": 8.0,
+          "wzgledem_jednostki": 0.159
+        },
+        "nos_do_spodu_brody": {
+          "od_do": [
+            "N",
+            "B"
+          ],
+          "os": "y",
+          "px": 11.63,
+          "wzgledem_jednostki": 0.231
+        }
+      },
+      "katy": {
+        "czolo": {
+          "od_do": [
+            "C",
+            "G"
+          ],
+          "kat_skierowany_deg": -127.3,
+          "ostry_od_poziomu_deg": 52.7,
+          "ostry_od_pionu_deg": 37.3
+        },
+        "grzbiet_nosa": {
+          "od_do": [
+            "G",
+            "N"
+          ],
+          "kat_skierowany_deg": -136.2,
+          "ostry_od_poziomu_deg": 43.8,
+          "ostry_od_pionu_deg": 46.2
+        },
+        "nos_do_brody": {
+          "od_do": [
+            "N",
+            "B"
+          ],
+          "kat_skierowany_deg": -41.7,
+          "ostry_od_poziomu_deg": 41.7,
+          "ostry_od_pionu_deg": 48.3
+        },
+        "spod_brody": {
+          "od_do": [
+            "B",
+            "K"
+          ],
+          "kat_skierowany_deg": -4.1,
+          "ostry_od_poziomu_deg": 4.1,
+          "ostry_od_pionu_deg": 85.9
+        },
+        "os_ucha_blizszego": {
+          "od_do": [
+            "U",
+            "T"
+          ],
+          "kat_skierowany_deg": 97.1,
+          "ostry_od_poziomu_deg": 82.9,
+          "ostry_od_pionu_deg": 7.1
+        }
+      },
+      "obrys": {
+        "czolo_nos_broda_xy_px": [
+          [
+            27.436,
+            26.0
+          ],
+          [
+            25.909,
+            27.0
+          ],
+          [
+            24.509,
+            28.0
+          ],
+          [
+            23.141,
+            29.0
+          ],
+          [
+            21.786,
+            30.0
+          ],
+          [
+            20.646,
+            31.0
+          ],
+          [
+            19.632,
+            32.0
+          ],
+          [
+            18.74,
+            33.0
+          ],
+          [
+            18.061,
+            34.0
+          ],
+          [
+            17.403,
+            35.0
+          ],
+          [
+            16.817,
+            36.0
+          ],
+          [
+            16.377,
+            37.0
+          ],
+          [
+            16.192,
+            38.0
+          ],
+          [
+            16.038,
+            39.0
+          ],
+          [
+            15.91,
+            40.0
+          ],
+          [
+            15.623,
+            41.0
+          ],
+          [
+            15.259,
+            42.0
+          ],
+          [
+            14.404,
+            43.0
+          ],
+          [
+            13.168,
+            44.0
+          ],
+          [
+            11.653,
+            45.0
+          ],
+          [
+            10.266,
+            46.0
+          ],
+          [
+            9.157,
+            47.0
+          ],
+          [
+            8.281,
+            48.0
+          ],
+          [
+            7.965,
+            49.0
+          ],
+          [
+            8.548,
+            50.0
+          ],
+          [
+            9.269,
+            51.0
+          ],
+          [
+            9.534,
+            52.0
+          ],
+          [
+            9.737,
+            53.0
+          ],
+          [
+            10.151,
+            54.0
+          ],
+          [
+            10.726,
+            55.0
+          ],
+          [
+            11.85,
+            56.0
+          ],
+          [
+            13.165,
+            57.0
+          ],
+          [
+            13.642,
+            58.0
+          ],
+          [
+            17.0,
+            60.32
+          ],
+          [
+            18.0,
+            60.669
+          ],
+          [
+            19.0,
+            60.745
+          ],
+          [
+            20.0,
+            60.647
+          ],
+          [
+            21.0,
+            60.627
+          ],
+          [
+            22.0,
+            60.627
+          ],
+          [
+            23.0,
+            60.581
+          ],
+          [
+            24.0,
+            60.51
+          ],
+          [
+            25.0,
+            60.367
+          ],
+          [
+            26.0,
+            60.328
+          ],
+          [
+            27.0,
+            60.493
+          ],
+          [
+            28.0,
+            60.735
+          ],
+          [
+            29.0,
+            61.067
+          ],
+          [
+            30.0,
+            61.297
+          ],
+          [
+            31.0,
+            61.38
+          ],
+          [
+            32.0,
+            61.461
+          ],
+          [
+            33.0,
+            61.49
+          ]
+        ],
+        "tyl_glowy_xlewy_y_xprawy": [
+          [
+            24.509,
+            28,
+            52.322
+          ],
+          [
+            23.141,
+            29,
+            53.239
+          ],
+          [
+            21.786,
+            30,
+            53.939
+          ],
+          [
+            20.646,
+            31,
+            54.603
+          ],
+          [
+            19.632,
+            32,
+            55.309
+          ],
+          [
+            18.74,
+            33,
+            55.773
+          ],
+          [
+            18.061,
+            34,
+            56.32
+          ],
+          [
+            17.403,
+            35,
+            56.657
+          ],
+          [
+            16.817,
+            36,
+            57.025
+          ],
+          [
+            16.377,
+            37,
+            57.307
+          ],
+          [
+            16.192,
+            38,
+            57.518
+          ],
+          [
+            16.038,
+            39,
+            57.913
+          ],
+          [
+            15.91,
+            40,
+            58.094
+          ],
+          [
+            15.623,
+            41,
+            58.2
+          ],
+          [
+            15.259,
+            42,
+            58.187
+          ],
+          [
+            14.404,
+            43,
+            58.255
+          ],
+          [
+            13.168,
+            44,
+            58.245
+          ],
+          [
+            11.653,
+            45,
+            58.248
+          ],
+          [
+            10.266,
+            46,
+            57.948
+          ]
+        ],
+        "metoda": "Czoło–broda z obrys-planszy.json; zakres policzka/tyłu od y=28 do 46. Przy szyi porzucono niejednoznaczny brzeg.",
+        "wrazliwosc_progu_sladu_max_px": 0.31875719217491394
+      },
+      "luki": [
+        {
+          "id": "A1",
+          "opis": "Czoło",
+          "indeksy_sladu_od_0_wlacznie": [
+            0,
+            15
+          ],
+          "poczatek_px": [
+            27.436,
+            26.0
+          ],
+          "koniec_px": [
+            15.623,
+            41.0
+          ],
+          "srodek_px": [
+            35.282,
+            44.33
+          ],
+          "promien_px": 19.939,
+          "promien_wzgledem_D": 0.396,
+          "sweep_deg": -57.21,
+          "rms_promieniowy_px": 0.219,
+          "max_odchylka_promieniowa_px": 0.384,
+          "strzalka_luku_px": 2.43
+        },
+        {
+          "id": "A2",
+          "opis": "Dolny odcinek grzbietu do nosa",
+          "indeksy_sladu_od_0_wlacznie": [
+            17,
+            23
+          ],
+          "poczatek_px": [
+            14.404,
+            43.0
+          ],
+          "koniec_px": [
+            7.965,
+            49.0
+          ],
+          "srodek_px": [
+            21.914,
+            57.516
+          ],
+          "promien_px": 16.344,
+          "promien_wzgledem_D": 0.325,
+          "sweep_deg": -31.24,
+          "rms_promieniowy_px": 0.17,
+          "max_odchylka_promieniowa_px": 0.282,
+          "strzalka_luku_px": 0.6
+        },
+        {
+          "id": "A3",
+          "opis": "Od nosa do spodu brody",
+          "indeksy_sladu_od_0_wlacznie": [
+            23,
+            37
+          ],
+          "poczatek_px": [
+            7.965,
+            49.0
+          ],
+          "koniec_px": [
+            21.0,
+            60.627
+          ],
+          "srodek_px": [
+            22.615,
+            45.695
+          ],
+          "promien_px": 15.018,
+          "promien_wzgledem_D": 0.299,
+          "sweep_deg": -71.12,
+          "rms_promieniowy_px": 0.369,
+          "max_odchylka_promieniowa_px": 0.657,
+          "strzalka_luku_px": 2.8
+        }
+      ],
+      "uwaga_do_lukow": "Dopasowanie promieniowe najmniejszych kwadratów z wymuszonymi końcami z widocznego śladu. A1 i A2 dzieli krótki odcinek przejściowy (punkty 15–17). Dalej B–K jest prawie płaską cięciwą. Brak wymuszenia wspólnych stycznych. Środki i promienie są przybliżeniem konstrukcyjnym, szczególnie A2, gdzie strzałka jest rzędu jednego piksela; tam użyć pozycji i kierunku jako danych nadrzędnych."
+    },
+    "front": {
+      "kadr_xyxy": [
+        870,
+        75,
+        942,
+        149
+      ],
+      "jednostka_px": 48.838,
+      "zero_wzgledne_px": [
+        29.5,
+        39.0
+      ],
+      "kotwy": {
+        "L": {
+          "opis": "Środek lewego oka na obrazie",
+          "xy_px": [
+            19.0,
+            39.0
+          ],
+          "xy_planszy_px": [
+            889.0,
+            114.0
+          ],
+          "xy_wzgledne": [
+            -0.215,
+            0.0
+          ],
+          "orientacyjna_niepewnosc_px": 1.5
+        },
+        "Kl": {
+          "opis": "Przybliżony dolny obrys lewej poduszki",
+          "xy_px": [
+            20.0,
+            56.5
+          ],
+          "xy_planszy_px": [
+            890.0,
+            131.5
+          ],
+          "xy_wzgledne": [
+            -0.195,
+            0.358
+          ],
+          "orientacyjna_niepewnosc_px": 2
+        },
+        "Kp": {
+          "opis": "Przybliżony dolny obrys prawej poduszki",
+          "xy_px": [
+            39.0,
+            56.5
+          ],
+          "xy_planszy_px": [
+            909.0,
+            131.5
+          ],
+          "xy_wzgledne": [
+            0.195,
+            0.358
+          ],
+          "orientacyjna_niepewnosc_px": 2
+        },
+        "P": {
+          "opis": "Środek prawego oka na obrazie",
+          "xy_px": [
+            40.0,
+            39.0
+          ],
+          "xy_planszy_px": [
+            910.0,
+            114.0
+          ],
+          "xy_wzgledne": [
+            0.215,
+            0.0
+          ],
+          "orientacyjna_niepewnosc_px": 1.5
+        },
+        "N": {
+          "opis": "Dolny czubek nosa",
+          "xy_px": [
+            30.0,
+            50.0
+          ],
+          "xy_planszy_px": [
+            900.0,
+            125.0
+          ],
+          "xy_wzgledne": [
+            0.01,
+            0.225
+          ],
+          "orientacyjna_niepewnosc_px": 1.5
+        },
+        "M": {
+          "opis": "Połączenie poduszek pod nosem",
+          "xy_px": [
+            30.0,
+            55.5
+          ],
+          "xy_planszy_px": [
+            900.0,
+            130.5
+          ],
+          "xy_wzgledne": [
+            0.01,
+            0.338
+          ],
+          "orientacyjna_niepewnosc_px": 2
+        },
+        "Tl": {
+          "opis": "Czubek lewego ucha na obrazie",
+          "xy_px": [
+            8.0,
+            4.5
+          ],
+          "xy_planszy_px": [
+            878.0,
+            79.5
+          ],
+          "xy_wzgledne": [
+            -0.44,
+            -0.706
+          ],
+          "orientacyjna_niepewnosc_px": 1
+        },
+        "Tp": {
+          "opis": "Czubek prawego ucha na obrazie",
+          "xy_px": [
+            51.0,
+            4.0
+          ],
+          "xy_planszy_px": [
+            921.0,
+            79.0
+          ],
+          "xy_wzgledne": [
+            0.44,
+            -0.717
+          ],
+          "orientacyjna_niepewnosc_px": 1
+        },
+        "Ul": {
+          "opis": "Środek widocznej nasady lewego ucha",
+          "xy_px": [
+            15.5,
+            25.0
+          ],
+          "xy_planszy_px": [
+            885.5,
+            100.0
+          ],
+          "xy_wzgledne": [
+            -0.287,
+            -0.287
+          ],
+          "orientacyjna_niepewnosc_px": 2
+        },
+        "Up": {
+          "opis": "Środek widocznej nasady prawego ucha",
+          "xy_px": [
+            45.0,
+            25.0
+          ],
+          "xy_planszy_px": [
+            915.0,
+            100.0
+          ],
+          "xy_wzgledne": [
+            0.317,
+            -0.287
+          ],
+          "orientacyjna_niepewnosc_px": 2
+        },
+        "C": {
+          "opis": "Środek sklepienia między uszami",
+          "xy_px": [
+            30.0,
+            19.5
+          ],
+          "xy_planszy_px": [
+            900.0,
+            94.5
+          ],
+          "xy_wzgledne": [
+            0.01,
+            -0.399
+          ],
+          "orientacyjna_niepewnosc_px": 1
+        },
+        "Z": {
+          "opis": "Granica głowa–szyja na osi, słaby kontrast",
+          "xy_px": [
+            30.0,
+            61.0
+          ],
+          "xy_planszy_px": [
+            900.0,
+            136.0
+          ],
+          "xy_wzgledne": [
+            0.01,
+            0.45
+          ],
+          "orientacyjna_niepewnosc_px": 3
+        },
+        "Wl": {
+          "opis": "Lewy policzek, ta sama poziomica co Wp",
+          "xy_px": [
+            5.414,
+            43.0
+          ],
+          "xy_planszy_px": [
+            875.414,
+            118.0
+          ],
+          "xy_wzgledne": [
+            -0.493,
+            0.082
+          ],
+          "orientacyjna_niepewnosc_px": 1
+        },
+        "Wp": {
+          "opis": "Prawy policzek",
+          "xy_px": [
+            54.252,
+            43.0
+          ],
+          "xy_planszy_px": [
+            924.252,
+            118.0
+          ],
+          "xy_wzgledne": [
+            0.507,
+            0.082
+          ],
+          "orientacyjna_niepewnosc_px": 1
+        }
+      },
+      "wymiary": {
+        "W": {
+          "od_do": [
+            "Wl",
+            "Wp"
+          ],
+          "os": "x",
+          "px": 48.84,
+          "wzgledem_jednostki": 1.0
+        },
+        "rozstaw_oczu": {
+          "od_do": [
+            "L",
+            "P"
+          ],
+          "os": "x",
+          "px": 21.0,
+          "wzgledem_jednostki": 0.43
+        },
+        "rozstaw_czubkow_uszu": {
+          "od_do": [
+            "Tl",
+            "Tp"
+          ],
+          "os": "x",
+          "px": 43.0,
+          "wzgledem_jednostki": 0.88
+        },
+        "ucho_do_brody_szac": {
+          "od_do": [
+            "Tp",
+            "Z"
+          ],
+          "os": "y",
+          "px": 57.0,
+          "wzgledem_jednostki": 1.167
+        },
+        "oczy_do_nosa": {
+          "od_do": [
+            "L",
+            "N"
+          ],
+          "os": "y",
+          "px": 11.0,
+          "wzgledem_jednostki": 0.225
+        },
+        "czolo_do_brody_szac": {
+          "od_do": [
+            "C",
+            "Z"
+          ],
+          "os": "y",
+          "px": 41.5,
+          "wzgledem_jednostki": 0.85
+        }
+      },
+      "katy": {
+        "os_ucha_lewego": {
+          "od_do": [
+            "Ul",
+            "Tl"
+          ],
+          "kat_skierowany_deg": 110.1,
+          "ostry_od_poziomu_deg": 69.9,
+          "ostry_od_pionu_deg": 20.1
+        },
+        "os_ucha_prawego": {
+          "od_do": [
+            "Up",
+            "Tp"
+          ],
+          "kat_skierowany_deg": 74.1,
+          "ostry_od_poziomu_deg": 74.1,
+          "ostry_od_pionu_deg": 15.9
+        },
+        "linia_oczu": {
+          "od_do": [
+            "L",
+            "P"
+          ],
+          "kat_skierowany_deg": -0.0,
+          "ostry_od_poziomu_deg": 0.0,
+          "ostry_od_pionu_deg": 90.0
+        }
+      },
+      "obrys": {
+        "gora_xy_px": [
+          [
+            7,
+            4.989
+          ],
+          [
+            8,
+            4.179
+          ],
+          [
+            9,
+            4.08
+          ],
+          [
+            10,
+            4.521
+          ],
+          [
+            11,
+            5.307
+          ],
+          [
+            12,
+            6.26
+          ],
+          [
+            13,
+            7.325
+          ],
+          [
+            14,
+            8.508
+          ],
+          [
+            15,
+            9.755
+          ],
+          [
+            16,
+            11.084
+          ],
+          [
+            17,
+            12.371
+          ],
+          [
+            18,
+            13.579
+          ],
+          [
+            19,
+            14.788
+          ],
+          [
+            20,
+            16.014
+          ],
+          [
+            21,
+            17.209
+          ],
+          [
+            22,
+            18.254
+          ],
+          [
+            23,
+            19.333
+          ],
+          [
+            24,
+            20.091
+          ],
+          [
+            25,
+            20.079
+          ],
+          [
+            26,
+            19.652
+          ],
+          [
+            27,
+            19.526
+          ],
+          [
+            28,
+            19.457
+          ],
+          [
+            29,
+            19.408
+          ],
+          [
+            30,
+            19.393
+          ],
+          [
+            31,
+            19.387
+          ],
+          [
+            32,
+            19.411
+          ],
+          [
+            33,
+            19.481
+          ],
+          [
+            34,
+            19.525
+          ],
+          [
+            35,
+            19.634
+          ],
+          [
+            36,
+            19.966
+          ],
+          [
+            37,
+            19.397
+          ],
+          [
+            38,
+            18.149
+          ],
+          [
+            39,
+            16.821
+          ],
+          [
+            40,
+            15.675
+          ],
+          [
+            41,
+            14.451
+          ],
+          [
+            42,
+            13.122
+          ],
+          [
+            43,
+            11.794
+          ],
+          [
+            44,
+            10.5
+          ],
+          [
+            45,
+            9.214
+          ],
+          [
+            46,
+            7.94
+          ],
+          [
+            47,
+            6.821
+          ],
+          [
+            48,
+            5.915
+          ],
+          [
+            49,
+            5.169
+          ],
+          [
+            50,
+            4.383
+          ],
+          [
+            51,
+            3.821
+          ],
+          [
+            52,
+            4.134
+          ],
+          [
+            53,
+            5.078
+          ]
+        ],
+        "zewnetrzne_boki_xlewy_y_xprawy": [
+          [
+            6.99,
+            5,
+            52.951
+          ],
+          [
+            6.494,
+            6,
+            53.477
+          ],
+          [
+            6.338,
+            7,
+            53.621
+          ],
+          [
+            6.227,
+            8,
+            53.705
+          ],
+          [
+            6.062,
+            9,
+            53.816
+          ],
+          [
+            5.896,
+            10,
+            53.947
+          ],
+          [
+            5.763,
+            11,
+            54.151
+          ],
+          [
+            5.71,
+            12,
+            54.277
+          ],
+          [
+            5.662,
+            13,
+            54.378
+          ],
+          [
+            5.624,
+            14,
+            54.441
+          ],
+          [
+            5.591,
+            15,
+            54.503
+          ],
+          [
+            5.56,
+            16,
+            54.552
+          ],
+          [
+            5.527,
+            17,
+            54.575
+          ],
+          [
+            5.5,
+            18,
+            54.581
+          ],
+          [
+            5.477,
+            19,
+            54.585
+          ],
+          [
+            5.48,
+            20,
+            54.573
+          ],
+          [
+            5.483,
+            21,
+            54.588
+          ],
+          [
+            5.544,
+            22,
+            54.477
+          ],
+          [
+            5.664,
+            23,
+            54.28
+          ],
+          [
+            5.957,
+            24,
+            54.017
+          ],
+          [
+            5.913,
+            25,
+            53.931
+          ],
+          [
+            5.922,
+            26,
+            53.816
+          ],
+          [
+            6.292,
+            27,
+            53.657
+          ],
+          [
+            6.573,
+            28,
+            53.375
+          ],
+          [
+            6.763,
+            29,
+            53.172
+          ],
+          [
+            7.145,
+            30,
+            52.827
+          ],
+          [
+            7.403,
+            31,
+            52.6
+          ],
+          [
+            7.623,
+            32,
+            52.281
+          ],
+          [
+            7.991,
+            33,
+            52.14
+          ],
+          [
+            7.714,
+            34,
+            52.234
+          ],
+          [
+            7.319,
+            35,
+            52.584
+          ],
+          [
+            7.053,
+            36,
+            52.942
+          ],
+          [
+            6.698,
+            37,
+            53.26
+          ],
+          [
+            6.487,
+            38,
+            53.395
+          ],
+          [
+            6.155,
+            39,
+            53.546
+          ],
+          [
+            5.935,
+            40,
+            53.571
+          ],
+          [
+            5.888,
+            41,
+            53.874
+          ],
+          [
+            5.448,
+            42,
+            54.239
+          ],
+          [
+            5.414,
+            43,
+            54.252
+          ],
+          [
+            5.6,
+            44,
+            53.964
+          ],
+          [
+            5.714,
+            45,
+            53.625
+          ],
+          [
+            6.087,
+            46,
+            53.383
+          ],
+          [
+            6.758,
+            47,
+            53.192
+          ],
+          [
+            7.275,
+            48,
+            52.768
+          ],
+          [
+            7.635,
+            49,
+            52.333
+          ],
+          [
+            8.115,
+            50,
+            51.754
+          ],
+          [
+            8.662,
+            51,
+            51.188
+          ],
+          [
+            9.424,
+            52,
+            50.429
+          ],
+          [
+            10.317,
+            53,
+            49.539
+          ],
+          [
+            11.333,
+            54,
+            48.442
+          ],
+          [
+            12.57,
+            55,
+            46.883
+          ],
+          [
+            14.432,
+            56,
+            45.022
+          ]
+        ],
+        "policzki_xlewy_y_xprawy": [
+          [
+            6.763,
+            29,
+            53.172
+          ],
+          [
+            7.145,
+            30,
+            52.827
+          ],
+          [
+            7.403,
+            31,
+            52.6
+          ],
+          [
+            7.623,
+            32,
+            52.281
+          ],
+          [
+            7.991,
+            33,
+            52.14
+          ],
+          [
+            7.714,
+            34,
+            52.234
+          ],
+          [
+            7.319,
+            35,
+            52.584
+          ],
+          [
+            7.053,
+            36,
+            52.942
+          ],
+          [
+            6.698,
+            37,
+            53.26
+          ],
+          [
+            6.487,
+            38,
+            53.395
+          ],
+          [
+            6.155,
+            39,
+            53.546
+          ],
+          [
+            5.935,
+            40,
+            53.571
+          ],
+          [
+            5.888,
+            41,
+            53.874
+          ],
+          [
+            5.448,
+            42,
+            54.239
+          ],
+          [
+            5.414,
+            43,
+            54.252
+          ],
+          [
+            5.6,
+            44,
+            53.964
+          ],
+          [
+            5.714,
+            45,
+            53.625
+          ],
+          [
+            6.087,
+            46,
+            53.383
+          ],
+          [
+            6.758,
+            47,
+            53.192
+          ],
+          [
+            7.275,
+            48,
+            52.768
+          ],
+          [
+            7.635,
+            49,
+            52.333
+          ],
+          [
+            8.115,
+            50,
+            51.754
+          ],
+          [
+            8.662,
+            51,
+            51.188
+          ],
+          [
+            9.424,
+            52,
+            50.429
+          ],
+          [
+            10.317,
+            53,
+            49.539
+          ],
+          [
+            11.333,
+            54,
+            48.442
+          ],
+          [
+            12.57,
+            55,
+            46.883
+          ],
+          [
+            14.432,
+            56,
+            45.022
+          ]
+        ],
+        "metoda": "Sylwetka w luminancji PIL L, interpolacja przy 127. Oba policzki od y=29 do 56. Poniżej styku z szyją granica jest niejednoznaczna."
+      }
+    }
+  }
+}
