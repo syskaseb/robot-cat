@@ -6,6 +6,15 @@
 
 **Geometria.** Główne promienie rysunku wynoszą 78,79, 64,58 i 59,35 mm. Czoło, grzbiet nosa i spód mają około 53°, 44° i 4° do poziomu, ucho w profilu 7° do pionu. Pary stycznych łuków prowadzą przekroje owalne. Dwie poduszki mają półosie 44,0 × 30,2 × 22,1 mm i przechodzą we wspólny spód. Sześć szkiców w FCStd dokumentuje konstrukcję. [Środki, promienie i kąty w mm i stopniach](pomiary/geometria-mm.csv) · [Przekroje pyszczka](widoki/przekroje-pyszczka.png)
 
+**Kąty widoczne w bocznym ujęciu.** Dla pięciu punktów na planszy (C, G, N, B, K) dobrano najbliższe punkty widocznego obrysu CAD w ujęciu 17°/4°. Tabela podaje nachylenie prostych łączących te punkty względem poziomu. Największa różnica obrysu przypada tuż przed okiem i wynosi 2,73 piksela rysunku źródłowego. [Punkty obu obrysów](widoki/obrys-odczyt.json)
+
+| Odcinek | Plansza Oli | Rzut nowej głowy |
+|---|---:|---:|
+| Czoło (C–G) | 52,7° | 58,3° |
+| Grzbiet nosa (G–N) | 43,8° | 39,1° |
+| Nos do przodu brody (N–B) | 41,7° | 44,8° |
+| Spód brody (B–K) | 4,1° | 4,0° |
+
 **Przymiarka.** Nałożyć stały kołnierz z góry przed montażem ruchomego zespołu. Przy 2 mm wsuwu pozostaje kontakt z oryginalnymi zatrzaskami D24 około 12 mm³. Na otwartym jarzmie zamocować kompletne płytki ze śrubami, podłączyć i odciążyć przewody. Wsunąć oprawy wzdłuż ich osi i nosek od przodu, a rygiel poprzecznie od wnętrza. Osadzić maskę na jarzmie i dołożyć potylicę. Sprawdzić ugięcie zatrzasków, dostęp do nakrętek oraz pętlę przewodów przed zamknięciem. [Osadzenie i pola optyczne](pomiary/osadzenie.json) · [Pionowy wsuw](pomiary/kolejnosc-kolnierza.json)
 
 **Weryfikacja cyfrowa.** Ponowne otwarcie potwierdziło dziewięć zamkniętych części i 289 osadzonych elementów korpusu. Kołnierz ma jedną składową po krawędziach. Największy wymiar pojedynczego STL wynosi 237.8 mm na stole 256 mm, z rezerwą na brim i podpory. Lokalne pomiary ścian wynoszą 2.52–3.36 mm. W pozycji neutralnej tuleja skrętu i adapter D20_F0 nachodzą na siebie o **176.6 mm³**. Na tym samym adapterze pierwotna tuleja miała 176.8 mm³ przecięcia. Pełny ruch pozostaje warunkowy. [Pomiar na niesimplifikowanym modelu](pomiary/dokladne-styki.json). Przez szczeliny ruchowe miejscami widać osprzęt, m.in. serwo pochylenia (90 px w skosie neutralnym 760 × 740). [Orientacje STL](STL/orientacje.json) · [Ściany](pomiary/probki-sciany.json) · [Osłony](pomiary/przeswity-oslon.json) · [Widoczność części](pomiary/widocznosc-w-szczelinach.json)
