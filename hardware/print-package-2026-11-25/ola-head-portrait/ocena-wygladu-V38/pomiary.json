@@ -1,0 +1,256 @@
+{
+  "przeznaczenie": "Wyłącznie ocena wyglądu V38. Kandydatem do przymiarki jest V35b z c40427e6.",
+  "native": {
+    "sha256": "5c4d4bb1c5f554e76306e57264cecac541edf40ccc4f396d7d8e3e883ccabd47",
+    "seed_sha256": "f588ca5a5963daf0dbd38b2922e8b3d73159542e600f8084f3f5c57f1ad0fa4a",
+    "objects": 655,
+    "unchanged_native_archive_payloads": 3466,
+    "changed_print_meshes": {
+      "Ola_Cranium": {
+        "sha256": "74dc4ac1921dd012e52bd7683b7d8c7f464a36796098576ce285115d209a7620",
+        "faces": 508956,
+        "volume_mm3": 255831.92899616997,
+        "watertight": true,
+        "components": 1
+      }
+    },
+    "supplier_ToF_appearance_sha256": "f0be67ce8f7ac932477fb6a287f405cb678d4891e850e96b255a4c84ac992e67",
+    "ToF_faces": 921,
+    "changed_members": [
+      "Document.xml",
+      "Ola_Cranium_MeshKernel.bms"
+    ],
+    "factory_camera_preserved": true,
+    "physical_pass": false
+  },
+  "same_point_wall": {
+    "V35b": {
+      "outer": [
+        -232.7326418884238,
+        37.6396027848771,
+        95.0303511331886
+      ],
+      "inner": [
+        -231.94581154529016,
+        36.524573324256046,
+        95.83521896265809
+      ],
+      "matched_normal_wall_mm": 1.5843626194289073
+    },
+    "V37": {
+      "1": {
+        "pixel": [
+          564,
+          917
+        ],
+        "world": [
+          -231.1329851871738,
+          33.3060899107638,
+          89.87551019011924
+        ],
+        "rho": 0.9403265356863955,
+        "falloff_start_rho": 0.79,
+        "falloff_end_rho": 1.0
+      },
+      "-1": {
+        "pixel": [
+          588,
+          917
+        ],
+        "world": [
+          -230.9863179478421,
+          -33.95328199377646,
+          89.92915135403494
+        ],
+        "rho": 0.9290703289679445,
+        "falloff_start_rho": 0.79,
+        "falloff_end_rho": 1.0
+      }
+    },
+    "V38": {
+      "outer": [
+        -232.43900044759116,
+        37.223478953043625,
+        95.33072408040363
+      ],
+      "inner": [
+        -231.94581154529016,
+        36.52457332425604,
+        95.83521896265808
+      ],
+      "matched_normal_wall_mm": 0.9930858258603661
+    },
+    "normal": [
+      -0.4966226376997343,
+      0.7037716283807421,
+      -0.5080073334219468
+    ]
+  },
+  "marked_skew_sections": {
+    "section": "CAD first-hit depths in the two fixed skew camera planes, 0.2 mm per pixel; Gaussian sigma 0.95 pixels for facet noise; vertical chord 2.8 mm, sag at midpoint. Same pixels in both revisions. Search boxes for old depression and inner continuation are fixed and mirrored across the views.",
+    "results": {
+      "-1tip": {
+        "x": 623,
+        "y": 879,
+        "V35b_mm": 0.6459140008170863,
+        "V38_mm": -0.058857007350233914
+      },
+      "-1inside": {
+        "x": 588,
+        "y": 917,
+        "V35b_mm": 0.08308011083354927,
+        "V38_mm": 0.034105431114547
+      },
+      "1tip": {
+        "x": 527,
+        "y": 879,
+        "V35b_mm": 0.6346897498925586,
+        "V38_mm": -0.056838528255390486
+      },
+      "1inside": {
+        "x": 564,
+        "y": 917,
+        "V35b_mm": 0.11135199006727703,
+        "V38_mm": 0.0395109536403524
+      }
+    }
+  },
+  "previous_V37_sections": {
+    "section": "CAD first-hit depths in the two fixed skew camera planes, 0.2 mm per pixel; Gaussian sigma 0.95 pixels for facet noise; vertical chord 2.8 mm, sag at midpoint. Same pixels in both revisions. Search boxes for old depression and inner continuation are fixed and mirrored across the views.",
+    "results": {
+      "-1tip": {
+        "x": 623,
+        "y": 879,
+        "V35b_sag_mm": 0.6459140008170863,
+        "V37_sag_mm": -0.0665807275684358,
+        "change_mm": -0.7124947283855221
+      },
+      "-1inside": {
+        "x": 588,
+        "y": 917,
+        "V35b_sag_mm": 0.08308011083354927,
+        "V37_sag_mm": 0.4459968622296202,
+        "change_mm": 0.36291675139607094
+      },
+      "1tip": {
+        "x": 527,
+        "y": 879,
+        "V35b_sag_mm": 0.6346897498925586,
+        "V37_sag_mm": -0.06580366929439663,
+        "change_mm": -0.7004934191869552
+      },
+      "1inside": {
+        "x": 564,
+        "y": 917,
+        "V35b_sag_mm": 0.11135199006727703,
+        "V37_sag_mm": 0.4754996536018581,
+        "change_mm": 0.36414766353458106
+      }
+    }
+  },
+  "whole_cheek_sections": {
+    "V35b": {
+      "-1": {
+        "96.0": 3.209,
+        "97.5": 3.311,
+        "99.0": 2.683
+      },
+      "1": {
+        "96.0": 3.297,
+        "97.5": 3.343,
+        "99.0": 2.671
+      }
+    },
+    "V38": {
+      "-1": {
+        "96.0": 1.658,
+        "97.5": 1.446,
+        "99.0": 1.278
+      },
+      "1": {
+        "96.0": 1.6,
+        "97.5": 1.383,
+        "99.0": 1.224
+      }
+    }
+  },
+  "changed_wall_sampling": {
+    "before": {
+      "sampled_structural_normals": 16320,
+      "paired_normal_minimum_mm": 1.24046051462356,
+      "witness": [
+        259432,
+        [
+          -230.68270365397134,
+          38.81070200602213,
+          95.68399556477864
+        ],
+        [
+          -230.27829088757568,
+          37.91107710700542,
+          96.4362373103535
+        ]
+      ],
+      "normal_percentiles_mm": [
+        1.6094955019140085,
+        2.1340195341698416,
+        5.202671517008584,
+        10.360852136016403
+      ],
+      "same_backing_axial_samples": 18778,
+      "axial_min_mm": 2.1937699665423054,
+      "unpaired_short_returns": 0,
+      "different_axial_exit_count": 0,
+      "exit_difference_examples": []
+    },
+    "after": {
+      "sampled_structural_normals": 16390,
+      "paired_normal_minimum_mm": 0.9930858258603783,
+      "witness": [
+        258131,
+        [
+          -232.43900044759116,
+          37.22347895304362,
+          95.33072408040364
+        ],
+        [
+          -231.94581154529016,
+          36.524573324256025,
+          95.8352189626581
+        ]
+      ],
+      "normal_percentiles_mm": [
+        1.8343164634358964,
+        2.605667232709007,
+        4.928275692425675,
+        10.15845730272714
+      ],
+      "same_backing_axial_samples": 19091,
+      "axial_min_mm": 2.115533187009845,
+      "unpaired_short_returns": 3,
+      "different_axial_exit_count": 1,
+      "exit_difference_examples": [
+        [
+          258581,
+          [
+            -232.30408732096353,
+            35.32381947835287,
+            92.90875244140625
+          ],
+          [
+            -225.03059392336147,
+            35.32381947835287,
+            92.90875244140625
+          ],
+          [
+            -232.2882471411764,
+            35.32381947835287,
+            92.90875244140625
+          ]
+        ]
+      ]
+    }
+  },
+  "native_to_world_STL_verified": true,
+  "physical_pass": false
+}
