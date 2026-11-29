@@ -1,5 +1,9 @@
 # Głowa Mruczka według planszy Oli
 
+[**I11 · aktualny model FreeCAD, komplet dziewięciu STL i kolejność przymiarki**](iteracje/11-poranny-komplet/README.md)
+
+Poniżej opisano model wyjściowy.
+
 [Cały robot w FreeCAD](Glowa-Oli.FCStd) · [Ola, V45 i nowy profil](widoki/Ola-V45-nowa-glowa.png) · [Przód i bok z Olą](widoki/Ola-i-CAD.png) · [Obrys na oryginale](widoki/obrys-Ola-CAD.png) · [Kark w ruchu](widoki/kark-i-ruch.png) · [Dziewięć STL](STL/)
 
 **Wzór i wynik.** Jedynym źródłem proporcji jest panel „Wymiary” na stronie 6 projektu Oli. Kotwy to środki oczu i wysokość uszu. Rozstaw 21 px odpowiada 80 mm. W skosie 17°/4° średnia odległość obrysu czoło–nos–broda od śladu na planszy wynosi 1.06 px. W profilu 0°/0° wynosi 3.08 px. Kąt oryginalnej kamery i głębokość policzków są przybliżone. W wierszach 14 i 16 wewnętrzny brzeg uszu wypada 11,93 i 10,72 px od osi. Zagłębienie muszli za cięciwą rantu wynosi tam 7,0 i 9,8 mm. [Plansza źródłowa](referencja/plansza-wymiarowa.png) · [Dwa światła](widoki/oba-swiatla.png)
