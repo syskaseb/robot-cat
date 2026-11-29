@@ -1,6 +1,6 @@
 # Głowa Mruczka według planszy Oli
 
-[**I11 · aktualny model FreeCAD, komplet dziewięciu STL i kolejność przymiarki**](iteracje/11-poranny-komplet/README.md) · [Ola oraz CAD przed i po nocnych zmianach](widoki/Ola-przed-noca-i-rano.png)
+[**I12 · cały kot w FreeCAD, aktualna maska i osiem pozostałych druków**](iteracje/12-plynne-policzki/README.md) · [Punkt powrotu I11](iteracje/11-poranny-komplet/README.md) · [Ola oraz CAD przed i po nocnych zmianach](widoki/Ola-przed-noca-i-rano.png)
 
 Poniżej opisano model wyjściowy.
 
