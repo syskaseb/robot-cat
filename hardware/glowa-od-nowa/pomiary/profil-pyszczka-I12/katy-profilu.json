@@ -1,0 +1,115 @@
+{
+  "model": "I12",
+  "plane_mm": 0,
+  "frame": "XZ, przód w stronę ujemnego X, góra +Z",
+  "source": "Ola, plansza s.6, skos boczny 71×80 px; ten sam skos modelu ~17°/4°. CAD środkowy jest bez perspektywy.",
+  "angle_definition": "Mniejszy kąt do poziomu. Regresja X względem Z lub u względem v w podanych pasmach. Zakresy Z dla przekroju wyznaczono tylko z rejestracji ścisłego boku; w skosie inaczej rzutują się poziomy. Dla spodu brody dopasowano v względem u na kolumnach 19–29. Numeracja pikseli zaczyna się od zera w wycinku [959,75,1030,155] oryginalnej planszy.",
+  "rows": [
+    {
+      "region": "Górne czoło",
+      "source_rows_px": [
+        30,
+        35
+      ],
+      "section_Z_mm": [
+        213.33461265103057,
+        233.09296375266524
+      ],
+      "Ola_deg": 48.915638351328234,
+      "CAD_projection_deg": 59.65179241087314,
+      "CAD_midplane_deg": 51.99259956806098,
+      "CAD_Y_plus12_deg": 51.69255131834953,
+      "CAD_Y_minus12_deg": 51.713015346788744
+    },
+    {
+      "region": "Przejście czoło–nos",
+      "source_rows_px": [
+        36,
+        40
+      ],
+      "section_Z_mm": [
+        193.5762615493959,
+        209.38294243070362
+      ],
+      "Ola_deg": 78.2329140994171,
+      "CAD_projection_deg": 77.12106657484117,
+      "CAD_midplane_deg": 67.72250685423137,
+      "CAD_Y_plus12_deg": 76.09045177796388,
+      "CAD_Y_minus12_deg": 76.03975487171247
+    },
+    {
+      "region": "Grzbiet przed czubkiem",
+      "source_rows_px": [
+        44,
+        47
+      ],
+      "section_Z_mm": [
+        165.91457000710733,
+        177.76958066808814
+      ],
+      "Ola_deg": 36.60871307963265,
+      "CAD_projection_deg": 45.53421328282474,
+      "CAD_midplane_deg": 45.806004216342984,
+      "CAD_Y_plus12_deg": 36.921307764145716,
+      "CAD_Y_minus12_deg": 36.948511034327794
+    },
+    {
+      "region": "Spadek od nosa ku brodzie",
+      "source_rows_px": [
+        52,
+        57
+      ],
+      "section_Z_mm": [
+        126.39786780383795,
+        146.15621890547266
+      ],
+      "Ola_deg": 54.52999141855918,
+      "CAD_projection_deg": 39.99909992209749,
+      "CAD_midplane_deg": 47.81946557440821,
+      "CAD_Y_plus12_deg": 42.66270403548781,
+      "CAD_Y_minus12_deg": 42.65841170341406
+    },
+    {
+      "region": "Spód brody",
+      "source_columns_px": [
+        19,
+        29
+      ],
+      "Ola_deg": 0.37135347920754047,
+      "CAD_projection_deg": 11.117283360626267,
+      "CAD_midplane_deg": 10.172418069242527,
+      "CAD_Y_plus12_deg": 14.733693024737693,
+      "CAD_Y_minus12_deg": 14.714053872243557
+    }
+  ],
+  "source_threshold_trials": {
+    "100": [
+      48.79140806424236,
+      78.45873180855862,
+      36.5667443969537,
+      54.07891029687519,
+      0.14495822984859152
+    ],
+    "125": [
+      48.915638351328234,
+      78.2329140994171,
+      36.60871307963265,
+      54.52999141855918,
+      0.37135347920754047
+    ],
+    "155": [
+      48.92436555596417,
+      77.25761874387902,
+      36.61693433128731,
+      54.96210045640727,
+      0.6757895812521885
+    ]
+  },
+  "GN_in_projection": {
+    "Ola": 42.232928832960184,
+    "CAD": 41.048709844794494
+  },
+  "source_cad_commit": "8a326fd80ed8",
+  "source_cad_fcstd_sha256": "1ca949a0f1fe154efa86ee5cef707f78b32c7d6f6fc8b2cf0f2f732abe378575",
+  "source_threshold_trials_note": "Kolejność wartości jak w rows. Progi jasności 100, 125 i 155/255 sprawdzają czułość lokalizacji brzegu; wybór perspektywy i długości odcinka jest niezależnym źródłem niepewności."
+}
