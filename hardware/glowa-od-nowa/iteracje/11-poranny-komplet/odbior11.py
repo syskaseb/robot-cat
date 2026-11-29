@@ -21,6 +21,7 @@ def run(i9,i10,base,old,new,out):
         changes=[n for n in a.namelist() if a.getinfo(n).CRC!=b.getinfo(n).CRC]
         props=ET.fromstring(a.read('Document.xml')).find(".//ObjectData/Object[@name='Maska']/Properties")
         planned=[next(t.get('file') for t in props.find("Property[@name='%s']"%p).iter() if t.get('file')) for p in ['Mesh','Wykonczenie']]
+        planned.append(ET.fromstring(a.read('Document.xml')).find(".//ObjectData/Object[@name='Kolnierz_staly']/Properties/Property[@name='Mesh']/Mesh").get('file'))
         assert sorted(planned)==sorted(changes)
     masks=[readmesh(p/'Maska.npz') for p in (base,new)]
     m=masks[1];nose=readmesh(new/'Nos.npz')
@@ -32,7 +33,7 @@ def run(i9,i10,base,old,new,out):
         cur=np.load(new/(n+'.npz'));v,f=cur['v'],cur['f']
         before=np.load(old/(n+'.npz'))
         same=all(np.array_equal(before[k],cur[k]) for k in ('v','f'))
-        assert same==(n!='Maska')
+        assert same==(n not in ('Maska','Kolnierz_staly'))
         native_hits=intersections(v,f)
         file=out/'STL'/(n+'.stl');stl=trimesh.load_mesh(file,process=True)
         assert stl.is_watertight and stl.is_winding_consistent and stl.body_count==1

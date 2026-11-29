@@ -21,7 +21,10 @@ def main():
     old9=work/'odczyt-i9';old10=work/'odczyt-i10';new=work/'odczyt-i11';mask=work/'powierzchnia'
     native=out/'Glowa-Oli-I11.FCStd';py=sys.executable
     run(fc,core/'readback.py',a,old9);run(fc,core/'readback.py',b,old10)
-    run(py,here/'poduszki.py',old9,mask);run(fc,here/'zapis.py',b,mask,native)
+    run(py,here/'poduszki.py',old9,mask);run(fc,here/'zapis.py',b,mask,work/'przed.FCStd')
+    run(fc,core/'readback.py',work/'przed.FCStd',work/'przed')
+    run(py,here/'odtworz_kolnierz.py',work/'przed',work/'laty',here/'laty-kolnierza.npz')
+    run(fc,here/'zapis_lokalny.py',work/'przed.FCStd',work/'laty',native)
     run(fc,core/'readback.py',native,new);run(py,core/'print_bed.py',new,out/'STL')
     run(fc,core/'render_native.py',native,out/'widoki',pkg/'referencja')
     run(py,here/'pomiary.py',pkg,old9,new,out/'widoki',i9/'widoki',out/'pomiary.json')
