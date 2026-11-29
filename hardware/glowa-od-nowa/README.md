@@ -1,6 +1,6 @@
 # Głowa Mruczka według planszy Oli
 
-[**I12 · cały kot w FreeCAD, aktualna maska i osiem pozostałych druków**](iteracje/12-plynne-policzki/README.md) · [Punkt powrotu I11](iteracje/11-poranny-komplet/README.md) · [Ola oraz CAD przed i po nocnych zmianach](widoki/Ola-przed-noca-i-rano.png)
+[**I13 · cały kot, wykończenie uszu i części do druku**](iteracje/13-brzeg-muszli/README.md) · [I12 · policzki](iteracje/12-plynne-policzki/README.md) · [Punkt powrotu I11](iteracje/11-poranny-komplet/README.md) · [Ola oraz CAD przed i po nocnych zmianach](widoki/Ola-przed-noca-i-rano.png)
 
 Poniżej opisano model wyjściowy.
 
