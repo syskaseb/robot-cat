@@ -44,6 +44,14 @@ for node in root.iter('ViewProvider'):
     c=material(node)
     if 'Mesh' in o.PropertiesList:
         v,f=o.Mesh.Topology;vv=points(v);ff=np.asarray(f,dtype='i');cc=c[0]
+        coloring=node.find(".//Property[@name='Coloring']/Bool")
+        if coloring is not None and coloring.get('value') in ('true','1'):
+            colors=next((p for p in o.PropertiesList if o.getTypeIdOfProperty(p)=='App::PropertyColorList'),None)
+            if colors:
+                values=np.asarray(getattr(o,colors))
+                if len(values)!=len(ff):raise ValueError((n,'liczba kolorów powierzchni',len(values),len(ff)))
+                cc=np.rint(values[:,:3]*255).astype('uint8')
+                c=np.unique(cc,axis=0)
     elif 'Shape' in o.PropertiesList and not o.Shape.isNull():
         sh=o.Shape
         if len(c)>1 and np.any(c!=c[0]) and len(c)==len(sh.Faces):
