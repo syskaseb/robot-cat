@@ -1,6 +1,6 @@
 # Głowa Mruczka według planszy Oli
 
-[**I14–I15 · aktualny cały kot, dwa łuki poduszek i tył obu uszu · FCStd i STL**](iteracje/14-pyszczek-i-tyl-uszu/README.md)
+[**Aktualna głowa N · cały kot w FreeCAD, STL i porównanie z Olą**](iteracje/15-uszy-40394/README.md) · [Punkt powrotu F](iteracje/14-pyszczek-i-tyl-uszu/README.md)
 
 [Przekrój połówkowy I13](pomiary/profil-pyszczka-I12/Polowa-glowy-I13.png) · [Porównanie pięciu kątów pyszczka Oli z modelem I13](pomiary/profil-pyszczka-I12/Przekroj-polowkowy-i-katy-I13.png)
 
