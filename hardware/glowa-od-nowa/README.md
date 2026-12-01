@@ -1,6 +1,6 @@
 # Głowa Mruczka według planszy Oli
 
-[**Aktualna głowa U3 · FreeCAD, dziewięć STL, porównanie i kolejność montażu**](iteracje/17-pyszczek-uszy-i-rowki/README.md) · [Punkt powrotu C](iteracje/16-kopula-i-muszle/README.md) · [Punkt powrotu N](iteracje/15-uszy-40394/README.md)
+[**Aktualna głowa V1b · model kota, obrót MP4 i dziewięć STL**](iteracje/18-platek-noska/README.md) · [Punkt powrotu U3](iteracje/17-pyszczek-uszy-i-rowki/README.md)
 
 [Przekrój połówkowy I13](pomiary/profil-pyszczka-I12/Polowa-glowy-I13.png) · [Porównanie pięciu kątów pyszczka Oli z modelem I13](pomiary/profil-pyszczka-I12/Przekroj-polowkowy-i-katy-I13.png)
 
