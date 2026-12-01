@@ -1,8 +1,10 @@
 # Głowa Oli V1b — nosek i rozdział poduszek
 
-[**Pobierz kompletny model FreeCAD całego kota**](Glowa-Oli-V1b.FCStd) · [**Pobierz obrót głowy MP4**](widoki/glowa-obrot.mp4) · [Porównanie twarzy Oli, U3 i V1b](Ola-U3-V1b.png) · [Wszystkie dziewięć STL](#części-do-przymiarki)
+[**Pobierz kompletny model FreeCAD całego kota**](Glowa-Oli-V1b.FCStd) · [**Pobierz obrót głowy MP4**](widoki/glowa-obrot.mp4) · [**Główne porównanie Oli, C i V1b · sama głowa z obu stron pokazanych na wzorach**](Ola-C-V1b-sama-glowa.png) · [Wszystkie dziewięć STL](#części-do-przymiarki)
 
 Brązowa nakładka ma dwa zaokrąglone skrzydełka z nozdrzami otwartymi u dołu. Spod tępego płatka wychodzi krótki pionowy podział poduszek. Odtworzyliśmy go z przekrojów spotkania poduszek 8,25–9,15 mm poniżej końca nakładki. Na neutralnym froncie cień dochodzi teraz do noska, a na obu skosach każde skrzydełko ma własne zakończenie nad grafitową maską. [Nosek w powiększeniu](widoki/nosek-V1b.png) · [Przód i oba skosy w dwóch oświetleniach](widoki/oba-swiatla.png) · [Cały robot](widoki/caly-kot.png)
+
+Przyśrodkowy rant bliższego ucha na skosie wygasa na kopule wcześniej niż u Oli. W V1b zachowano wspólne osadzenie wnęki i rantu z U3. [Porównanie pośredniej U3 z wydaną V1b](Ola-U3-V1b.png)
 
 ## Co zmierzono
 
