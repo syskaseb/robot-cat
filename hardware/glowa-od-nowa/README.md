@@ -1,6 +1,8 @@
 # Głowa Mruczka według planszy Oli
 
-[**Aktualna głowa V1b · model kota, obrót MP4 i dziewięć STL**](iteracje/18-platek-noska/README.md) · [Ola, C i V1b · przód i skos](iteracje/18-platek-noska/Ola-C-V1b-sama-glowa.png) · [Punkt powrotu U3](iteracje/17-pyszczek-uszy-i-rowki/README.md)
+[**Aktualny model J · dłuższa skroń, potylica, policzki i dziewięć STL**](iteracje/19-skron-i-potylica/README.md)
+
+[**Punkt powrotu V1b · model kota, obrót MP4 i dziewięć STL**](iteracje/18-platek-noska/README.md) · [Ola, C i V1b · przód i skos](iteracje/18-platek-noska/Ola-C-V1b-sama-glowa.png) · [Punkt powrotu U3](iteracje/17-pyszczek-uszy-i-rowki/README.md)
 
 [Przekrój połówkowy I13](pomiary/profil-pyszczka-I12/Polowa-glowy-I13.png) · [Porównanie pięciu kątów pyszczka Oli z modelem I13](pomiary/profil-pyszczka-I12/Przekroj-polowkowy-i-katy-I13.png)
 
