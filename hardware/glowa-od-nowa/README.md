@@ -1,6 +1,6 @@
 # Głowa Mruczka według planszy Oli
 
-[**Aktualny model J · dłuższa skroń, potylica, policzki i dziewięć STL**](iteracje/19-skron-i-potylica/README.md)
+[**Aktualny model N · dwa łuki poduszek, cały kot i dziewięć STL**](iteracje/20-luki-poduszek/README.md)
 
 [**Punkt powrotu V1b · model kota, obrót MP4 i dziewięć STL**](iteracje/18-platek-noska/README.md) · [Ola, C i V1b · przód i skos](iteracje/18-platek-noska/Ola-C-V1b-sama-glowa.png) · [Punkt powrotu U3](iteracje/17-pyszczek-uszy-i-rowki/README.md)
 
