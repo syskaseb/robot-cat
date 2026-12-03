@@ -4,6 +4,12 @@
 
 Przód tworzą dwa owalne płaty nad krótką brodą. Ich dolne krawędzie zachowują położenie z N. W obu skosach dolna połowa pyszczka stopniowo cofa się pod nosem. Ten kształt wynika z jednego wypukłego profilu przez całą wysokość każdego płata. Profil prowadzi zewnętrzną powierzchnię, krótkie rowki i wewnętrzne podparcie policzka. [Neutralny przód](widoki/front.png) · [Skos od kamery](widoki/skos-kamera.png) · [Skos od ToF](widoki/skos-tof.png) · [Dwa światła](widoki/oba-swiatla.png)
 
+### Obejrzyj zmianę względem V1b
+
+Od czubka noska do tylnego skraju ruchomej potylicy głowa ma **194,45 mm**. Przed zmianą miała 182,95 mm. Dodatkowe 11,5 mm przypada na odcinek za oczami. Na filmie po lewej są oryginalne rysunki Oli, a oba złożenia FreeCAD obracają się równocześnie. [Porównanie w obrocie · MP4](widoki/Ola-V1b-P.mp4) · [Sam model P · obrót 360°](widoki/glowa-obrot.mp4) · [Przód głowy, skos i zbliżenie pod nosem](widoki/P-pyszczek.png) · [Przed i po na korpusie](widoki/P-na-korpusie.png)
+
+Dwie dawne bruzdy były obecne już w powierzchni poszycia przed połączeniem z osłoną szyi. Na wysokości Z = 214 mm lewe i prawe zagłębienie w V1b miało odpowiednio 8,17 i 8,16 mm. Obie strony nowej potylicy zmierzono niezależnie. Dla przedziału Z = 212–224 mm w próbkowanych przekrojach co 2 mm nie występuje tam lokalne zagłębienie przekraczające 0,65 mm. Materiał Oli pokazuje bok i skos głowy. Tylny łuk odtworzono z tych widoków z uwzględnieniem miejsca na poruszającą się szyję. [Ola, V1b i P](widoki/Ola-V1b-P.png) · [Obie strony potylicy w przekroju](widoki/P-potylica.png) · [Kąty i przekroje głowy](widoki/P-przekroje.png) · [Dolny obrys poduszek na tle wzoru](widoki/P-obrys-poduszek.png)
+
 ### Obrys i przekroje
 
 E oznacza rozstaw środków opraw w danym rzucie. Na dużym froncie najniższe punkty obu krawędzi przypadają przy odległości 0,25 E od osi. W P leżą 0,675 i 0,676 E poniżej linii oczu, wobec około 0,68 E na ilustracji. Na dużym skosie, 0,60 E poniżej bliższego oka, zasięg policzka to 1,381 E w V1b, 1,264 E w N i **1,225 E w P**, wobec 1,086 E u Oli. Niżej, przy 0,80 E, zmalał z 1,236 E w N do 1,135 E w P, przy 0,862 E u Oli. Dalsza poduszka wciąż wygląda pełniej w tym rzucie. Front i skos źródłowy pochodzą z odrębnych ilustracji. [Przekroje przez dolne krawędzie](luki-z-przekrojow.json) · [Przekroje podłużne N/O/P](powrot-przekroje.json) · [Silweta dużego skosu](P-duzy-skos.json)
