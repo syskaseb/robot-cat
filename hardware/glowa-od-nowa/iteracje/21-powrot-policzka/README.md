@@ -25,6 +25,10 @@ Maska w modelu i ponownie odczytanym STL ma jedną zamkniętą, spójnie zorient
 3. Ułożyć CSI i cztery żyły ToF w prowadzeniu J. W 45 pozycjach sprawdzono zajęty obszar z oboma końcami przewodów. Projektowe długości EXT011–014 wynoszą 667,0 / 655,4 / 668,6 / 653,3 mm. Rzeczywiste przewody trzeba zmierzyć. Pole ToF pozostaje wolne. Maska zajmuje około 0,23% konserwatywnego pola kierunków kamery z centrum okienka. [Wiązka](wiazka.json) · [Oba pola](pola.json) · [Dziewięć punktów kamery](kamera.json)
 4. Zamknąć osłony i wykonać przymiarkę bez zasilania w zakresie ±20° skrętu i ±10° pochylenia. Ruch nowego materiału policzków względem grup stałej i skrętnej ma dodatnią dolną granicę odstępu. Pełny montaż przy H19 i BR_FLANK oraz zasłonięcie wyposażenia w skrajnych pozach podlegają przymiarce. [Ruch](ruch-przodu.json) · [Zakładka i ograniczenia osłon](../19-skron-i-potylica/README.md)
 
+### Wybór po sprawdzeniu policzka pod oprawą
+
+Pozostaje P. Przekroje widocznej maski od strony kamery potwierdziły dwa zagłębienia pod oprawą. W próbie Q ich głębokość wzdłuż widoku zmalała z 4,61 do 4,38 mm w rzędzie 508 i z 4,04 do 3,69 mm w rzędzie 516. Od strony ToF przy bocznym świetle wystąpił za to ostrzejszy ślad. W rzędzie 508 pojawiło się drugie minimum o głębokości 0,69 mm. Przejście w P jest spokojniejsze w obu skosach. [P i Q w dwóch światłach](widoki/P-Q-pod-oprawa.png)
+
 ### Odtworzenie
 
 Z tego katalogu uruchomić `python odtworz.py <python_FreeCAD> <nowy_katalog_roboczy>`. Opcja `--zrodla <hardware/glowa-od-nowa>` wskazuje pełny checkout. Wejściem jest przypięty dokument N. Skrypt odtwarza profil, zapisuje złożenie, otwiera ponownie FCStd i sprawdza dziewięć sum STL. [Definicja profilu](budowa/profil_plata.py) · [Weryfikacja](weryfikacja.json) · [Sumy plików](SHA256SUMS.txt)
