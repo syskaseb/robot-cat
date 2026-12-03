@@ -18,6 +18,8 @@ Brązowy nosek wyprzedza szczyt poduszki o **4,68 mm** w osi X. W V1b było to 0
 
 Na wspólnej wysokości y = 49 odcinki nasada–przód i przód–broda mają w P **43,0° i 41,1°**, wobec około 43,8° i 41,7° na planszy. Najbardziej wysunięty punkt całej sylwetki przechodzi jednak z maski na osobny nos. Ten drugi sposób wyboru kotwy daje w P 31,0° i 47,3° przy y = 46,5. Kąt czoła wynosi 59,0°, a spodu 8,9°, wobec około 52,7° i 4° u Oli. Mały profil źródłowy zawiera lekki skos. [Kotwy, stacje i obie definicje miary](P.katy.json)
 
+W dolnej części profilu pozostaje różnica widoczna po nałożeniu obrysów. Na planszy Oli przód głowy w wierszach y = 56 i 58 wypada przy x = 11,85 i 13,64 px. W odpowiadającym rzucie P wypada przy x = 15,50 i 18,63 px, czyli 3,65 i 4,98 px bliżej szyi. Jednocześnie policzek widziany w dużym skosie wciąż jest pełniejszy. Dalsze cofnięcie całej pary poduszek pogłębiłoby różnicę w dolnym profilu. [Obrys rysunku Oli](../../referencja/obrys-planszy.json) · [Przekroje P w rzucie 17°/4°](P.katy.json)
+
 ### Wydruki i montaż
 
 [Jarzmo](../19-skron-i-potylica/STL/Jarzmo.stl) · [Kolnierz staly](../11-poranny-komplet/STL/Kolnierz_staly.stl) · [Maska](STL/Maska.stl) · [Nos](../18-platek-noska/STL/Nos.stl) · [Oko Cam](../11-poranny-komplet/STL/Oko_Cam.stl) · [Oko ToF](../11-poranny-komplet/STL/Oko_ToF.stl) · [Oslona Yaw](../19-skron-i-potylica/STL/Oslona_Yaw.stl) · [Potylica](../19-skron-i-potylica/STL/Potylica.stl) · [Rygiel nosa](../17-pyszczek-uszy-i-rowki/STL/Rygiel_nosa.stl)
