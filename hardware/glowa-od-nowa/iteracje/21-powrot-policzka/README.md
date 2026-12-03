@@ -35,6 +35,10 @@ Maska w modelu i ponownie odczytanym STL ma jedną zamkniętą, spójnie zorient
 
 Pozostaje P. Przekroje widocznej maski od strony kamery potwierdziły dwa zagłębienia pod oprawą. W próbie Q ich głębokość wzdłuż widoku zmalała z 4,61 do 4,38 mm w rzędzie 508 i z 4,04 do 3,69 mm w rzędzie 516. Od strony ToF przy bocznym świetle wystąpił za to ostrzejszy ślad. W rzędzie 508 pojawiło się drugie minimum o głębokości 0,69 mm. Przejście w P jest spokojniejsze w obu skosach. [P i Q w dwóch światłach](widoki/P-Q-pod-oprawa.png)
 
+### Sylwetka w ruchu
+
+Na modelu P ustawiono skręt i pochylenie głowy wokół osi złożenia. Porównanie w jednym kadrze pokazuje, jak dolny łuk policzka przechodzi w szyję przy opuszczeniu i podniesieniu nosa. W neutralnym skosie przez szczelinę między szyją a korpusem widać fragment złączki WAGO, element ATO i model rezerwujący miejsce dla oprawki MTA. Po podniesieniu głowy widać również jarzmo. Te obiekty rozpoznano w złożeniu w punktach widocznych na obrazie. Rzeczywiste osłonięcie wyposażenia wymaga przymiarki. [Głowa na szyi w trzech ustawieniach](widoki/P-ustawienia-szyi.png)
+
 ### Odtworzenie
 
 Z tego katalogu uruchomić `python odtworz.py <python_FreeCAD> <nowy_katalog_roboczy>`. Opcja `--zrodla <hardware/glowa-od-nowa>` wskazuje pełny checkout. Wejściem jest przypięty dokument N. Skrypt odtwarza profil, zapisuje złożenie, otwiera ponownie FCStd i sprawdza dziewięć sum STL. [Definicja profilu](budowa/profil_plata.py) · [Weryfikacja](weryfikacja.json) · [Sumy plików](SHA256SUMS.txt)
