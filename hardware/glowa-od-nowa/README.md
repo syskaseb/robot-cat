@@ -1,6 +1,8 @@
 # Głowa Mruczka według planszy Oli
 
-[**Aktualny model Łuk · poduszki V1b na czaszce P, nasady uszu i dziewięć STL**](iteracje/22-poduszki-V1b-i-nasady/README.md) · [Ola, P i Łuk w tym samym skosie](iteracje/22-poduszki-V1b-i-nasady/widoki/uszy-i-wasy.png)
+[**Aktualny model · zaokrąglona potylica i komplet dziewięciu STL**](iteracje/23-kopula-potylicy/README.md) · [Kopuła i przekroje](iteracje/23-kopula-potylicy/widoki/kopula-i-przekroje.png)
+
+[**Punkt powrotu Łuk · poduszki V1b na czaszce P, nasady uszu i dziewięć STL**](iteracje/22-poduszki-V1b-i-nasady/README.md) · [Ola, P i Łuk w tym samym skosie](iteracje/22-poduszki-V1b-i-nasady/widoki/uszy-i-wasy.png)
 
 [**Punkt powrotu P · cały robot i dziewięć STL**](iteracje/21-powrot-policzka/README.md) · [Ola i zmiana głowy w obrocie](iteracje/21-powrot-policzka/widoki/Ola-V1b-P.mp4)
 
