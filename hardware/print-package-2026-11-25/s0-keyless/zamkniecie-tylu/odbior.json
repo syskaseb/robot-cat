@@ -1,0 +1,1977 @@
+{
+  "source_commit": "894dbdaf153ab2880b46fac8d6da8f14d746d6d9",
+  "length_unit": "mm",
+  "volume_unit": "mm3",
+  "native": {
+    "native_sha256": "f80143bfaca1878f89c889f224feb3c4f065b4ac3699a3ef68275d92634c8f0c",
+    "source_sha256": "008d2167f7bcc620e6ca55786059b5c6c29eaf86e26389745f57d4bc99df132d",
+    "changed_BREP": [
+      "E19_RearBase.Shape.brp",
+      "E19_RearLid.Shape.brp",
+      "D24_AftSkin.Shape.brp"
+    ],
+    "objects": 644,
+    "valid_one_solid": [
+      "E19_RearBase",
+      "E19_RearLid",
+      "D24_AftSkin"
+    ]
+  },
+  "closure": {
+    "published_before_mm3": {
+      "base_tray": 2779.698840092158,
+      "tray_cover": 4514.4639900748025,
+      "base_cover": 55.25079199944517
+    },
+    "FCStd_after": {
+      "base_tray": {
+        "solids": 0,
+        "volume_mm3": 0.0
+      },
+      "tray_cover": {
+        "solids": 0,
+        "volume_mm3": 0.0
+      },
+      "base_cover": {
+        "solids": 0,
+        "volume_mm3": 0.0
+      }
+    },
+    "registered_STL_after_mm3": {
+      "base_tray": 7.89643381627533e-05,
+      "tray_cover": 0.0,
+      "base_cover": 5.4933539889390095e-05
+    }
+  },
+  "printing": {
+    "podstawa": {
+      "file": "STL/24S_RearBase_Carling_Zamkniecie.stl",
+      "sha256": "89da6f063e21b408de1b7116780485867a28f78ec6a5f4cea1e37455366b0174",
+      "translation_world_to_print_mm": [
+        -20.149999618530273,
+        109.9864730834961,
+        2.532907485961914
+      ],
+      "volume_mm3": 227392.3641450371,
+      "faces": 160272,
+      "watertight": true,
+      "oriented": true,
+      "signed_shells": [
+        227392.66043038224,
+        -0.29628534514965504
+      ],
+      "self_pairs": 0,
+      "bounds": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          202.57000732421875,
+          219.97891235351562,
+          138.01339721679688
+        ]
+      ],
+      "with_allowance": [
+        218.57000732421875,
+        235.97891235351562,
+        146.01339721679688
+      ]
+    },
+    "taca": {
+      "file": "STL/24S_RearServiceDeck_Zamkniecie.stl",
+      "sha256": "0d64d785ab2b7285378d73206986300904e72d0f38fd0b111e7633d2b1926b48",
+      "translation_world_to_print_mm": [
+        -6.699999809265137,
+        93.7379150390625,
+        -58.70000076293945
+      ],
+      "volume_mm3": 86695.03453753979,
+      "faces": 23236,
+      "watertight": true,
+      "oriented": true,
+      "signed_shells": [
+        86695.03453753979
+      ],
+      "self_pairs": 0,
+      "bounds": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          206.54527282714844,
+          193.29290771484375,
+          126.79039001464844
+        ]
+      ],
+      "with_allowance": [
+        222.54527282714844,
+        209.29290771484375,
+        134.79039001464844
+      ]
+    },
+    "pokrywa": {
+      "file": "STL/24S_AftFairing_Zamkniecie.stl",
+      "sha256": "f10b7276dd1dd65bab1e7b8faa853e5208947fa7b36f9dcfbdb1675d8804fc60",
+      "translation_world_to_print_mm": [
+        -20.25,
+        109.97978973388672,
+        -110.57608642578126
+      ],
+      "volume_mm3": 147823.1299768086,
+      "faces": 27148,
+      "watertight": true,
+      "oriented": true,
+      "signed_shells": [
+        147823.1299768086
+      ],
+      "self_pairs": 0,
+      "bounds": [
+        [
+          0.0,
+          0.0,
+          1.5258789289873675e-06
+        ],
+        [
+          202.47000122070312,
+          219.95957946777344,
+          79.97222137451172
+        ]
+      ],
+      "with_allowance": [
+        218.47000122070312,
+        235.95957946777344,
+        87.97221984863279
+      ]
+    }
+  },
+  "local_assembly": {
+    "axis_Y_pivot_mm": [
+      197,
+      0,
+      59
+    ],
+    "angle_Y_deg": "right-handed",
+    "pose_columns": [
+      "translation_X_mm",
+      "translation_Z_mm",
+      "rotation_Y_deg_about_pivot"
+    ],
+    "path_order": "withdrawal; reverse for installation",
+    "tail_angle_deg": -15,
+    "method": "Triangle distances after STL registration. Each interval is subdivided until its midpoint clearance minus the maximum rigid displacement over the half interval bounds clearance continuously. Contacts and flexible latches are evaluated separately.",
+    "tray": {
+      "taca": {
+        "lower": 0.13337510217251114,
+        "samples_min": 0.45999145406579905,
+        "intervals": {
+          "0/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 0.45999145406579905,
+            "end": 1.5940398906277715,
+            "measured_min": 0.45999145406579905,
+            "lower_bound": 0.15608520406579907,
+            "n": 41
+          },
+          "1/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 1.5940398906277715,
+            "end": 0.8836089735802417,
+            "measured_min": 0.8836089735802417,
+            "lower_bound": 0.21738298403897827,
+            "n": 41
+          },
+          "2/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 0.8836089735802417,
+            "end": 1.5301062535808794,
+            "measured_min": 0.8836089735802417,
+            "lower_bound": 0.2960688484426417,
+            "n": 13
+          },
+          "3/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 1.5301062535808794,
+            "end": 1.400989654407518,
+            "measured_min": 1.400989654407518,
+            "lower_bound": 0.4370908405164353,
+            "n": 33
+          },
+          "4/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 1.400989654407518,
+            "end": 1.6956712896860067,
+            "measured_min": 1.400989654407518,
+            "lower_bound": 0.13337510217251114,
+            "n": 25
+          },
+          "5/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 1.6956712896860067,
+            "end": 1.8213041821381462,
+            "measured_min": 1.6956712896860067,
+            "lower_bound": 0.2903046049539606,
+            "n": 5
+          },
+          "6/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 1.8213041821381462,
+            "end": 2.472366002601126,
+            "measured_min": 1.8213041821381462,
+            "lower_bound": 0.20950989901776174,
+            "n": 13
+          },
+          "7/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 2.472366002601126,
+            "end": 3.4695336083943373,
+            "measured_min": 2.472366002601126,
+            "lower_bound": 0.15118314097917906,
+            "n": 11
+          },
+          "8/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 3.4695336083943373,
+            "end": 3.444198324441189,
+            "measured_min": 3.4327237325658895,
+            "lower_bound": 1.6813823272805584,
+            "n": 17
+          },
+          "9/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 3.444198324441189,
+            "end": 2.978069894927294,
+            "measured_min": 2.8768904731594604,
+            "lower_bound": 0.1771613248785897,
+            "n": 11
+          },
+          "10/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 2.978069894927294,
+            "end": 9.625682856129083,
+            "measured_min": 2.978069894927294,
+            "lower_bound": 0.950327128255164,
+            "n": 7
+          },
+          "11/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 9.625682856129083,
+            "end": 20.868834904317776,
+            "measured_min": 9.625682856129083,
+            "lower_bound": 1.2216301992665048,
+            "n": 9
+          },
+          "12/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 20.868834904317776,
+            "end": 39.60343890430318,
+            "measured_min": 20.868834904317776,
+            "lower_bound": 10.079600623732993,
+            "n": 3
+          }
+        }
+      },
+      "cargo": {
+        "lower": 0.6421875,
+        "samples_min": 1.25,
+        "intervals": {
+          "0/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 1.25,
+            "end": 1.25,
+            "measured_min": 1.25,
+            "lower_bound": 0.975,
+            "n": 3
+          },
+          "1/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 1.25,
+            "end": 2.2922718867271055,
+            "measured_min": 1.25,
+            "lower_bound": 0.6421875,
+            "n": 23
+          },
+          "2/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 2.2922718867271055,
+            "end": 8.492214002804781,
+            "measured_min": 2.2922718867271055,
+            "lower_bound": 0.6890765014837603,
+            "n": 19
+          },
+          "3/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 8.492214002804781,
+            "end": 15.500906148695439,
+            "measured_min": 8.492214002804781,
+            "lower_bound": 6.4541654647617435,
+            "n": 3
+          },
+          "4/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 15.500906148695439,
+            "end": 21.10239333911374,
+            "measured_min": 15.500906148695439,
+            "lower_bound": 1.8250752030860369,
+            "n": 3
+          },
+          "5/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 21.10239333911374,
+            "end": 21.00776601426616,
+            "measured_min": 21.00776601426616,
+            "lower_bound": 7.148433808560956,
+            "n": 3
+          },
+          "6/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 21.00776601426616,
+            "end": 21.19097457797666,
+            "measured_min": 21.00776601426616,
+            "lower_bound": 18.170621478100923,
+            "n": 3
+          },
+          "7/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 21.19097457797666,
+            "end": 21.75975151256723,
+            "measured_min": 21.19097457797666,
+            "lower_bound": 13.2747541438639,
+            "n": 3
+          },
+          "8/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 21.75975151256723,
+            "end": 23.17567952794548,
+            "measured_min": 21.75975151256723,
+            "lower_bound": 10.517348913867316,
+            "n": 3
+          },
+          "9/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 23.17567952794548,
+            "end": 24.014866357161843,
+            "measured_min": 23.17567952794548,
+            "lower_bound": 7.027838548434296,
+            "n": 3
+          },
+          "10/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 24.014866357161843,
+            "end": 25.276197685442995,
+            "measured_min": 24.014866357161843,
+            "lower_bound": 10.559578310256773,
+            "n": 3
+          },
+          "11/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 25.276197685442995,
+            "end": 30.169951145940516,
+            "measured_min": 25.276197685442995,
+            "lower_bound": 14.920164319324957,
+            "n": 3
+          },
+          "12/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 30.169951145940516,
+            "end": 42.32949627485322,
+            "measured_min": 30.169951145940516,
+            "lower_bound": 12.911436102011383,
+            "n": 5
+          },
+          "13/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 42.32949627485322,
+            "end": 72.68079558504434,
+            "measured_min": 42.32949627485322,
+            "lower_bound": 29.718887337722315,
+            "n": 3
+          }
+        }
+      },
+      "lower_0_055_except_seats": {
+        "lower": 0.3250060965307767,
+        "samples_min": 0.6000060965307767,
+        "intervals": {
+          "0/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 0.6000060965307767,
+            "end": 0.6000060965307767,
+            "measured_min": 0.6000060965307767,
+            "lower_bound": 0.3250060965307767,
+            "n": 3
+          }
+        }
+      },
+      "installed": [
+        "AUX_Pololu4092",
+        "C20_MTA_RL",
+        "C20_MTA_RR",
+        "CB_AUX_0_PCBwasher",
+        "CB_AUX_0_basewasher",
+        "CB_AUX_0_nut",
+        "CB_AUX_1_PCBwasher",
+        "CB_AUX_1_basewasher",
+        "CB_AUX_1_nut",
+        "CB_AUX_2_PCBwasher",
+        "CB_AUX_2_basewasher",
+        "CB_AUX_2_nut",
+        "CB_MAIN_0_PCBwasher",
+        "CB_MAIN_0_basewasher",
+        "CB_MAIN_0_nut",
+        "CB_MAIN_1_PCBwasher",
+        "CB_MAIN_1_basewasher",
+        "CB_MAIN_1_nut",
+        "CB_PCA_0_M2x12",
+        "CB_PCA_0_backwasher",
+        "CB_PCA_0_frontwasher",
+        "CB_PCA_0_nut",
+        "CB_PCA_1_M2x12",
+        "CB_PCA_1_backwasher",
+        "CB_PCA_1_frontwasher",
+        "CB_PCA_1_nut",
+        "CB_PCA_2_M2x12",
+        "CB_PCA_2_backwasher",
+        "CB_PCA_2_frontwasher",
+        "CB_PCA_2_nut",
+        "CB_PCA_3_M2x12",
+        "CB_PCA_3_backwasher",
+        "CB_PCA_3_frontwasher",
+        "CB_PCA_3_nut",
+        "CB_POST_0_M2x20",
+        "CB_POST_0_topwasher",
+        "CB_POST_1_M2x20",
+        "CB_POST_1_topwasher",
+        "CarlingScrew_152_92",
+        "CarlingScrew_195_08",
+        "CarlingWasher_152_92",
+        "CarlingWasher_195_08",
+        "Carling_LINE_barrel",
+        "Carling_LINE_bus_pad",
+        "Carling_LINE_eye",
+        "Carling_LINE_insulating_boot_reserve",
+        "Carling_LINE_screw_head",
+        "Carling_LOAD_barrel",
+        "Carling_LOAD_bus_pad",
+        "Carling_LOAD_eye",
+        "Carling_LOAD_insulating_boot_reserve",
+        "Carling_LOAD_screw_head",
+        "Carling_case",
+        "Carling_collar",
+        "Carling_handle",
+        "D20_XT60_Axial_Adapter",
+        "E19_KeyedTail",
+        "E19_WagoForeNeg",
+        "E19_WagoForePos",
+        "E19_WagoRearNeg",
+        "E19_WagoRearPos",
+        "E1_populated_prototype_board",
+        "F3_AUX_0_FULL_M2x16",
+        "F3_AUX_1_FULL_M2x16",
+        "F3_AUX_2_FULL_M2x16",
+        "F3_MAIN_0_FULL_M2x16",
+        "F3_MAIN_1_FULL_M2x16",
+        "G19_E1_population_limits",
+        "G19_PermaProto1608",
+        "G19_RemoteR_yaw",
+        "G19_U1_adapter_region",
+        "I19_FuseBand_PI",
+        "MAIN_Pololu4853",
+        "MG92B_Tail",
+        "Motor_ATO4A_1_1",
+        "Motor_ATO4A_1_2",
+        "Motor_ATO4A_1_4",
+        "Motor_ATO4A_1_5",
+        "Motor_ATO4A__1_1",
+        "Motor_ATO4A__1_2",
+        "Motor_ATO4A__1_4",
+        "Motor_ATO4A__1_5",
+        "NIGHT_INLINE_FL_W026",
+        "NIGHT_INLINE_FL_W041",
+        "NIGHT_INLINE_RL_W044",
+        "NIGHT_INLINE_RL_W045",
+        "NIGHT_INLINE_RR_W052",
+        "NIGHT_INLINE_RR_W053",
+        "NIGHT_MTA0100335_UNKNOWN_2",
+        "OP_S1_LEVER_NOMINAL",
+        "OP_S1_NUT_69",
+        "OP_S1_NUT_75",
+        "OP_S1_PRIMARY_CASE_CONSERVATIVE",
+        "OP_S1_PRIMARY_STEM",
+        "OP_S1_WASHER_69_5",
+        "OP_S1_WASHER_72",
+        "PBAY_F_HP",
+        "PBAY_F_PI",
+        "PBAY_P_AUX",
+        "PBAY_P_SYS",
+        "PCA9685_Adafruit815_PCB",
+        "TAIL_CARTRIDGE_CAP_ROOT_20_full_screw",
+        "TAIL_CARTRIDGE_CAP_ROOT_20_fullnut",
+        "TAIL_CARTRIDGE_CAP_ROOT_20_headwasher",
+        "TAIL_CARTRIDGE_CAP_ROOT_20_nutwasher",
+        "TAIL_CARTRIDGE_CAP_ROOT__20_full_screw",
+        "TAIL_CARTRIDGE_CAP_ROOT__20_fullnut",
+        "TAIL_CARTRIDGE_CAP_ROOT__20_headwasher",
+        "TAIL_CARTRIDGE_CAP_ROOT__20_nutwasher",
+        "TAIL_FACTORY_HORN_COMMUNITY_REFERENCE_NOT_SUPPLIER",
+        "TAIL_FIXED_BEARING_CARTRIDGE",
+        "TAIL_FIXED_OUTER_RACE_CAP",
+        "TAIL_HORN_CAP_M2_0_full_screw",
+        "TAIL_HORN_CAP_M2_0_fullnut",
+        "TAIL_HORN_CAP_M2_0_headwasher",
+        "TAIL_HORN_CAP_M2_0_nutwasher",
+        "TAIL_HORN_CAP_M2_1_full_screw",
+        "TAIL_HORN_CAP_M2_1_fullnut",
+        "TAIL_HORN_CAP_M2_1_headwasher",
+        "TAIL_HORN_CAP_M2_1_nutwasher",
+        "TAIL_HORN_KEY_HALF_NEG",
+        "TAIL_HORN_KEY_HALF_POS",
+        "TAIL_HORN_ROOF_JOURNAL",
+        "TAIL_INNER_THRUST",
+        "TAIL_ORIGINAL_M3x4_PRESENCE_NOT_THREAD_PROOF",
+        "TAIL_OUTER_RACE_SPACER",
+        "TAIL_POSITIVE_CROSSPIN_full_screw",
+        "TAIL_POSITIVE_CROSSPIN_fullnut",
+        "TAIL_POSITIVE_CROSSPIN_headwasher",
+        "TAIL_POSITIVE_CROSSPIN_nutwasher",
+        "TAIL_REAL_REMOVABLE_SERVO_SADDLE",
+        "TAIL_SADDLE_ROOT_10_full_screw",
+        "TAIL_SADDLE_ROOT_10_fullnut",
+        "TAIL_SADDLE_ROOT_10_headwasher",
+        "TAIL_SADDLE_ROOT_10_nutwasher",
+        "TAIL_SADDLE_ROOT__10_full_screw",
+        "TAIL_SADDLE_ROOT__10_fullnut",
+        "TAIL_SADDLE_ROOT__10_headwasher",
+        "TAIL_SADDLE_ROOT__10_nutwasher",
+        "TAIL_SOURCE_EAR_19_full_screw",
+        "TAIL_SOURCE_EAR_19_fullnut",
+        "TAIL_SOURCE_EAR_19_headwasher",
+        "TAIL_SOURCE_EAR_19_nutwasher",
+        "TAIL_SOURCE_EAR__8_5_full_screw",
+        "TAIL_SOURCE_EAR__8_5_fullnut",
+        "TAIL_SOURCE_EAR__8_5_headwasher",
+        "TAIL_SOURCE_EAR__8_5_nutwasher",
+        "Tail608",
+        "W066_LOAD_GUIDE",
+        "W076_LINE_GUIDE",
+        "WAGO415_data_1_4",
+        "WAGO415_data_1_5",
+        "WAGO415_data_1_6",
+        "WAGO415_data_1_7",
+        "WAGO415_data__1_0",
+        "WAGO415_data__1_4",
+        "WAGO415_data__1_5",
+        "WAGO415_data__1_6",
+        "WAGO415_data__1_7",
+        "WAGO615_power_0_0",
+        "WAGO615_power_0_1",
+        "XT60H_mated_with_boots",
+        "base"
+      ],
+      "carried": [
+        "B19_TailMatedPair",
+        "BNO085",
+        "CB_AMP_0_M2x12",
+        "CB_AMP_0_PCBwasher",
+        "CB_AMP_0_basewasher",
+        "CB_AMP_0_nut",
+        "CB_AMP_1_M2x12",
+        "CB_AMP_1_PCBwasher",
+        "CB_AMP_1_basewasher",
+        "CB_AMP_1_nut",
+        "CB_BNO_0_M2x12",
+        "CB_BNO_0_backwasher",
+        "CB_BNO_0_frontwasher",
+        "CB_BNO_0_nut",
+        "CB_BNO_1_M2x12",
+        "CB_BNO_1_backwasher",
+        "CB_BNO_1_frontwasher",
+        "CB_BNO_1_nut",
+        "CB_BUS_0_0_PCBwasher",
+        "CB_BUS_0_0_nut",
+        "CB_BUS_0_1_PCBwasher",
+        "CB_BUS_0_1_nut",
+        "CB_BUS_1_0_PCBwasher",
+        "CB_BUS_1_0_nut",
+        "CB_BUS_1_1_PCBwasher",
+        "CB_BUS_1_1_nut",
+        "CF17_BUS_CSK10_m41p5_125",
+        "CF17_BUS_CSK10_m41p5_97",
+        "CF17_BUS_CSK10_m4p5_125",
+        "CF17_BUS_CSK10_m4p5_97",
+        "E19_BUS_PCB",
+        "E19_BUS_population",
+        "E19_ReSpeakerSource",
+        "G19_RemoteR_tail",
+        "MAX98357A_amp",
+        "Monitor_MOD05015",
+        "OP_MONITOR_M2_0_headwasher",
+        "OP_MONITOR_M2_0_nut",
+        "OP_MONITOR_M2_0_nutwasher",
+        "OP_MONITOR_M2_0_screw",
+        "OP_MONITOR_M2_1_headwasher",
+        "OP_MONITOR_M2_1_nut",
+        "OP_MONITOR_M2_1_nutwasher",
+        "OP_MONITOR_M2_1_screw",
+        "Speaker"
+      ],
+      "withdrawal_poses": [
+        [
+          0,
+          0.55,
+          0
+        ],
+        [
+          0,
+          20,
+          0
+        ],
+        [
+          0,
+          35,
+          6
+        ],
+        [
+          0,
+          45,
+          6
+        ],
+        [
+          0,
+          54,
+          12
+        ],
+        [
+          0,
+          62,
+          16
+        ],
+        [
+          3,
+          67,
+          16
+        ],
+        [
+          13,
+          80,
+          16
+        ],
+        [
+          25,
+          100,
+          16
+        ],
+        [
+          34,
+          110,
+          12
+        ],
+        [
+          43,
+          120,
+          9
+        ],
+        [
+          54,
+          135,
+          8
+        ],
+        [
+          71,
+          175,
+          0
+        ],
+        [
+          71,
+          224,
+          0
+        ]
+      ]
+    },
+    "cover": {
+      "actors": [
+        "AUX_Pololu4092",
+        "B19_TailMatedPair",
+        "BNO085",
+        "Battery_GEA223S30X6GT",
+        "C20_BatteryUpperBridge",
+        "C20_Bridge_M3_Nut_1",
+        "C20_Bridge_M3_Nut_2",
+        "C20_Bridge_M3x12_1",
+        "C20_Bridge_M3x12_2",
+        "C20_MTA_RL",
+        "C20_MTA_RR",
+        "C20_Pack_XT60_F",
+        "CB_AMP_0_M2x12",
+        "CB_AMP_0_PCBwasher",
+        "CB_AMP_0_basewasher",
+        "CB_AMP_0_nut",
+        "CB_AMP_1_M2x12",
+        "CB_AMP_1_PCBwasher",
+        "CB_AMP_1_basewasher",
+        "CB_AMP_1_nut",
+        "CB_AUX_0_PCBwasher",
+        "CB_AUX_0_basewasher",
+        "CB_AUX_0_nut",
+        "CB_AUX_1_PCBwasher",
+        "CB_AUX_1_basewasher",
+        "CB_AUX_1_nut",
+        "CB_AUX_2_PCBwasher",
+        "CB_AUX_2_basewasher",
+        "CB_AUX_2_nut",
+        "CB_BNO_0_M2x12",
+        "CB_BNO_0_backwasher",
+        "CB_BNO_0_frontwasher",
+        "CB_BNO_0_nut",
+        "CB_BNO_1_M2x12",
+        "CB_BNO_1_backwasher",
+        "CB_BNO_1_frontwasher",
+        "CB_BNO_1_nut",
+        "CB_BUS_0_0_PCBwasher",
+        "CB_BUS_0_0_nut",
+        "CB_BUS_0_1_PCBwasher",
+        "CB_BUS_0_1_nut",
+        "CB_BUS_1_0_PCBwasher",
+        "CB_BUS_1_0_nut",
+        "CB_BUS_1_1_PCBwasher",
+        "CB_BUS_1_1_nut",
+        "CB_MAIN_0_PCBwasher",
+        "CB_MAIN_0_basewasher",
+        "CB_MAIN_0_nut",
+        "CB_MAIN_1_PCBwasher",
+        "CB_MAIN_1_basewasher",
+        "CB_MAIN_1_nut",
+        "CB_PCA_0_M2x12",
+        "CB_PCA_0_backwasher",
+        "CB_PCA_0_frontwasher",
+        "CB_PCA_0_nut",
+        "CB_PCA_1_M2x12",
+        "CB_PCA_1_backwasher",
+        "CB_PCA_1_frontwasher",
+        "CB_PCA_1_nut",
+        "CB_PCA_2_M2x12",
+        "CB_PCA_2_backwasher",
+        "CB_PCA_2_frontwasher",
+        "CB_PCA_2_nut",
+        "CB_PCA_3_M2x12",
+        "CB_PCA_3_backwasher",
+        "CB_PCA_3_frontwasher",
+        "CB_PCA_3_nut",
+        "CB_POST_0_M2x20",
+        "CB_POST_0_topwasher",
+        "CB_POST_1_M2x20",
+        "CB_POST_1_topwasher",
+        "CF17_BUS_CSK10_m41p5_125",
+        "CF17_BUS_CSK10_m41p5_97",
+        "CF17_BUS_CSK10_m4p5_125",
+        "CF17_BUS_CSK10_m4p5_97",
+        "CarlingScrew_152_92",
+        "CarlingScrew_195_08",
+        "CarlingWasher_152_92",
+        "CarlingWasher_195_08",
+        "Carling_LINE_barrel",
+        "Carling_LINE_bus_pad",
+        "Carling_LINE_eye",
+        "Carling_LINE_insulating_boot_reserve",
+        "Carling_LINE_screw_head",
+        "Carling_LOAD_barrel",
+        "Carling_LOAD_bus_pad",
+        "Carling_LOAD_eye",
+        "Carling_LOAD_insulating_boot_reserve",
+        "Carling_LOAD_screw_head",
+        "Carling_case",
+        "Carling_collar",
+        "Carling_handle",
+        "D20_XT60_Axial_Adapter",
+        "D24_BatteryDoor",
+        "D24_ForeSkin",
+        "E19_BUS_PCB",
+        "E19_BUS_population",
+        "E19_ForeLid",
+        "E19_KeyedTail",
+        "E19_ReSpeakerSource",
+        "E19_RearBase",
+        "E19_RearLid",
+        "E19_WagoForeNeg",
+        "E19_WagoForePos",
+        "E19_WagoRearNeg",
+        "E19_WagoRearPos",
+        "E1_populated_prototype_board",
+        "F3_AUX_0_FULL_M2x16",
+        "F3_AUX_1_FULL_M2x16",
+        "F3_AUX_2_FULL_M2x16",
+        "F3_MAIN_0_FULL_M2x16",
+        "F3_MAIN_1_FULL_M2x16",
+        "G19_E1_population_limits",
+        "G19_PermaProto1608",
+        "G19_RemoteR_tail",
+        "G19_RemoteR_yaw",
+        "G19_U1_adapter_region",
+        "I19_FuseBand_PI",
+        "MAIN_Pololu4853",
+        "MAX98357A_amp",
+        "MG92B_Tail",
+        "Monitor_MOD05015",
+        "Motor_ATO4A_1_1",
+        "Motor_ATO4A_1_2",
+        "Motor_ATO4A_1_4",
+        "Motor_ATO4A_1_5",
+        "Motor_ATO4A__1_1",
+        "Motor_ATO4A__1_2",
+        "Motor_ATO4A__1_4",
+        "Motor_ATO4A__1_5",
+        "NIGHT_INLINE_FL_W026",
+        "NIGHT_INLINE_FL_W041",
+        "NIGHT_INLINE_RL_W044",
+        "NIGHT_INLINE_RL_W045",
+        "NIGHT_INLINE_RR_W052",
+        "NIGHT_INLINE_RR_W053",
+        "NIGHT_MTA0100335_UNKNOWN_2",
+        "NIGHT_MTA0100335_UNKNOWN_3",
+        "OP_MONITOR_M2_0_headwasher",
+        "OP_MONITOR_M2_0_nut",
+        "OP_MONITOR_M2_0_nutwasher",
+        "OP_MONITOR_M2_0_screw",
+        "OP_MONITOR_M2_1_headwasher",
+        "OP_MONITOR_M2_1_nut",
+        "OP_MONITOR_M2_1_nutwasher",
+        "OP_MONITOR_M2_1_screw",
+        "OP_S1_LEVER_NOMINAL",
+        "OP_S1_NUT_69",
+        "OP_S1_NUT_75",
+        "OP_S1_PRIMARY_CASE_CONSERVATIVE",
+        "OP_S1_PRIMARY_STEM",
+        "OP_S1_WASHER_69_5",
+        "OP_S1_WASHER_72",
+        "PBAY_F_HP",
+        "PBAY_F_PI",
+        "PBAY_P_AUX",
+        "PBAY_P_SYS",
+        "PCA9685_Adafruit815_PCB",
+        "Speaker",
+        "TAIL_CARTRIDGE_CAP_ROOT_20_full_screw",
+        "TAIL_CARTRIDGE_CAP_ROOT_20_fullnut",
+        "TAIL_CARTRIDGE_CAP_ROOT_20_headwasher",
+        "TAIL_CARTRIDGE_CAP_ROOT_20_nutwasher",
+        "TAIL_CARTRIDGE_CAP_ROOT__20_full_screw",
+        "TAIL_CARTRIDGE_CAP_ROOT__20_fullnut",
+        "TAIL_CARTRIDGE_CAP_ROOT__20_headwasher",
+        "TAIL_CARTRIDGE_CAP_ROOT__20_nutwasher",
+        "TAIL_FACTORY_HORN_COMMUNITY_REFERENCE_NOT_SUPPLIER",
+        "TAIL_FIXED_BEARING_CARTRIDGE",
+        "TAIL_FIXED_OUTER_RACE_CAP",
+        "TAIL_HORN_CAP_M2_0_full_screw",
+        "TAIL_HORN_CAP_M2_0_fullnut",
+        "TAIL_HORN_CAP_M2_0_headwasher",
+        "TAIL_HORN_CAP_M2_0_nutwasher",
+        "TAIL_HORN_CAP_M2_1_full_screw",
+        "TAIL_HORN_CAP_M2_1_fullnut",
+        "TAIL_HORN_CAP_M2_1_headwasher",
+        "TAIL_HORN_CAP_M2_1_nutwasher",
+        "TAIL_HORN_KEY_HALF_NEG",
+        "TAIL_HORN_KEY_HALF_POS",
+        "TAIL_HORN_ROOF_JOURNAL",
+        "TAIL_INNER_THRUST",
+        "TAIL_ORIGINAL_M3x4_PRESENCE_NOT_THREAD_PROOF",
+        "TAIL_OUTER_RACE_SPACER",
+        "TAIL_POSITIVE_CROSSPIN_full_screw",
+        "TAIL_POSITIVE_CROSSPIN_fullnut",
+        "TAIL_POSITIVE_CROSSPIN_headwasher",
+        "TAIL_POSITIVE_CROSSPIN_nutwasher",
+        "TAIL_REAL_REMOVABLE_SERVO_SADDLE",
+        "TAIL_SADDLE_ROOT_10_full_screw",
+        "TAIL_SADDLE_ROOT_10_fullnut",
+        "TAIL_SADDLE_ROOT_10_headwasher",
+        "TAIL_SADDLE_ROOT_10_nutwasher",
+        "TAIL_SADDLE_ROOT__10_full_screw",
+        "TAIL_SADDLE_ROOT__10_fullnut",
+        "TAIL_SADDLE_ROOT__10_headwasher",
+        "TAIL_SADDLE_ROOT__10_nutwasher",
+        "TAIL_SOURCE_EAR_19_full_screw",
+        "TAIL_SOURCE_EAR_19_fullnut",
+        "TAIL_SOURCE_EAR_19_headwasher",
+        "TAIL_SOURCE_EAR_19_nutwasher",
+        "TAIL_SOURCE_EAR__8_5_full_screw",
+        "TAIL_SOURCE_EAR__8_5_fullnut",
+        "TAIL_SOURCE_EAR__8_5_headwasher",
+        "TAIL_SOURCE_EAR__8_5_nutwasher",
+        "TTP223_touch",
+        "Tail608",
+        "W066_LOAD_GUIDE",
+        "W076_LINE_GUIDE",
+        "WAGO415_data_1_4",
+        "WAGO415_data_1_5",
+        "WAGO415_data_1_6",
+        "WAGO415_data_1_7",
+        "WAGO415_data__1_0",
+        "WAGO415_data__1_4",
+        "WAGO415_data__1_5",
+        "WAGO415_data__1_6",
+        "WAGO415_data__1_7",
+        "WAGO615_power_0_0",
+        "WAGO615_power_0_1",
+        "XT60H_mated_with_boots"
+      ],
+      "poses": [
+        [
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          12,
+          0
+        ],
+        [
+          12,
+          35,
+          0
+        ],
+        [
+          34,
+          85,
+          0
+        ],
+        [
+          48,
+          140,
+          0
+        ],
+        [
+          60,
+          180,
+          0
+        ],
+        [
+          60,
+          224,
+          0
+        ]
+      ],
+      "intervals": {
+        "0/assembly": {
+          "interval": [
+            0,
+            1
+          ],
+          "start": 0.3400001494849101,
+          "end": 0.3400001494849101,
+          "measured_min": 0.3400001494849101,
+          "lower_bound": 0.15250014948491009,
+          "n": 33
+        },
+        "1/assembly": {
+          "interval": [
+            0,
+            1
+          ],
+          "start": 0.3400001494849101,
+          "end": 1.5751017704130115,
+          "measured_min": 0.3400001494849101,
+          "lower_bound": 0.1221526023039981,
+          "n": 29
+        },
+        "2/assembly": {
+          "interval": [
+            0,
+            1
+          ],
+          "start": 1.5751017704130115,
+          "end": 3.9544481317309366,
+          "measured_min": 1.5009879196819433,
+          "lower_bound": 0.17144859406923985,
+          "n": 41
+        },
+        "3/assembly": {
+          "interval": [
+            0,
+            1
+          ],
+          "start": 3.9544481317309366,
+          "end": 32.173443912084736,
+          "measured_min": 3.9544481317309366,
+          "lower_bound": 0.49336571307408494,
+          "n": 9
+        },
+        "4/assembly": {
+          "interval": [
+            0,
+            1
+          ],
+          "start": 32.173443912084736,
+          "end": 51.84162141501267,
+          "measured_min": 32.173443912084736,
+          "lower_bound": 21.65363185974417,
+          "n": 3
+        },
+        "5/assembly": {
+          "interval": [
+            0,
+            1
+          ],
+          "start": 51.84162141501267,
+          "end": 73.01435940749943,
+          "measured_min": 51.84162141501267,
+          "lower_bound": 39.52976207571219,
+          "n": 3
+        }
+      },
+      "lower": 0.1221526023039981,
+      "sample_min": 0.3400001494849101
+    },
+    "related": {
+      "Carling": {
+        "lower": 0.944174732859814,
+        "samples_min": 3.3899994022515143,
+        "intervals": {
+          "0/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 7.277297883393436,
+            "end": 7.277297883393436,
+            "measured_min": 7.277297883393436,
+            "lower_bound": 7.002297883393435,
+            "n": 3
+          },
+          "1/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 7.277297883393436,
+            "end": 3.3899994022515143,
+            "measured_min": 3.3899994022515143,
+            "lower_bound": 0.9587494022515144,
+            "n": 7
+          },
+          "2/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 3.3899994022515143,
+            "end": 4.650131199124105,
+            "measured_min": 3.3899994022515143,
+            "lower_bound": 1.1680181228427373,
+            "n": 17
+          },
+          "3/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 4.650131199124105,
+            "end": 4.650131199124105,
+            "measured_min": 4.650131199124105,
+            "lower_bound": 2.1501311991241048,
+            "n": 5
+          },
+          "4/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 4.650131199124105,
+            "end": 7.419107985436022,
+            "measured_min": 4.650131199124105,
+            "lower_bound": 0.944174732859814,
+            "n": 9
+          },
+          "5/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 7.419107985436022,
+            "end": 7.224300480014457,
+            "measured_min": 7.224300480014457,
+            "lower_bound": 1.6360956655581713,
+            "n": 5
+          },
+          "6/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 7.224300480014457,
+            "end": 10.988802672706772,
+            "measured_min": 7.224300480014457,
+            "lower_bound": 5.942493087151836,
+            "n": 3
+          },
+          "7/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 10.988802672706772,
+            "end": 25.90985207542321,
+            "measured_min": 10.988802672706772,
+            "lower_bound": 10.182426880696356,
+            "n": 3
+          },
+          "8/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 25.90985207542321,
+            "end": 47.96739360867312,
+            "measured_min": 25.90985207542321,
+            "lower_bound": 25.08174468354896,
+            "n": 3
+          },
+          "9/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 47.96739360867312,
+            "end": 61.1977296096432,
+            "measured_min": 47.96739360867312,
+            "lower_bound": 41.04362160828591,
+            "n": 3
+          },
+          "10/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 61.1977296096432,
+            "end": 73.53698049281056,
+            "measured_min": 61.1977296096432,
+            "lower_bound": 55.128456038872876,
+            "n": 3
+          },
+          "11/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 73.53698049281056,
+            "end": 91.38879641058307,
+            "measured_min": 73.53698049281056,
+            "lower_bound": 71.30170807620733,
+            "n": 3
+          },
+          "12/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 91.38879641058307,
+            "end": 133.3779946360156,
+            "measured_min": 91.38879641058307,
+            "lower_bound": 75.9720016795958,
+            "n": 3
+          },
+          "13/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 133.3779946360156,
+            "end": 176.9235357435522,
+            "measured_min": 133.3779946360156,
+            "lower_bound": 130.4523994449586,
+            "n": 3
+          }
+        }
+      },
+      "E1": {
+        "lower": 0.3843734920017765,
+        "samples_min": 1.5999984920017765,
+        "intervals": {
+          "0/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 1.5999984920017765,
+            "end": 1.5999984920017765,
+            "measured_min": 1.5999984920017765,
+            "lower_bound": 1.3249984920017766,
+            "n": 3
+          },
+          "1/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 1.5999984920017765,
+            "end": 2.6597459115306124,
+            "measured_min": 1.5999984920017765,
+            "lower_bound": 0.3843734920017765,
+            "n": 17
+          },
+          "2/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 2.6597459115306124,
+            "end": 10.163579086313542,
+            "measured_min": 2.6597459115306124,
+            "lower_bound": 0.7910856205857373,
+            "n": 9
+          },
+          "3/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 10.163579086313542,
+            "end": 3.8927017245884343,
+            "measured_min": 3.8927017245884343,
+            "lower_bound": 1.7933553768819817,
+            "n": 3
+          },
+          "4/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 3.8927017245884343,
+            "end": 2.951187063060686,
+            "measured_min": 2.951187063060686,
+            "lower_bound": 1.0673874603377165,
+            "n": 17
+          },
+          "5/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 2.951187063060686,
+            "end": 2.9722290534142,
+            "measured_min": 2.951187063060686,
+            "lower_bound": 1.541556299454252,
+            "n": 17
+          },
+          "6/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 2.9722290534142,
+            "end": 5.265453664103251,
+            "measured_min": 2.9722290534142,
+            "lower_bound": 1.5567529827646123,
+            "n": 3
+          },
+          "7/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 5.265453664103251,
+            "end": 13.377948756795757,
+            "measured_min": 5.265453664103251,
+            "lower_bound": 0.6507889990593085,
+            "n": 3
+          },
+          "8/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 13.377948756795757,
+            "end": 28.185109377559634,
+            "measured_min": 13.377948756795757,
+            "lower_bound": 8.377049822342997,
+            "n": 3
+          },
+          "9/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 28.185109377559634,
+            "end": 40.274527901097116,
+            "measured_min": 28.185109377559634,
+            "lower_bound": 20.108697431252345,
+            "n": 3
+          },
+          "10/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 40.274527901097116,
+            "end": 52.97197169405958,
+            "measured_min": 40.274527901097116,
+            "lower_bound": 34.387704799496156,
+            "n": 3
+          },
+          "11/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 52.97197169405958,
+            "end": 70.63319227928538,
+            "measured_min": 52.97197169405958,
+            "lower_bound": 50.61698570109819,
+            "n": 3
+          },
+          "12/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 70.63319227928538,
+            "end": 110.62274891777459,
+            "measured_min": 70.63319227928538,
+            "lower_bound": 53.97176926166027,
+            "n": 3
+          },
+          "13/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 110.62274891777459,
+            "end": 151.27405542177416,
+            "measured_min": 110.62274891777459,
+            "lower_bound": 105.74555384685883,
+            "n": 3
+          }
+        }
+      },
+      "both_power_guides": {
+        "lower": 0.6530765343423957,
+        "samples_min": 2.9199981373297614,
+        "intervals": {
+          "0/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 2.9199981373297614,
+            "end": 3.470001269953163,
+            "measured_min": 2.9199981373297614,
+            "lower_bound": 2.919992086672348,
+            "n": 3
+          },
+          "1/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 3.470001269953163,
+            "end": 5.074625822658281,
+            "measured_min": 3.470001269953163,
+            "lower_bound": 2.1587462574397107,
+            "n": 9
+          },
+          "2/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 5.074625822658281,
+            "end": 10.020331123652387,
+            "measured_min": 4.66533026406259,
+            "lower_bound": 0.6530765343423957,
+            "n": 11
+          },
+          "3/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 10.020331123652387,
+            "end": 16.614512412498843,
+            "measured_min": 10.020331123652387,
+            "lower_bound": 7.796018839644276,
+            "n": 3
+          },
+          "4/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 16.614512412498843,
+            "end": 23.304921900011273,
+            "measured_min": 16.614512412498843,
+            "lower_bound": 4.446368269469017,
+            "n": 3
+          },
+          "5/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 23.304921900011273,
+            "end": 29.950605291449765,
+            "measured_min": 23.304921900011273,
+            "lower_bound": 15.309967934605167,
+            "n": 3
+          },
+          "6/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 29.950605291449765,
+            "end": 35.6098035022485,
+            "measured_min": 29.950605291449765,
+            "lower_bound": 29.85762167447411,
+            "n": 3
+          },
+          "7/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 35.6098035022485,
+            "end": 51.36424480639475,
+            "measured_min": 35.6098035022485,
+            "lower_bound": 35.23289390467629,
+            "n": 3
+          },
+          "8/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 51.36424480639475,
+            "end": 73.58302735048687,
+            "measured_min": 51.36424480639475,
+            "lower_bound": 51.2759259326334,
+            "n": 3
+          },
+          "9/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 73.58302735048687,
+            "end": 84.24215815693174,
+            "measured_min": 73.58302735048687,
+            "lower_bound": 64.81994563427865,
+            "n": 3
+          },
+          "10/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 84.24215815693174,
+            "end": 88.56346484125099,
+            "measured_min": 84.24215815693174,
+            "lower_bound": 74.79374504173357,
+            "n": 3
+          },
+          "11/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 88.56346484125099,
+            "end": 100.9239154945447,
+            "measured_min": 88.56346484125099,
+            "lower_bound": 83.52468957016396,
+            "n": 3
+          },
+          "12/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 100.9239154945447,
+            "end": 121.32011906135973,
+            "measured_min": 100.9239154945447,
+            "lower_bound": 75.58055453645305,
+            "n": 3
+          },
+          "13/local": {
+            "interval": [
+              0,
+              1
+            ],
+            "start": 121.32011906135973,
+            "end": 169.30906234974546,
+            "measured_min": 121.32011906135973,
+            "lower_bound": 120.75292461556498,
+            "n": 3
+          }
+        }
+      },
+      "shelf_root": {
+        "negative": {
+          "samples": 25,
+          "min_above_outer": 0.37949999999999307,
+          "min_below_inner": 0.38700000000000045
+        },
+        "positive": {
+          "samples": 25,
+          "min_above_outer": 0.3824999999999932,
+          "min_below_inner": 0.6225000000000094
+        }
+      },
+      "last_cover_vs_all_except_base": {
+        "interval": [
+          0,
+          1
+        ],
+        "start": 0.3400001494849101,
+        "end": 0.3400001494849101,
+        "measured_min": 0.3400001494849101,
+        "lower_bound": 0.15250014948491009,
+        "n": 33
+      },
+      "fore_vertical_vs_new_tray": {
+        "E19_ForeLid": {
+          "interval": [
+            0,
+            1
+          ],
+          "start": 1.6278728619356195,
+          "end": 134.91256572545421,
+          "measured_min": 1.6278728619356195,
+          "lower_bound": 0.4706379432424832,
+          "n": 15
+        },
+        "D24_ForeSkin": {
+          "interval": [
+            0,
+            1
+          ],
+          "start": 2.151249934744515,
+          "end": 126.79807551033652,
+          "measured_min": 2.151249934744515,
+          "lower_bound": 1.8457425952518527,
+          "n": 11
+        }
+      },
+      "neutral_mm": {
+        "Monitor_MOD05015": 0.44999695419234426,
+        "B19_TailMatedPair": 0.0,
+        "CB_PCA_3_M2x12": 0.6000060965307767,
+        "W066_LOAD_GUIDE": 8.441127421210586,
+        "W076_LINE_GUIDE": 2.9199981373297614,
+        "Carling_LINE_insulating_boot_reserve": 12.589996460057398,
+        "Carling_LOAD_insulating_boot_reserve": 7.575136078975099,
+        "G19_PermaProto1608": 6.568460137589446
+      },
+      "tray_last_contact_mm3_at_lift": {
+        "0": 7.896433817222728e-05,
+        "0.001": 0,
+        "0.1": 0,
+        "0.25": 0,
+        "0.5": 0,
+        "0.55": 0
+      },
+      "before_mm3": {
+        "base_tray": 2779.698840092158,
+        "tray_cover": 4514.4639900748025,
+        "base_cover": 55.25079199944517
+      }
+    }
+  },
+  "tail_pitch": {
+    "actors": [
+      "TAIL_HORN_CAP_M2_1_fullnut",
+      "E19_KeyedTail",
+      "TAIL_HORN_KEY_HALF_POS",
+      "TAIL_POSITIVE_CROSSPIN_headwasher",
+      "TAIL_HORN_CAP_M2_0_fullnut",
+      "TAIL_INNER_THRUST",
+      "TAIL_ORIGINAL_M3x4_PRESENCE_NOT_THREAD_PROOF",
+      "TAIL_HORN_KEY_HALF_NEG",
+      "TAIL_POSITIVE_CROSSPIN_nutwasher",
+      "TAIL_HORN_CAP_M2_1_full_screw",
+      "TAIL_HORN_CAP_M2_1_headwasher",
+      "TAIL_POSITIVE_CROSSPIN_full_screw",
+      "TAIL_HORN_ROOF_JOURNAL",
+      "TAIL_HORN_CAP_M2_1_nutwasher",
+      "TAIL_HORN_CAP_M2_0_full_screw",
+      "TAIL_HORN_CAP_M2_0_nutwasher",
+      "TAIL_POSITIVE_CROSSPIN_fullnut",
+      "TAIL_HORN_CAP_M2_0_headwasher",
+      "TAIL_FACTORY_HORN_COMMUNITY_REFERENCE_NOT_SUPPLIER"
+    ],
+    "angle_deg": [
+      -15,
+      15
+    ],
+    "pivot_mm": [
+      140,
+      0,
+      130
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "checks": {
+      "podstawa": {
+        "interval": [
+          -15,
+          15
+        ],
+        "start": 59.48044091600616,
+        "end": 42.89706804975866,
+        "measured_min": 42.89706804975866,
+        "lower_bound": 4.7969432299367725,
+        "n": 3
+      },
+      "taca": {
+        "interval": [
+          -15,
+          15
+        ],
+        "start": 3.493016360100701,
+        "end": 1.2334886579823232,
+        "measured_min": 1.2334886579823232,
+        "lower_bound": 0.673048122496672,
+        "n": 73
+      },
+      "pokrywa": {
+        "interval": [
+          -15,
+          15
+        ],
+        "start": 2.7650001811463776,
+        "end": 1.8966446562273729,
+        "measured_min": 1.8927934679595828,
+        "lower_bound": 0.6650113615833457,
+        "n": 101
+      }
+    }
+  },
+  "catch_engagement": {
+    "stl_overlap_mm3": {
+      "base_tray": 7.89643381627533e-05,
+      "tray_cover": 0.0,
+      "base_cover": 5.4933539889390095e-05
+    },
+    "tongues": {
+      "(48, -1)": {
+        "tip_deflection_mm": 1.42,
+        "closed_rigid_lift_1_3_mm_overlap": 2.1262205177537328,
+        "insertion_conservative_swept_upper_mm3": 0.0,
+        "release_upper_mm3": 0.0,
+        "bands_intersecting": []
+      },
+      "(172, -1)": {
+        "tip_deflection_mm": 1.42,
+        "closed_rigid_lift_1_3_mm_overlap": 1.588292324251106,
+        "insertion_conservative_swept_upper_mm3": 0.0,
+        "release_upper_mm3": 0.0,
+        "bands_intersecting": []
+      },
+      "(48, 1)": {
+        "tip_deflection_mm": 1.42,
+        "closed_rigid_lift_1_3_mm_overlap": 2.115823639734241,
+        "insertion_conservative_swept_upper_mm3": 0.0,
+        "release_upper_mm3": 0.0,
+        "bands_intersecting": []
+      },
+      "(172, 1)": {
+        "tip_deflection_mm": 1.42,
+        "closed_rigid_lift_1_3_mm_overlap": 1.5886398108594544,
+        "insertion_conservative_swept_upper_mm3": 0.0,
+        "release_upper_mm3": 0.0,
+        "bands_intersecting": []
+      }
+    },
+    "rigid_cover_remainder_last_stroke": {
+      "interval": [
+        0.012,
+        6
+      ],
+      "start": 0.037514487773507035,
+      "end": 2.5760510049710588,
+      "measured_min": 0.037514487773507035,
+      "lower_bound": 0.014123862773507034,
+      "n": 65
+    }
+  },
+  "release_tool": {
+    "(48, -1)": {
+      "probe_section_mm": [
+        2,
+        0.9
+      ],
+      "base_overlap_mm3": 0.0,
+      "clear_to_equipment_mm": 12.80425134629364,
+      "tongue_outer_y_mm": -104.944
+    },
+    "(172, -1)": {
+      "probe_section_mm": [
+        2,
+        0.9
+      ],
+      "base_overlap_mm3": 0.0,
+      "clear_to_equipment_mm": 24.428649392318285,
+      "tongue_outer_y_mm": -107.248
+    },
+    "(48, 1)": {
+      "probe_section_mm": [
+        2,
+        0.9
+      ],
+      "base_overlap_mm3": 0.0,
+      "clear_to_equipment_mm": 14.524048429693629,
+      "tongue_outer_y_mm": 104.942
+    },
+    "(172, 1)": {
+      "probe_section_mm": [
+        2,
+        0.9
+      ],
+      "base_overlap_mm3": 0.0,
+      "clear_to_equipment_mm": 6.349781495187145,
+      "tongue_outer_y_mm": 107.248
+    }
+  },
+  "installed_hardware_vs_tray_mm3": {
+    "B19_TailMatedPair": {
+      "before": 88.54096073005658,
+      "after": -1.056932319443149e-12
+    },
+    "CB_PCA_3_M2x12": {
+      "before": 0.7301100811923018,
+      "after": 0.0
+    },
+    "G19_RemoteR_tail": {
+      "before": 0.0028205043758963004,
+      "after": 0.0028205043759014204
+    },
+    "OP_MONITOR_M2_1_headwasher": {
+      "before": 0.0029640464974867043,
+      "after": 0.0029640464974867043
+    },
+    "E19_BUS_PCB": {
+      "before": 1.175088291035793e-13,
+      "after": 1.2360217406195582e-13
+    },
+    "Speaker": {
+      "before": 0.0,
+      "after": 0.0
+    },
+    "Monitor_MOD05015": {
+      "before": 16.847923645115927,
+      "after": 0.0
+    },
+    "G19_PermaProto1608": {
+      "before": 0.0,
+      "after": 0.0
+    }
+  },
+  "harness": {
+    "poses_pair_resistor_relative_mm": [
+      [
+        [
+          0,
+          -66,
+          32
+        ],
+        [
+          0,
+          -66,
+          32
+        ]
+      ],
+      [
+        [
+          18,
+          4,
+          32
+        ],
+        [
+          10.01137,
+          12.48088,
+          32.0
+        ]
+      ],
+      [
+        [
+          18,
+          4,
+          16
+        ],
+        [
+          10.01137,
+          12.48088,
+          0.0
+        ]
+      ],
+      [
+        [
+          18,
+          4,
+          16
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      [
+        [
+          11,
+          0,
+          16
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      [
+        [
+          0.0,
+          0.0,
+          11.5
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "max_chord_exit_to_resistor_mm": 24.00171958035089,
+    "segments": [
+      {
+        "pair_path_deck_mm3": 0,
+        "resistor_path_deck_mm3": 0,
+        "installed_lower": 3.6219936691363515
+      },
+      {
+        "pair_path_deck_mm3": 0,
+        "resistor_path_deck_mm3": 0,
+        "installed_lower": 8.285443703562557
+      },
+      {
+        "pair_path_deck_mm3": 0,
+        "resistor_path_deck_mm3": 0.002830067876708681,
+        "installed_lower": 1.8227188384299984
+      },
+      {
+        "pair_path_deck_mm3": 0,
+        "resistor_path_deck_mm3": 0.0028302090851957634,
+        "installed_lower": 5.821720152764935
+      },
+      {
+        "pair_path_deck_mm3": 0,
+        "resistor_path_deck_mm3": 0.0028302090851957634,
+        "installed_lower": 5.821720152764935
+      },
+      {
+        "pair_path_deck_mm3": 7.958078640513122e-13,
+        "resistor_path_deck_mm3": 0.0028302090851957634,
+        "installed_lower": 3.699997061269798
+      }
+    ]
+  },
+  "physical_fit_verified": false
+}
