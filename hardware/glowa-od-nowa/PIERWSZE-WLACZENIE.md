@@ -29,6 +29,25 @@ Próbę wykonać w warunkach kroku 3, z podpartą głową, przy S1 OFF i odpięt
 - **Kamera CSI.** Ustawić płaską kratę sięgającą poza wszystkie cztery narożniki kadru. Użyć tego samego trybu pełnego pola, ostrości i ekspozycji. Porównać widoczność kraty w środku i narożnikach, szczególnie na dole od strony noska. Zapisać, czy po montażu znika fragment kraty lub pojawia się dodatkowe zaciemnienie. W CAD oś jest wolna, a skrajny promień z centrum okna w tym narożniku trafia w zewnętrzną powierzchnię noska. [Pomiar pola kamery](iteracje/22-poduszki-V1b-i-nasady/kamera.json)
 - **ToF VL53L5CX.** Ustawić matową planszę prostopadle do osi ToF, kolejno np. 0,5 i 1 m od czujnika. W obu pozycjach plansza powinna wypełniać całe pole. Przy tych samych ustawieniach zapisać po kilka map 8 × 8 z odległością i statusem każdej strefy. Sprawdzić, czy po montażu któraś strefa stale zgłasza bliski cel lub traci odczyt, choć przed montażem śledziła obie odległości. W CAD obudowa pozostawia wolne pole trzech okien optycznych. Wpływ odbić podczerwieni od wydruku i wykończenia wymaga tej próby na egzemplarzu. [Przekroje pól optycznych](iteracje/22-poduszki-V1b-i-nasady/pola.json)
 
+## Mikrofon USB i głośnik I²S
+
+**Przed zamknięciem.** ReSpeaker Lite mocuje się na dwóch śrubach przedniego pokładu. Jego USB-C prowadzi osobnym kablem EXT025 do górnego czarnego USB2_B na Pi. Głośnik 4 Ω / 5 W trzymają boczne zaczepy tylnej tacy. W złożeniu `3d4173b1` kołnierz nad mikrofonem i osłona nad głośnikiem zasłaniają prostą drogę ku górze w badanych przekrojach. Komory mają pośrednie przejścia ku dołowi po stronie +Y, widoczne odpowiednio przy X ≈ −46 i +105 mm. Przymierzyć pokłady z wpiętym USB, zostawić odsłonięte porty mikrofonu, membranę i te przejścia. [Montaż pokładów i złączy](../print-package-2026-11-25/MONTAZ.md) · [Aktualne złożenie](../print-package-2026-11-25/s0-keyless/naroza-zadu/START_HERE.md)
+
+**Tor głośnika.** MAIN zasila MAX98357A napięciem 5,1 V przez EXT018/019. Sygnały z Pi to H12/BCM18 → BCLK, H35/BCM19 → LRC i H40/BCM21 → DIN. Przy odłączonym zasilaniu prześledzić oba przewody BTL: X1.2 VO+ → głośnik + (EXT023), X1.1 VO− → głośnik − (EXT024). Oba końce zaizolować osobno i pozostawić odseparowane od masy. Wyjścia głośnikowe ReSpeakera pozostają wolne. [Mapa przewodów](../print-package-2026-11-25/source/POLACZENIA.csv)
+
+**Krótka próba w warunkach kroku 3.** S1 OFF, wszystkie serwa odpięte. Na Pi uruchomić `arecord -l` dla wejść i `aplay -l` dla wyjść. Repozytorium nie dostarcza skonfigurowanej karty SD. Jeśli brakuje wyjścia I²S, sprawdzić w wykazie nakładek zainstalowanego firmware obsługę `dtoverlay=max98357a,no-sdmode` (SD wzmacniacza jest niepodłączone). Na Raspberry Pi OS Bookworm i nowszym wpis należy do `/boot/firmware/config.txt`. Po skonfigurowaniu i restarcie powtórzyć listowanie. Brak wyjścia I²S lub zajęte urządzenie pozostawia próbę głośnika otwartą. [Nakładka Raspberry Pi i parametr no-sdmode](https://github.com/raspberrypi/firmware/blob/master/boot/overlays/README) · [Mapa niewykorzystanych pinów](../print-package-2026-11-25/source/connections.json)
+
+W powłoce ustawić `MIC` oraz `AMP` na odczytane pary `numer_karty,numer_urządzenia`, odpowiednio dla wejścia ReSpeaker Lite i wyjścia MAX98357A. Potrzebne są `arecord` i `aplay` z pakietu alsa-utils oraz `sox` do przygotowania cichego tonu. Nagrać tę samą frazę z tej samej odległości, przy milczącym głośniku. Osobno odsłuchać półsekundowy ton o amplitudzie 1% pełnej skali z głośnika na tacy.
+
+```sh
+stan=otwarty
+arecord -D "plughw:${MIC:?ustaw MIC z arecord -l}" -f S16_LE -r 16000 -c 2 -d 4 -V stereo "mikrofon-$stan.wav"
+sox -n -r 48000 -b 16 -c 2 ton-cichy.wav synth 0.5 sine 440 vol 0.01 &&
+aplay -D "plughw:${AMP:?ustaw AMP z aplay -l}" ton-cichy.wav
+```
+
+Po założeniu osłon przy odłączonym zasilaniu ponownie sprawdzić numery kart, ustawić `stan=zamkniety` i powtórzyć nagranie oraz odtwarzanie tego samego tonu. Porównać czytelność obu nagrań, słyszalność tonu z zewnątrz i ewentualne brzęczenie osłony przy identycznym poziomie. Zanotować osobny wynik dla każdego toru.
+
 ## Chłodzenie Pi 4B przy zamkniętym korpusie
 
 **Przymiarka bez zasilania.** Spisać oznaczenie i zmierzyć wysokość chłodzenia na posiadanym Pi. Projekt rezerwuje 85 × 56 × 26 mm nad PCB na elementy i powietrze. Model radiatora jest nieustalony. W neutralnym złożeniu `3d4173b1` przestrzeń nad procesorem łączy się z otoczeniem dwiema drogami. Dolny dopływ jest możliwy przy przedniej dolnej osłonie od strony Carlinga (+Y, przekrój X ≈ −53 mm, wyjście na zewnątrz przy Z ≈ 69 mm). Górny odpływ jest możliwy przy kołnierzu szyi po przeciwnej stronie (X ≈ −63 mm, Z ≈ 163 mm). To przekroje wolnej przestrzeni w CAD. Przy założonych pokrywach sprawdzić, czy rzeczywiste chłodzenie ma odstęp od osłony oraz czy taśma CSI przy ruchu głowy, oba kable USB danych/audio i wtyk zasilania pozostawiają te przejścia wolne. [Rezerwa i położenie CPU](../print-package-2026-11-25/evidence/front-pi-assembly.json) · [Dostęp do CSI i USB-C](../print-package-2026-11-25/evidence/ab43-pi-connector-access.json)
