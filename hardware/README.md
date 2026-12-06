@@ -2,6 +2,8 @@
 
 **Do wyboru plików służy [DRUK-PRZYMIARKA.csv](glowa-od-nowa/DRUK-PRZYMIARKA.csv): 57 STL, 77 sztuk.** Pierwsza kolumna podaje ścieżkę względem katalogu `hardware/glowa-od-nowa`. Kolejne określają liczbę sztuk, gabaryt z rezerwą na stole 256 × 256 × 256 mm, orientację i warunek przymiarki. ZIP z 25.11, jego `PRINT.csv` i kupon kluczykowego FIT_S0 dotyczą wcześniejszego zestawu. W instrukcjach podzespołów korzystaj z opisów montażu; pliki do druku dobieraj z tego jednego CSV.
 
+**Zakres na rano.** Można składać mechanikę bez zasilania oraz wykonać opisane pomiary szyn i próby Pi z odpiętymi wszystkimi 15 serwami. Pierwszy ruch MG i chód pozostają zablokowane. Skrypty offline służą do sprawdzenia procedury. [Karta pierwszego włączenia](glowa-od-nowa/PIERWSZE-WLACZENIE.md)
+
 | Podzespół | Pliki z aktualnego spisu |
 |---|---|
 | Głowa Kopuła i szyja | Wszystkie dziewięć STL z [iteracji 24](glowa-od-nowa/iteracje/24-montaz-szyi/STL/). Siedem druków zachowuje Kopułę, a tuleja `Oslona_Yaw` i stały kołnierz pochodzą z naprawy montażu. |
@@ -34,13 +36,13 @@ python -B hardware/glowa-od-nowa/sprawdz_druk.py
 
 ### Kolejność na stole
 
-Przed sprzęgnięciem orczyków podeprzyj głowę i ogon. Wyznacz zero osobno dla każdego MG według [kolejności ustawiania HY, HP i TY](glowa-od-nowa/PIERWSZE-WLACZENIE.md#neutral-orczyków-mg92b-przed-sprzęgnięciem-głowy-i-ogona).
+Przed sprzęgnięciem orczyków podeprzyj głowę i ogon. Zaznacz bez zasilania mechaniczne zero każdego podpartego członu według [kolejności ustawiania HY, HP i TY](glowa-od-nowa/PIERWSZE-WLACZENIE.md#neutral-orczyków-mg92b-przed-sprzęgnięciem-głowy-i-ogona).
 
 1. **Otwarta baza.** Odłącz baterię, złącze balansu i USB. A składa bazę WAVEGO, nogi i otwarte nośniki. B oznacza wiązki, sprawdza dostęp do śrub, pełnych wtyków i wkładek przed przykryciem pokładami. [Mapa połączeń](print-package-2026-11-25/source/POLACZENIA.csv)
-2. **Ogon, Carling i wyposażenie.** Osadź napęd ogona z orczykiem, sworzniem i łożyskowaniem. Przykręć osłonięty S0 na obu podporach przed tacą, zamontuj PCA–E1 i ułóż W076/W066. Sprawdź boczną obsługę baterii na odłączonym komplecie lub obciążniku z oboma końcami. Do wyjęcia baterii trzeba uwolnić pokłady, oba złącza RR w drzwiach, paski i zdejmowany mostek. [Montaż S0 w aktualnym układzie tacy](print-package-2026-11-25/s0-keyless/zamkniecie-tylu/START_HERE.md) · [Kolejność obsługi baterii](print-package-2026-11-25/s0-keyless/wymiana-baterii/START_HERE.md)
+2. **Ogon, Carling i wyposażenie.** Osadź napęd ogona i przymierz orczyk, sworzeń oraz łożyskowanie przy podpartej nasadzie. Przykręć osłonięty S0 na obu podporach przed tacą, zamontuj PCA–E1 i ułóż W076/W066. Sprawdź boczną obsługę baterii na odłączonym komplecie lub obciążniku z oboma końcami. Do wyjęcia baterii trzeba uwolnić pokłady, oba złącza RR w drzwiach, paski i zdejmowany mostek. [Montaż S0 w aktualnym układzie tacy](print-package-2026-11-25/s0-keyless/zamkniecie-tylu/START_HERE.md) · [Kolejność obsługi baterii](print-package-2026-11-25/s0-keyless/wymiana-baterii/START_HERE.md)
 3. **Taca przed głową.** Przy otwartym przodzie, zdjętym przednim pokładzie i wolnym miejscu na kołnierz I24 przytrzymaj ogon przy −15° wokół Y. A wprowadza wyposażoną tacę od góry i od ogona, ostatnie 20 mm pionowo na obie stopki. B prowadzi wiązki i osadza ogonowy JR. Przy tym samym ustawieniu ogona tylną osłonę opuszcza się pionowo na cztery zatrzaski. Sprawdź ich zwalnianie i oba krańce ruchu ±15°. [Przymiarka zwężonego tyłu](print-package-2026-11-25/s0-keyless/naroza-zadu/START_HERE.md) · [Tor montażu i demontażu](print-package-2026-11-25/s0-keyless/zad-i-ogon/START_HERE.md#montaż-bez-zasilania)
 4. **Przód i głowa.** Osadź przedni pokład i wyposażenie. Na otwartej tulei zabezpiecz złącze HP, opuść tuleję na siodło, ułóż przewody i nasuń stały kołnierz. Następnie osadź część pochylaną z optyką i domknij Kopułę. A prowadzi ruch ręką, B obserwuje CSI, JR i ToF przy krawędziach. Do ponownego wyjęcia tacy najpierw otwórz przód w odwrotnej kolejności I24 i zdejmij przedni pokład. [Montaż szyi i głowy](glowa-od-nowa/iteracje/24-montaz-szyi/README.md)
-5. **Odbiór egzemplarza.** Zapisz miejsca tarcia, działanie zatrzasków i zapas przewodów. Przed pierwszym włączeniem i obciążeniem łap przejdź do [karty dwóch osób](glowa-od-nowa/PIERWSZE-WLACZENIE.md).
+5. **Odbiór egzemplarza.** Zapisz miejsca tarcia, działanie zatrzasków i zapas przewodów. Przed pomiarami szyn i próbami Pi odepnij wszystkie serwa i przejdź do [karty dwóch osób](glowa-od-nowa/PIERWSZE-WLACZENIE.md).
 
 ## Wcześniejsze opracowania mechaniczne
 
