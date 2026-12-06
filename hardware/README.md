@@ -16,6 +16,18 @@ python -B hardware/glowa-od-nowa/sprawdz_druk.py
 
 ### Przed dużą podstawą i osłonami
 
+**Kontrola części niedrukowanych na jednego kota.** Porównaj poniższą obsadę z częściami na stole. Pierwotny plan pozostawiał wybór S0 do wyceny, a późniejszy BOM wymienia jeszcze HELLA. Ilości poniżej dotyczą montażu, stan zapasów wymaga sprawdzenia. [Plan zakupowy, s. 2](../docs/plan-zakupowy.pdf#page=2) · [Bazowy BOM, kolumny `installed` i `part`](print-package-2026-11-25/source/selected-components.csv)
+
+| Miejsce | Co przygotować i co zastępuje |
+|---|---|
+| S0 — wyłącznik i panel | **1 × Carling BA1-A0-03-650-511-C** zastępuje HELLA 6EK002843-002. Do panelu **2 śruby #6-32 UNC × 3/8″ i 2 podkładki grubości 0,52 mm**. Dawny komplet M6 mocowania HELLA odpada. [Mocowanie, krok 3](print-package-2026-11-25/s0-keyless/mounted-e1/START_HERE.md) |
+| S0 — LINE i LOAD | Na przewody 4 mm² **2 oczka TE 8-35109-0** zamiast dwóch TE 130207/M10. Do zacisków 2 śruby #10-32 i 2 osłony zakrywające całe oczka wraz z łbami. Zamiana dotyczy tylko S0. S1 nadal wymaga czterech oczek TE 130171. [Dobór S0 i zacisków](print-package-2026-11-25/s0-keyless/ZASILANIE.md) |
+| Bateria i F0 | 1 pakiet GEA223S30X6GT z fabrycznymi wtykami, 2 paski 4982. Z pary AMASS po stronie robota montuje się tylko XT60H-M z osłoną. 1 oprawa FHAC0002ZXJ z wkładką 0287030.PXCN 30 A i 1 WAGO 221-412 za F0. Nowy mostek wykorzystuje 2 śruby M3×12 z 2 nakrętkami M3, uchwyt WAGO ma osobną śrubę M3×12 z nakrętką. Przy F0 przewidziano 3 opaski, przy XT60 i WAGO po 2. [Mocowanie wejścia](print-package-2026-11-25/WEJSCIE_BATERII.md#mocowanie-tej-części-zestawu) · [Wymiana mostka i obsługa pakietu](print-package-2026-11-25/s0-keyless/wymiana-baterii/START_HERE.md) |
+| Zwężony tył | Pozostają ogonowy MG92B z przewodem 250 mm, przedłużacz JR 586761 (300 mm), orczyk, sworzeń i łożyskowanie. Cztery zatrzaski pokrywy są uformowane w wydruku. [Osadzenie zespołu ogona](print-package-2026-11-25/s0-keyless/zad-i-ogon/START_HERE.md#montaż-bez-zasilania) · [Zamknięcie pokrywy](print-package-2026-11-25/s0-keyless/naroza-zadu/START_HERE.md#kolejność-przymiarki) |
+| Szyja Kopuła I24 | **Dochodzą 3 opaski.** Jedna trzyma parę wtyków HP w tulei (język 3,6 × 1,2 mm), dwie mocują tuleję do ramion siodła (język 3,2 × 1,06 mm). Gniazdo HP jest częścią tulei. Pozostają oba serwa szyi i ich fabryczne złącza. Porównaj też pełne główki opasek z obwiedniami w krokach 2–3. [Montaż I24](glowa-od-nowa/iteracje/24-montaz-szyi/README.md#kolejność-pierwszej-przymiarki-bez-zasilania) |
+
+**Przymiarka rzeczywistych części**
+
 - **Bateria i oprawy.** Zmierz dostarczony pakiet, pełny XT60 i mały wtyk, długość każdej osłoniętej żyły od wyjścia pakietu oraz sztywny odcinek przy wyjściu. Przyłóż pełny F0. Każdą z czterech MTA0100335 przymierz do jej małego uchwytu FL/FR/RL/RR z CSV. Sprawdź obie długości fabryczne, średnice izolacji i miejsce pokrywy po otwarciu. [Próba baterii i obu złączy](print-package-2026-11-25/s0-keyless/wymiana-baterii/START_HERE.md) · [Przymiarka opraw i przewodów](print-package-2026-11-25/ELECTRICAL_ASSEMBLY.md)
 - **Carling.** Na egzemplarzu porównaj rozstaw i długość obu śrub panelowych 6-32, oparcie korpusu oraz wysokość obu oczek TE ze śrubami i osłonami LINE/LOAD. Sprawdź skok dźwigni i wyjścia przewodów względem E1 i MTA RR. Długości W076 i W066 do cięcia ustal po ułożeniu całości. [Zaciski i mocowanie](print-package-2026-11-25/s0-keyless/ZASILANIE.md)
 - **Głowa.** Przed dużymi drukami porównaj rzeczywiste złącze HP i pełną główkę opaski z gniazdem I24. Przymierz oba końce CSI oraz osobno przewód MG i przedłużenie JR. Końcowy zapas wiązek sprawdza się na skręcie ±20° i pochyleniu ±10°. [Kolejność i wymiary I24](glowa-od-nowa/iteracje/24-montaz-szyi/README.md)
