@@ -1,0 +1,31 @@
+# Zad i podnoszony ogon Mruczka
+
+Do przymiarki służą trzy zmienione druki — ogon z kluczem, wyposażana taca i zatrzaskowa osłona zadu — oraz mostek baterii z `1d735449`. Kompletne złożenie obejmuje aktualną głowę I24, podstawę i mocowanie Carlinga z wydania `2a7f1eb2`. Trzy zmienione bryły FreeCAD mają ściany trójkątne odpowiadające wydrukom. Po ponownym otwarciu każda jest jedną poprawną bryłą. [Pełny model FreeCAD](Zad-ogon-bateria.FCStd) · [Spis do druku](../../../glowa-od-nowa/DRUK-PRZYMIARKA.csv) · [Pomiary i rejestracja STL](odbior.json) · [Sumy plików](SHA256SUMS)
+
+## Sylwetka
+
+W bocznym rzucie neutralnym ogon wychodzi za tylną ścianę na wysokości około 150 mm. Między X = 225 a 237 mm jego oś wznosi się pod kątem **9,8°**, wcześniej **45,5°**. Dalej łuk przechodzi w odcinek o nachyleniu **73,4°** między Z = 230 i 252 mm. Nad nasadą ciągnie się powierzchnia tej samej zdejmowanej osłony. W przekroju Y = −14 mm jej wysokość wynosi **195,6 → 190,9 → 170,6 mm** przy X = 150, 180 i 210 mm. Wokół ruchomej nasady pozostało dolne otwarcie potrzebne do zdjęcia osłony. W rzeczywistym skosie CAD pod nasadą wciąż widać szeroką, prawie pionową ściankę tylnego zamknięcia. Na rysunku Oli nad tylnym biodrem widać łagodniej zaokrąglony obrys. Kąty podano dla CAD. Oryginał daje jeden rzut ukośny. [Ola oraz rzeczywiste widoki przed i po](Ola-przed-po.png) · [Oryginał](../../../reference/appearance/ola-cat-reference.jpg)
+
+| Widok | Przed | Po |
+|---|---|---|
+| Cały kot | [Całość](przed/caly.png) | [Całość](po/caly.png) |
+| Bok | [Bok](przed/bok.png) | [Bok](po/bok.png) |
+| Tył | [Tył](przed/tyl.png) | [Tył](po/tyl.png) |
+| Góra | [Góra](przed/gora.png) | [Góra](po/gora.png) |
+| Tylne trzy czwarte | [Skos](przed/tylny-skos.png) | [Skos](po/tylny-skos.png) |
+| Nasada z bliska | [Skos](przed/zad-skos.png) | [Skos](po/zad-skos.png) |
+
+Dla każdej pary zastosowano wspólną kamerę równoległą, oświetlenie, pozycję złożenia i nieprzezroczyste materiały.
+
+## Montaż bez zasilania
+
+1. Przy otwartym korpusie osadzić rzeczywisty zespół ogona na podstawie, założyć sworzeń, orczyk i łożyskowanie. Klucz do X = 157 mm zachowuje geometrię dotychczasowego druku. Wydrążony ogon jest jednym drukiem. Do ślepego kanału prowadzi otwór od spodniej strony nasady. Przy przymiarce skontrolować ciągłość ścianki i mostkowanie zamkniętego przekroju. Oś pitch przechodzi wzdłuż Y przez (140; 0; 130) mm. Do prowadzenia tacy przytrzymać ogon uniesiony, **−15°**. Zamontować Carling i PCA–E1 zgodnie ze sprawdzoną kolejnością. [Zakończenia i mocowanie wyłącznika](../mounted-e1/START_HERE.md)
+2. Tacę z monitorem, osprzętem audio i BUS wprowadzić od góry i od strony ogona po dotychczasowym torze. Druga osoba podtrzymuje wiązki. Ostatnie 20 mm opuścić pionowo na oba gniazda półki. Trasa ma 14 zapisanych pozycji ponad osadzeniem. Po osadzeniu ułożyć i zabezpieczyć pełny JR ogona wraz z rezystorem, następnie zamknąć przód. [Tabela położeń, kolejność JR i oparcia](../zamkniecie-tylu/START_HERE.md#wprowadzenie-tacy-nad-zamontowanym-ogonem)
+3. **Tylną osłonę zakładać pionowo**, z ogonem nadal przy −15°. Ustawić ją nad jej docelowym miejscem. Opuścić od +224 mm do osadzenia przy zerowym przesunięciu X i Y. Na ostatnich 6 mm wprowadzić oba przednie i oba tylne języczki. Przy zdejmowaniu zwolnić je ku środkowi przez cztery boczne okna przy X = 48 i 172 mm. Utrzymać osłonę poziomo i podnieść ją pionowo. Dolne otwarcie przechodzi nad nasadą ogona.
+4. Sprawdzić ręcznie oba krańce ±15° oraz ułożenie przewodów przy osadzonej tacy i zamkniętej osłonie. Do obsługi baterii najpierw zdjąć tylną osłonę. Podczas wyjmowania wyposażonej tacy jej przedni odcinek przechodzi przez przestrzeń zajętą przez stały kołnierz I24 i pokład E19 z TTP223. Na torze tacy zmierzono 36,14 mm³ wspólnej objętości z kołnierzem oraz 14,46 mm³ z samym TTP223 w innej pozycji. Wcześniej otworzyć przód w odwrotnej kolejności montażu I24 i wyjąć przedni pokład. Następnie uwolnić tacę, RR, mostek i drzwi według instrukcji. [Kolejność I24, zespół pochylany i cztery zatrzaski kołnierza](../../../glowa-od-nowa/iteracje/24-montaz-szyi/README.md) Odcinek od rozpięcia XT60 do przekazania obu końców na zewnątrz wymaga fizycznej próby z dostarczonymi przewodami. [Bateria i oba złącza](../wymiana-baterii/START_HERE.md)
+
+## Co sprawdzono
+
+- Taca z zachowanymi oparciami przechodzi przy uniesionym ogonie. Najmniejszy próbkowany odstęp samej tacy od osadzonych sąsiadów na torze ponad dosiadaniem wyniósł **0,46 mm**, konserwatywna dolna granica **0,12 mm**. Przenoszone wyposażenie ma do nowego ogona dolną granicę **7,45 mm**. Na prostym torze osłony powyżej ostatnich 6 mm najmniejsza próbka wynosi **0,20 mm**, dolna granica **0,12 mm**. Dosiadanie zatrzasków oceniono oddzielnie. Geometria czterech języczków w rejonach roboczych odpowiada odebranemu zamknięciu z dokładnością poniżej 0,001 mm³. Siłę i jednoczesne zwalnianie czterech okien trzeba sprawdzić na wydrukach.
+- W pełnym ruchu próbki odstępu ogona z ruchomymi elementami wyniosły co najmniej **1,54 mm** od osłony i **1,37 mm** od tacy. Dolne granice między próbkami wynoszą odpowiednio **0,57 i 0,57 mm**. Sprawdzono obrót ciągły z ograniczeniem maksymalnego przesunięcia w każdym przedziale. W zamknięciu dołożony materiał osłony omija m.in. oba osłonięte końce Carlinga, E1, przewody W066 i W076 oraz głośnik. Odstęp osadzonego mostka baterii od osłony wynosi **14,59 mm**, od tacy **38,07 mm**. W nowej powierzchni nad dawnym otworem najmniejsza próbka grubości po normalnej wyniosła **2,20 mm**.
+- Objętość samego drukowanego ogona wzrosła z **18,28 do 21,73 cm³**. Przy pełnym PETG 1,27 g/cm³ daje to **23,21 → 27,60 g**. Moment od jego własnego ciężaru wzrósł z **0,126 do 0,234 kgf·cm** w położeniu neutralnym i z **0,152 do 0,256 kgf·cm** przy +15°. Wewnątrz szerszej części biegnie wydrążenie, otwarte od spodu przed wyjściem ogona z korpusu. Przekroje zewnętrzne oraz próbki obu ścian są w odbiorze. Najmniejsza z 384 próbek mierzonych po normalnej na wznoszącym się odcinku wynosi 1,84 mm. Na egzemplarzu do zmierzenia pozostają masa kompletnego napędu ruchomego, luzy i tarcie, siła niezbędna do ruszenia oraz zachowanie przewodów. Odbiór dotyczy geometrii do przymiarki.
