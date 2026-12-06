@@ -1,0 +1,80 @@
+"""Ustaw mechaniczny kąt TY w otwartym złożeniu Mruczka."""
+import cmath
+import json
+import math
+from pathlib import Path
+import FreeCAD as App
+
+
+def rotation(degrees):
+    return cmath.rect(1.0, math.radians(degrees))
+
+
+def rocker_angle(joint, ground, arm, rod_length):
+    relative = ground - joint
+    distance = abs(relative)
+    cosine = (distance**2 + abs(arm)**2 - rod_length**2) / (2 * distance * abs(arm))
+    if abs(cosine) >= 1:
+        raise ValueError("Mechanizm osiągnął pozycję osobliwą.")
+    direction = cmath.phase(relative) - cmath.phase(arm)
+    offset = math.acos(cosine)
+    angles = [(math.degrees(direction + sign * offset) + 180) % 360 - 180 for sign in (-1, 1)]
+    return min(angles, key=abs)
+
+
+def set_ty(doc, angle, record):
+    if not math.isfinite(angle) or abs(angle) > 15:
+        raise ValueError("Zakres TY wynosi od −15° do +15°.")
+    pins = {k: complex(*v) for k, v in record["pins_neutral_world_XZ"].items()}
+    O, G, A, B, C, D, E = (pins[k] for k in "OGABCDE")
+    root = -angle
+    a = O + rotation(root) * (A - O)
+    middle = rocker_angle(a, G, C - A, abs(C - G))
+    b = a + rotation(middle) * (B - A)
+    c = a + rotation(middle) * (C - A)
+    d = a + rotation(root) * (D - A)
+    tip = rocker_angle(b, d, E - B, abs(E - D))
+    e = b + rotation(tip) * (E - B)
+    first_rod = math.degrees(cmath.phase((c - G) / (C - G)))
+    second_rod = math.degrees(cmath.phase((e - d) / (E - D)))
+    poses = [(root, O, O), (middle, A, a), (tip, B, b),
+             (first_rod, G, G), (second_rod, D, d)]
+    placements = []
+    for degrees, center, moved in poses:
+        offset = moved - rotation(degrees) * center
+        placements.append(App.Placement(App.Vector(offset.real, 0, offset.imag),
+                                        App.Rotation(App.Vector(0, -1, 0), degrees)))
+    changes = []
+    for name, group in record["group_by_object"].items():
+        obj = doc.getObject(name)
+        if obj is None:
+            raise ValueError("W złożeniu brakuje " + name)
+        position, quaternion = record["neutral_placements"][name]
+        neutral = App.Placement(App.Vector(*position), App.Rotation(*quaternion))
+        changes.append((obj, placements[group].multiply(neutral)))
+    for obj, placement in changes:
+        obj.Placement = placement
+    doc.recompute()
+    return [root, middle, tip]
+
+
+def dialog():
+    from PySide import QtGui
+    doc = App.ActiveDocument
+    if doc is None or not doc.getObject("TY_Ciegno_nasady"):
+        raise ValueError("Otwórz Mruczek-ogon-czlonowy.FCStd z tego pakietu.")
+    path = Path(doc.FileName).with_name("odbior.json")
+    record = json.loads(path.read_text(encoding="utf-8"))["motion_control"]
+    angle, ok = QtGui.QInputDialog.getDouble(None, "Ogon Mruczka", "Kąt TY [°]", 0, -15, 15, 1)
+    if ok:
+        doc.openTransaction("Pozycja TY")
+        try:
+            set_ty(doc, angle, record)
+        except Exception:
+            doc.abortTransaction()
+            raise
+        doc.commitTransaction()
+
+
+if __name__ in ("__main__", "__console__"):
+    dialog()

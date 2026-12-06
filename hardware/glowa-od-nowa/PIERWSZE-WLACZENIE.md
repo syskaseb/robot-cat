@@ -28,9 +28,9 @@ Sprawdzić oznaczenia rzeczywistych wtyków i widok od strony przewodów. Do cia
 |---|---|
 | HY · CH0 | Głowa skierowana na wprost w osi tułowia. Tuleja obraca się wokół pionowej Z, zakres CAD ±20°. |
 | HP · CH1 | Przy HY na wprost ustawić jarzmo według bocznego widoku neutralnego złożenia. Oś poprzeczna Y obraca się razem z tuleją, zakres CAD ±10°. |
-| TY · CH2 | Ustawić nasadę według bocznego widoku neutralnego. Ogon już wtedy zakręca ku górze. Obraca się wokół poprzecznej Y o ±15° w CAD. Uniesienie do −15° służy do wsuwania tacy. |
+| TY · CH2 | Ustawić nasadę według bocznego widoku neutralnego. Ogon już wtedy zakręca ku górze. Obraca się wokół poprzecznej Y o ±15° w CAD. Do wsuwania tacy podnieść nasadę do −15° z założonym środkiem i długim cięgłem. Końcówkę i krótkie cięgło dołączyć po zamknięciu osłony. |
 
-[Osie szyi I24](iteracje/24-montaz-szyi/README.md#ruch-i-jakość-siatek) · [Bok neutralnego kota](../print-package-2026-11-25/s0-keyless/naroza-zadu/po/bok.png) · [Pozycja ogona do montażu](../print-package-2026-11-25/s0-keyless/zad-i-ogon/START_HERE.md#montaż-bez-zasilania)
+[Osie szyi I24](iteracje/24-montaz-szyi/README.md#ruch-i-jakość-siatek) · [Bok neutralnego kota](../print-package-2026-11-25/s0-keyless/ogon-czlonowy/Ogon-bok.png) · [Pozycja ogona do montażu](../print-package-2026-11-25/s0-keyless/ogon-czlonowy/START_HERE.md#montaż-bez-zasilania)
 
 1. **Przed założeniem orczyka.** Odłączyć XT60, balans i USB. Unieruchomić korpus jednego MG, podeprzeć i odsprzęgnąć ruchomy człon. Pozostałe 14 serw zostawić odpięte. Zaznaczyć pozycję z tabeli na części stałej i ruchomej. Wału serwa nie obracać ręką do oporu. Dostawca podał 20 zębów, czyli 18° na jeden ząb. Sprawdzić wielowypust i osadzenie na egzemplarzu. Pozycja dostawy i impuls odpowiadający znakom są nieznane. [Dane dostawcy i zakres przymiarki](../reference/mg92b-horn-2026-09-23/botland-followup-2026-10-12.json)
 2. **Warunek próby na Pi.** Wszystkie trzy kanały mają `actual_calibration=false`. Brakuje sterownika wykonawczego i blokady ponownego uzbrojenia opisanej poniżej. Na obecnym zestawie zakończyć na znakach mechanicznych. Kroki 3–4 dotyczą późniejszej próby po spełnieniu tego warunku. Przed wpięciem MG potwierdzić na pustych JR warunek rozruchu z początku karty oraz zmierzyć okres i szerokość świeżo zadanego impulsu. Pozostałe dwa JR mają być bez impulsów także przy wspólnym /OE LOW. [Mapa kanałów](../electronics/full-cat/connection-map-e4-r1/netlist.json)
@@ -130,7 +130,7 @@ Przy późniejszej próbie fizycznej osoba A identyfikuje etykietę wiązki i po
 
 ## Przed postawieniem na łapach
 
-**Decyzja dla złożenia `3d4173b1`.** W nominalnej pozie na poziomym stole rzut szacowanego środka masy leży wewnątrz czterech punktów podparcia. Obciążenie najbardziej dociążonej nogi pozostaje do zmierzenia. Głowa i ogon są w położeniu neutralnym.
+**Decyzja dla złożenia `3d4173b1`.** W nominalnej pozie na poziomym stole rzut szacowanego środka masy leży wewnątrz czterech punktów podparcia. Obciążenie najbardziej dociążonej nogi pozostaje do zmierzenia. Głowa i ogon są w położeniu neutralnym. Dla obecnego ogona masa poruszana w tym samym założeniu pełnego PETG wzrosła o 8,68 g wraz z ruchomymi śrubami i podkładkami. Przed postawieniem na łapach zważyć obecne złożenie i sprawdzić rozkład nacisku według poniższej procedury.
 
 | Wielkość | Wynik i podstawa |
 |---|---|

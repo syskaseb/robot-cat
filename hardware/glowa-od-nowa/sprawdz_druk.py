@@ -60,9 +60,9 @@ def verify():
         paths.add(path)
         parts += qty
         lfs += source == "LFS"
-    if (len(paths), parts) != (57, 77):
-        raise ValueError(f"Spis obejmuje {len(paths)} STL i {parts} szt., oczekiwano 57 i 77")
-    print(f"{commit[:12]}: 57 STL / 77 szt.; SHA-256 OK; Git {57-lfs}, LFS {lfs}")
+    if (len(paths), parts) != (61, 81):
+        raise ValueError(f"Spis obejmuje {len(paths)} STL i {parts} szt., oczekiwano 61 i 81")
+    print(f"{commit[:12]}: {len(paths)} STL / {parts} szt.; SHA-256 OK; Git {len(paths)-lfs}, LFS {lfs}")
 
 
 if __name__ == "__main__":

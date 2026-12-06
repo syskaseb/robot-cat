@@ -1,6 +1,6 @@
 # Głowa Mruczka według planszy Oli
 
-[**Aktualny kołnierz i całe złożenie**](../print-package-2026-11-25/s0-keyless/naroza-zadu/START_HERE.md#przejście-grzbietu-w-kark) · [Montaż szyi i tulei yaw](iteracje/24-montaz-szyi/README.md) · [Aktualny spis STL](DRUK-PRZYMIARKA.csv)
+[**Całe złożenie z ogonem członowym**](../print-package-2026-11-25/s0-keyless/ogon-czlonowy/Mruczek-ogon-czlonowy.FCStd) · [Aktualny kołnierz](../print-package-2026-11-25/s0-keyless/naroza-zadu/START_HERE.md#przejście-grzbietu-w-kark) · [Montaż szyi i tulei yaw](iteracje/24-montaz-szyi/README.md) · [Aktualny spis STL](DRUK-PRZYMIARKA.csv)
 
 [**Kopuła · zaokrąglona potylica i komplet dziewięciu STL**](iteracje/23-kopula-potylicy/README.md) · [Kopuła i przekroje](iteracje/23-kopula-potylicy/widoki/kopula-i-przekroje.png)
 
