@@ -26,6 +26,25 @@ Próbę wykonać w warunkach kroku 3, z podpartą głową, przy S1 OFF i odpięt
 - **Kamera CSI.** Ustawić płaską kratę sięgającą poza wszystkie cztery narożniki kadru. Użyć tego samego trybu pełnego pola, ostrości i ekspozycji. Porównać widoczność kraty w środku i narożnikach, szczególnie na dole od strony noska. Zapisać, czy po montażu znika fragment kraty lub pojawia się dodatkowe zaciemnienie. W CAD oś jest wolna, a skrajny promień z centrum okna w tym narożniku trafia w zewnętrzną powierzchnię noska. [Pomiar pola kamery](iteracje/22-poduszki-V1b-i-nasady/kamera.json)
 - **ToF VL53L5CX.** Ustawić matową planszę prostopadle do osi ToF, kolejno np. 0,5 i 1 m od czujnika. W obu pozycjach plansza powinna wypełniać całe pole. Przy tych samych ustawieniach zapisać po kilka map 8 × 8 z odległością i statusem każdej strefy. Sprawdzić, czy po montażu któraś strefa stale zgłasza bliski cel lub traci odczyt, choć przed montażem śledziła obie odległości. W CAD obudowa pozostawia wolne pole trzech okien optycznych. Wpływ odbić podczerwieni od wydruku i wykończenia wymaga tej próby na egzemplarzu. [Przekroje pól optycznych](iteracje/22-poduszki-V1b-i-nasady/pola.json)
 
+## Chłodzenie Pi 4B przy zamkniętym korpusie
+
+**Przymiarka bez zasilania.** Spisać oznaczenie i zmierzyć wysokość chłodzenia na posiadanym Pi. Projekt rezerwuje 85 × 56 × 26 mm nad PCB na elementy i powietrze. Model radiatora jest nieustalony. W neutralnym złożeniu `3d4173b1` przestrzeń nad procesorem łączy się z otoczeniem dwiema drogami. Dolny dopływ jest możliwy przy przedniej dolnej osłonie od strony Carlinga (+Y, przekrój X ≈ −53 mm, wyjście na zewnątrz przy Z ≈ 69 mm). Górny odpływ jest możliwy przy kołnierzu szyi po przeciwnej stronie (X ≈ −63 mm, Z ≈ 163 mm). To przekroje wolnej przestrzeni w CAD. Przy założonych pokrywach sprawdzić, czy rzeczywiste chłodzenie ma odstęp od osłony oraz czy taśma CSI przy ruchu głowy, oba kable USB danych/audio i wtyk zasilania pozostawiają te przejścia wolne. [Rezerwa i położenie CPU](../print-package-2026-11-25/evidence/front-pi-assembly.json) · [Dostęp do CSI i USB-C](../print-package-2026-11-25/evidence/ab43-pi-connector-access.json)
+
+**Próba po montażu, przy S1 OFF i wszystkich serwach odpiętych.** Porównać korpus otwarty nad Pi i kompletnie zamknięty. Użyć tego samego chłodzenia, zasilania, położenia głowy i ułożenia kabli. Dla każdej próby wykonać osobny zimny start, zapisać temperaturę otoczenia i zacząć przy zbliżonej temperaturze SoC. Przed zmianą osłony wyłączyć Pi i odłączyć źródła.
+
+1. Na docelowym Raspberry Pi OS 64-bit sprawdzić `stress-ng --version`, `vcgencmd measure_temp` i `vcgencmd get_throttled`. Zapisać stan początkowy. Brak narzędzia lub błędny odczyt oznacza brak wyniku. [System projektu](../../docs/adr/0001-prototyp-zasilania-i-modularny-komputer.md) · [Narzędzia Raspberry Pi OS](https://www.raspberrypi.com/documentation/computers/os.html#vcgencmd) · [stress-ng dla arm64](https://packages.debian.org/bookworm/stress-ng)
+2. W pierwszym terminalu uruchomić poniższy zapis, zmieniając nazwę pliku na `pi-zamkniety.log` przy drugiej próbie. W drugim wykonać w obu próbach `stress-ng --cpu 4 --cpu-method int64 --timeout 15m --metrics-brief`. Zapisać czas rozpoczęcia i zakończenia obciążenia. Zakończyć zapis po ostatniej próbce. Przy ograniczaniu zegara lub niedonapięciu przerwać obciążenie i zachować log.
+
+   ```sh
+   while true; do
+     printf '%s ' "$(date -Is)"
+     vcgencmd measure_temp && vcgencmd get_throttled || break
+     sleep 10
+   done | tee pi-otwarty.log
+   ```
+
+3. Porównać maksymalną temperaturę SoC ponad otoczeniem, przebieg ostatnich minut i nowe flagi. Rosnąca temperatura przy końcu próby pozostawia wynik dla dłuższej pracy otwarty. Bity 0/1/2/3 oznaczają kolejno niedonapięcie, limit zegara ARM, throttling i miękki limit temperatury. Bity 16–19 pamiętają odpowiadające zdarzenia od startu. Nowe niedonapięcie wymaga sprawdzenia zasilania przed oceną chłodzenia. Ograniczanie tylko po zamknięciu, przy wyższej temperaturze i bez niedonapięcia, wskazuje na gorsze odprowadzanie ciepła. [Znaczenie bitów firmware](https://www.raspberrypi.com/documentation/computers/os.html#get_throttled)
+
 ## Oprogramowanie Pi przed pierwszym podłączeniem osi
 
 Repozytorium zawiera sterowanie symulacją. `sim.launch.py` domyślnie uruchamia węzeł chodu (`start_gait=true`), a teleop publikuje polecenia ROS. W sprawdzonej wersji brak sterownika wykonawczego ST/PCA dla Pi i konfiguracji rozruchu fizycznego kota. Stan dostarczonej karty SD pozostaje do sprawdzenia. Przy odpiętych napędach sprawdzić usługi systemowe i użytkownika, zadania startowe oraz procesy korzystające z adaptera. Po restarcie i powrocie S1 sprawdzić sygnały zgodnie z pkt 4. [Launch symulacji](../../src/robot_cat_bringup/launch/sim.launch.py) · [Interfejs Gazebo](../../src/robot_cat_description/urdf/cat.ros2_control.xacro) · [Teleop](../../src/robot_cat_teleop/robot_cat_teleop/keyboard_teleop.py)
