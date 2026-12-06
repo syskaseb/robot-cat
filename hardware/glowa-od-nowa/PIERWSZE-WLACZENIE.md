@@ -19,6 +19,13 @@ Sprawdzić oznaczenia rzeczywistych wtyków i widok od strony przewodów. Do cia
 
 **Normalne wyłączenie.** Zatrzymać napędy, ustawić /OE HIGH, S1 OFF, zamknąć system Pi, następnie S0 OFF. **Przerwanie próby** przy niezamierzonym ruchu, blokadzie, grzaniu lub błędnym napięciu oznacza natychmiastowe S1 OFF i S0 OFF bez czekania na system. Przy podejrzeniu usterki zasilania od razu odciąć źródło. Przed dotykaniem wiązki odłączyć także XT60, balans i USB.
 
+## Okna kamery i ToF po złożeniu Kopuły I24
+
+Próbę wykonać w warunkach kroku 3, z podpartą głową, przy S1 OFF i odpiętych 15 serwach. Osoba A ustawia cel względem badanej optyki, osoba B zapisuje klatki lub odczyty. Zebrać wzorzec z odsłoniętym modułem przed montażem i powtórzyć po założeniu oprawy, maski i noska, odtwarzając położenie modułu względem celu i oświetlenie. Przed zmianą montażu wyłączyć Pi i odłączyć źródła.
+
+- **Kamera CSI.** Ustawić płaską kratę sięgającą poza wszystkie cztery narożniki kadru. Użyć tego samego trybu pełnego pola, ostrości i ekspozycji. Porównać widoczność kraty w środku i narożnikach, szczególnie na dole od strony noska. Zapisać, czy po montażu znika fragment kraty lub pojawia się dodatkowe zaciemnienie. W CAD oś jest wolna, a skrajny promień z centrum okna w tym narożniku trafia w zewnętrzną powierzchnię noska. [Pomiar pola kamery](iteracje/22-poduszki-V1b-i-nasady/kamera.json)
+- **ToF VL53L5CX.** Ustawić matową planszę prostopadle do osi ToF, kolejno np. 0,5 i 1 m od czujnika. W obu pozycjach plansza powinna wypełniać całe pole. Przy tych samych ustawieniach zapisać po kilka map 8 × 8 z odległością i statusem każdej strefy. Sprawdzić, czy po montażu któraś strefa stale zgłasza bliski cel lub traci odczyt, choć przed montażem śledziła obie odległości. W CAD obudowa pozostawia wolne pole trzech okien optycznych. Wpływ odbić podczerwieni od wydruku i wykończenia wymaga tej próby na egzemplarzu. [Przekroje pól optycznych](iteracje/22-poduszki-V1b-i-nasady/pola.json)
+
 ## Oprogramowanie Pi przed pierwszym podłączeniem osi
 
 Repozytorium zawiera sterowanie symulacją. `sim.launch.py` domyślnie uruchamia węzeł chodu (`start_gait=true`), a teleop publikuje polecenia ROS. W sprawdzonej wersji brak sterownika wykonawczego ST/PCA dla Pi i konfiguracji rozruchu fizycznego kota. Stan dostarczonej karty SD pozostaje do sprawdzenia. Przy odpiętych napędach sprawdzić usługi systemowe i użytkownika, zadania startowe oraz procesy korzystające z adaptera. Po restarcie i powrocie S1 sprawdzić sygnały zgodnie z pkt 4. [Launch symulacji](../../src/robot_cat_bringup/launch/sim.launch.py) · [Interfejs Gazebo](../../src/robot_cat_description/urdf/cat.ros2_control.xacro) · [Teleop](../../src/robot_cat_teleop/robot_cat_teleop/keyboard_teleop.py)
