@@ -2,6 +2,21 @@
 
 Do przymiarki użyć razem podstawy, tacy i tylnej osłony z tego katalogu oraz ogona z `ffc3c7c1`. Układ osi ma +X ku tyłowi, +Y po stronie Carlinga i +Z w górę. [Spis do druku](../../../glowa-od-nowa/DRUK-PRZYMIARKA.csv) · [Kompletne złożenie](Zad-zwezony.FCStd) · [Przed i po](Naroza-przed-po.png)
 
+## Przejście grzbietu w kark
+
+W aktualnym złożeniu wydrukuj [ten stały kołnierz](STL/Kolnierz_staly.stl) w miejsce kołnierza I24. Kolejność osadzania szyi podaje [instrukcja I24](../../../glowa-od-nowa/iteracje/24-montaz-szyi/README.md#kolejność-pierwszej-przymiarki-bez-zasilania). W oryginalnym profilu klin nad grzbietem znika po ukryciu `Kolnierz_staly`. Nowa górna ścianka zakręca przy otworze ruchomej szyi, a szczyt stałej części obniżył się z 213,39 do 202,44 mm. W tylnym skosie wciąż widać obrzeże otworu. [Izolacja części](Kark-izolacja.png) · [Cały kot z boku](Kark-bok.png) · [Cały kot w tylnym skosie](Kark-skos.png)
+
+| Kołnierz względem | Neutralnie | Najmniejsza próbka | Skręt / pochylenie | Dolna granica w zakresie dla siatek |
+|---|---:|---:|---:|---:|
+| Tulei yaw | 2,495 mm | 0,922 mm | −20° / dowolne | 0,846 mm |
+| Potylicy | 3,740 mm | 1,057 mm | −20° / +10° | 0,721 mm |
+
+Pomiar obejmuje 109 brył i elementów ruchomych w zakresie skrętu ±20° oraz pochylenia ±10°. Obrót wokół lokalnej osi Y poprzedza skręt wokół osi Z korpusu. W każdym przedziale kątów od odległości między trójkątami w środku odjęto maksymalne przesunięcie od obu obrotów i 0,001 mm na numerykę. Przedziały bliskie kontaktu zagęszczono. Wspólna dolna granica wynosi 0,72 mm dla badanych powierzchni. Druki sprawdzono na ich natywnych siatkach, elementy BRep po triangulacji z parametrem 0,12 mm. [Osie, pomiary każdej pary i pozycje](kark.json)
+
+Podczas pionowego opuszczania o 245 mm zneutralizowano skręt i uwzględniono kolejność montażu z głową zakładaną później. Między zmienioną powierzchnią a już osadzonym osprzętem najmniejszy odczyt wyniósł 3,270 mm przy tulei, z dolną granicą 2,923 mm na drodze. Cała zmiana trójkątów leży powyżej Z = 156,58 mm. Cztery języki przy X = −77 i −27,5 mm oraz ich dolne ścianki zachowują geometrię I24. W 37 pionowych przekrojach górnego poszycia odczytano 3,198–6,328 mm materiału. Kołnierz w ponownie otwartym FCStd i STL ma jedną zamkniętą składową i zero par samoprzecięć. Po wydruku sprawdź zatrzaśnięcie wszystkich języków i ręczny ruch przy złożonych skrajnych kątach, z przewodami na miejscu.
+
+Model zawiera 438 obiektów. W stosunku do wersji o SHA-256 `e4bb7b9f…abcdaa761` zmieniła się wyłącznie zawartość siatki kołnierza. Poniższe widoki zadu w `po/` i pomiary `odbior.json` dokumentują wcześniejszą korektę naroży.
+
 ## Obrys i granice wyposażenia
 
 W przekroju przez tylne zatrzaski przy X = 172 mm szerokość zewnętrzna trzech druków wynosi nadal 218,4 mm. Przy X = 211 mm zmalała z **202,7 do 184,7 mm**. Wolniejszy spadek po stronie +Y wynika z wyłącznika. Przy X = 196 mm korpus Carlinga dochodzi do Y = 103,90 mm, podkładka do 109,80 mm, a łeb śruby do 112,34 mm. Dolny odcinek tej strony zaczyna się zwężać za korpusem, od X = 201,6 mm. Po przeciwnej stronie łuk zaczyna się za tylnym zatrzaskiem przy X = 175,8 mm. Przekroje zawierają rzeczywiste krawędzie podstawy, tacy i osłony. W rzucie całego robota przy śrubie widać również jej łeb.

@@ -6,7 +6,7 @@
 
 | Podzespół | Pliki z aktualnego spisu |
 |---|---|
-| Głowa Kopuła i szyja | Wszystkie dziewięć STL z [iteracji 24](glowa-od-nowa/iteracje/24-montaz-szyi/STL/). Siedem druków zachowuje Kopułę, a tuleja `Oslona_Yaw` i stały kołnierz pochodzą z naprawy montażu. |
+| Głowa Kopuła i szyja | Osiem STL z [iteracji 24](glowa-od-nowa/iteracje/24-montaz-szyi/STL/), w tym tuleja `Oslona_Yaw`. Dziewiątą częścią jest [stały kołnierz z poprawionym przejściem w kark](print-package-2026-11-25/s0-keyless/naroza-zadu/STL/Kolnierz_staly.stl). |
 | Tył i S0 Carling | Razem [Podstawa, Taca i Oslona-zadu](print-package-2026-11-25/s0-keyless/naroza-zadu/STL/). Podstawa zawiera mocowanie Carlinga. [Złożenie całego kota](print-package-2026-11-25/s0-keyless/naroza-zadu/Zad-zwezony.FCStd) służy do podglądu położeń. |
 | Ogon i bateria | [Ogon.stl](print-package-2026-11-25/s0-keyless/zad-i-ogon/STL/Ogon.stl) i [Mostek-baterii.stl](print-package-2026-11-25/s0-keyless/wymiana-baterii/STL/Mostek-baterii.stl). Drzwi i uchwyty RR mają osobne wiersze CSV. |
 
