@@ -34,6 +34,8 @@ python -B hardware/glowa-od-nowa/sprawdz_druk.py
 
 ### Kolejność na stole
 
+Przed sprzęgnięciem orczyków podeprzyj głowę i ogon. Wyznacz zero osobno dla każdego MG według [kolejności ustawiania HY, HP i TY](glowa-od-nowa/PIERWSZE-WLACZENIE.md#neutral-orczyków-mg92b-przed-sprzęgnięciem-głowy-i-ogona).
+
 1. **Otwarta baza.** Odłącz baterię, złącze balansu i USB. A składa bazę WAVEGO, nogi i otwarte nośniki. B oznacza wiązki, sprawdza dostęp do śrub, pełnych wtyków i wkładek przed przykryciem pokładami. [Mapa połączeń](print-package-2026-11-25/source/POLACZENIA.csv)
 2. **Ogon, Carling i wyposażenie.** Osadź napęd ogona z orczykiem, sworzniem i łożyskowaniem. Przykręć osłonięty S0 na obu podporach przed tacą, zamontuj PCA–E1 i ułóż W076/W066. Sprawdź boczną obsługę baterii na odłączonym komplecie lub obciążniku z oboma końcami. Do wyjęcia baterii trzeba uwolnić pokłady, oba złącza RR w drzwiach, paski i zdejmowany mostek. [Montaż S0 w aktualnym układzie tacy](print-package-2026-11-25/s0-keyless/zamkniecie-tylu/START_HERE.md) · [Kolejność obsługi baterii](print-package-2026-11-25/s0-keyless/wymiana-baterii/START_HERE.md)
 3. **Taca przed głową.** Przy otwartym przodzie, zdjętym przednim pokładzie i wolnym miejscu na kołnierz I24 przytrzymaj ogon przy −15° wokół Y. A wprowadza wyposażoną tacę od góry i od ogona, ostatnie 20 mm pionowo na obie stopki. B prowadzi wiązki i osadza ogonowy JR. Przy tym samym ustawieniu ogona tylną osłonę opuszcza się pionowo na cztery zatrzaski. Sprawdź ich zwalnianie i oba krańce ruchu ±15°. [Przymiarka zwężonego tyłu](print-package-2026-11-25/s0-keyless/naroza-zadu/START_HERE.md) · [Tor montażu i demontażu](print-package-2026-11-25/s0-keyless/zad-i-ogon/START_HERE.md#montaż-bez-zasilania)
