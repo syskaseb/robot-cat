@@ -47,6 +47,16 @@ Próbę wykonać w warunkach kroku 3, z podpartą głową, przy S1 OFF i odpięt
 
 ## Oprogramowanie Pi przed pierwszym podłączeniem osi
 
+**Spis z karty SD.** W kroku 3, z S1 OFF i odpiętymi serwami, uruchomić poniższą komendę na Pi z katalogu głównego projektu.
+
+```sh
+python3 -B hardware/glowa-od-nowa/sprawdz_pi.py
+```
+
+Komenda odczytuje opis systemu i płytki, metadane jądra oraz obecność węzłów i programów. Kod 1 oznacza brak lub niejednoznaczność wskazaną w wierszu. Na karcie 64-bit nazwa „Debian GNU/Linux” jest możliwa. Skrypt sprawdza też znacznik obrazu Raspberry Pi i architekturę procesu. Przy braku programu sprawdzić nazwę i PATH na tej karcie. Do późniejszego zdjęcia rozpoznawane są nazwy `rpicam-still` i starsza `libcamera-still`.
+
+Kod 0 oznacza kompletny spis w chwili odczytu. Dopasować pokazany port USB rodziny CH343 do kabla BUS i osobny port nagrywania do ReSpeaker Lite. Sam kontroler I²C na GPIO 2/3 nie potwierdza PCA ani ToF, a wpis IMX708 nie potwierdza obrazu. Stan napędów i sygnały przy rozruchu podlegają krokowi 4. [Schemat BUS z CH343P](../reference/pi-interface-2026-10-01/BusServoAdapterA-schematic.pdf) · [Identyfikatory rodziny WCH](https://github.com/WCHSoftGroup/ch343ser_linux/blob/main/driver/ch343.c) · [Obsada USB i CSI](../electronics/full-cat/closed-prototype-add7-2026-11-16/README.md)
+
 Repozytorium zawiera sterowanie symulacją. `sim.launch.py` domyślnie uruchamia węzeł chodu (`start_gait=true`), a teleop publikuje polecenia ROS. W sprawdzonej wersji brak sterownika wykonawczego ST/PCA dla Pi i konfiguracji rozruchu fizycznego kota. Stan dostarczonej karty SD pozostaje do sprawdzenia. Przy odpiętych napędach sprawdzić usługi systemowe i użytkownika, zadania startowe oraz procesy korzystające z adaptera. Po restarcie i powrocie S1 sprawdzić sygnały zgodnie z pkt 4. [Launch symulacji](../../src/robot_cat_bringup/launch/sim.launch.py) · [Interfejs Gazebo](../../src/robot_cat_description/urdf/cat.ros2_control.xacro) · [Teleop](../../src/robot_cat_teleop/robot_cat_teleop/keyboard_teleop.py)
 
 | Fizyczna wiązka | Planowane ID ST w kolejności 1 = Hip, 2 = Knee, 3 = Ankle | Kod nogi w CAD |
