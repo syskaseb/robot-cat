@@ -7,13 +7,13 @@
   },
   "native": {
     "source_sha256": "606affe206ee77e43e84071161fdd898e4e0faa963ce1c038a56343fcedfde42",
-    "sha256": "68a1a424afb818aca99c5f27ca6407577300f778850be0e86bfda64feb57068d",
+    "sha256": "e4bb7b9f54e54f5de5ed5f969b38b1c0bbe412e3e27faffe8d145c2abcdaa761",
     "objects": 438,
     "unchanged_brep_entries": 418,
     "identical_other_archive_entries": 2057,
     "changed": {
       "E19_RearBase": {
-        "volume_mm3": 226280.77372882,
+        "volume_mm3": 230204.60293465745,
         "bounds_tessellated_mm": [
           [
             20.149999618530273,
@@ -27,7 +27,10 @@
           ]
         ],
         "triangles": 165870,
-        "native_faces": 165870
+        "native_faces": 165870,
+        "solids": 1,
+        "shells": 2,
+        "valid": true
       },
       "E19_RearLid": {
         "volume_mm3": 81445.82258886292,
@@ -64,17 +67,23 @@
         "native_faces": 38670
       }
     },
-    "base_representation": "faceted"
+    "base_representation": "faceted",
+    "immediate_source": {
+      "commit": "f37d99e3",
+      "sha256": "68a1a424afb818aca99c5f27ca6407577300f778850be0e86bfda64feb57068d",
+      "unchanged_brep_entries": 420,
+      "only_changed_entry": "E19_RearBase.Shape.brp"
+    }
   },
   "prints": {
     "E19_RearBase": {
       "file": "STL/Podstawa.stl",
-      "sha256": "46dcb6ef14352086d9027cc753f8e30e60c3501aa36a13221f5f90a01b62c4a5",
+      "sha256": "b4c02a0e9c7f924e9d783597ca06299ee559939e038d00b9ab68ffa9448ba85d",
       "triangles": 165870,
       "components": 1,
       "boundary_shells": [
         {
-          "volume_mm3": 226281.07461265984,
+          "volume_mm3": 230204.90358538437,
           "faces": 165862
         },
         {
@@ -84,8 +93,8 @@
       ],
       "closed_and_oriented": true,
       "self_triangle_pairs": 0,
-      "max_sampled_distance_from_registered_design_mm": 1.0789593218788873e-05,
-      "volume_mm3": 226280.77832731468,
+      "max_sampled_distance_from_registered_design_mm": 0.0,
+      "volume_mm3": 230204.60730003924,
       "shift_installed_to_print_mm": [
         -20.149999618530273,
         109.9864730834961,
@@ -255,7 +264,7 @@
     "211": 184.666,
     "214": 159.481
   },
-  "mechanical_checks": {
+  "mechanical_checks_at_f37d99e3": {
     "last_6_rigid_hem": {
       "interval": [
         0.012,
@@ -561,7 +570,7 @@
       }
     }
   },
-  "mount_paths_clearance_mm": {
+  "mount_paths_clearance_mm_at_f37d99e3": {
     "taca": {
       "lower": 0.10879366450865913,
       "samples": 0.45999145406579905
@@ -597,7 +606,7 @@
       "largest_component_mm3": 0.0
     }
   },
-  "installed_material_intersections_mm3": {
+  "installed_material_intersections_mm3_at_f37d99e3": {
     "E19_RearBase": {},
     "D24_AftSkin": {
       "E19_BUS_population": [
@@ -714,7 +723,7 @@
     },
     "added_volume_on_tray_mm3": 2.533796123457982e-05
   },
-  "digital_wall_samples_mm": {
+  "digital_wall_samples_mm_at_f37d99e3": {
     "E19_RearBase": {
       "matched_rays": 441,
       "smallest_all_after_before_and_coordinates": [
@@ -764,7 +773,7 @@
       ]
     }
   },
-  "wall_sample_definition": "Each row contains new ray length, former ray length, new exterior XYZ, former exterior XYZ. Normal ray from the homologous exterior surface to the first opposite face. Free cut edges are included. No claim of global minimum wall.",
+  "wall_sample_definition_at_f37d99e3": "Each row contains new ray length, former ray length, new exterior XYZ, former exterior XYZ. Normal ray from the homologous exterior surface to the first opposite face. Free cut edges are included. No claim of global minimum wall.",
   "section_law": {
     "X_rear_Y_Carling_Z_up": true,
     "rail_left_X_and_inset_mm": [
@@ -941,5 +950,408 @@
       ]
     ]
   },
-  "physical_fit": null
+  "physical_fit": null,
+  "inside_rear_wall": {
+    "compared_native_commits": [
+      "ffc3c7c1",
+      "f37d99e3"
+    ],
+    "previous_base_print_sha256": "46dcb6ef14352086d9027cc753f8e30e60c3501aa36a13221f5f90a01b62c4a5",
+    "measurements": {
+      "signed_axes": "X rear, Y Carling, Z up; millimetres",
+      "seed": {
+        "f37d99e3": {
+          "outer": [
+            212.0,
+            89.82244873046875,
+            113.0
+          ],
+          "inner_hit": [
+            211.72111420738736,
+            89.77207944129893,
+            113.00777424295407
+          ],
+          "outer_normal": [
+            0.9837085955439032,
+            0.17766664355187342,
+            -0.027421940523109475
+          ],
+          "inner_normal": [
+            -0.9862159097488828,
+            -0.1636403995736668,
+            0.024494876720531005
+          ],
+          "gauge_mm": 0.2835044787409242,
+          "normal_dot": -0.9998942050764185,
+          "station_gap_to_tray_surface_mm": 2.9137484711095203
+        },
+        "po": {
+          "outer": [
+            212.0,
+            89.82244873046875,
+            113.0
+          ],
+          "inner_hit": [
+            210.4015656847479,
+            89.53375707827072,
+            113.04455808449931
+          ],
+          "outer_normal": [
+            0.9837085955439032,
+            0.17766664355187342,
+            -0.027421940523109475
+          ],
+          "inner_normal": [
+            -0.9862159097488828,
+            -0.1636403995736668,
+            0.024494876720531005
+          ],
+          "gauge_mm": 1.624906321336248,
+          "normal_dot": -0.9998942050764185,
+          "station_gap_to_tray_surface_mm": 1.5735554776856042
+        }
+      },
+      "ray_traces": {
+        "Y_Z113": {
+          "before<0.5": [
+            [
+              56.103,
+              57.103
+            ],
+            [
+              58.003,
+              96.603
+            ]
+          ],
+          "before<0.8": [
+            [
+              55.603,
+              99.203
+            ]
+          ],
+          "before<1.2": [
+            [
+              48.503,
+              48.603
+            ],
+            [
+              55.003,
+              101.003
+            ]
+          ],
+          "after<0.5": [
+            [
+              56.103,
+              57.103
+            ]
+          ],
+          "after<0.8": [
+            [
+              55.603,
+              57.103
+            ]
+          ],
+          "after<1.2": [
+            [
+              48.503,
+              48.603
+            ],
+            [
+              55.003,
+              57.103
+            ],
+            [
+              64.703,
+              70.503
+            ]
+          ]
+        },
+        "Z_Y89": {
+          "before<0.5": [
+            [
+              99.403,
+              120.503
+            ]
+          ],
+          "before<0.8": [
+            [
+              93.103,
+              120.503
+            ]
+          ],
+          "before<1.2": [
+            [
+              86.303,
+              120.503
+            ]
+          ],
+          "after<0.5": [
+            [
+              120.503,
+              120.503
+            ]
+          ],
+          "after<0.8": [
+            [
+              120.203,
+              120.503
+            ]
+          ],
+          "after<1.2": [
+            [
+              119.803,
+              120.503
+            ]
+          ]
+        }
+      },
+      "continuous_sample_line_limits": {
+        "Y_Z113": {
+          "sample_count": 387,
+          "range_mm": [
+            58.003,
+            96.603
+          ],
+          "least_final_ray_mm": 1.0446874449840504,
+          "at_mm": 66.403
+        },
+        "Z_Y89": {
+          "sample_count": 204,
+          "range_mm": [
+            99.403,
+            119.703
+          ],
+          "least_final_ray_mm": 1.2350153867299827,
+          "at_mm": 119.703
+        }
+      },
+      "source_trace_spacing_mm": 0.1,
+      "upper_free_edge_Z_at_seed_Y_mm": 120.65360514206525
+    },
+    "source_surface_registration": {
+      "changed_inner_triangles": 5483,
+      "direction_X_min_max_mm": [
+        -1.360006332397461,
+        1.9073486328125e-06
+      ],
+      "outer_rear_faces": {
+        "triangle_count": 63371,
+        "max_vertex_difference_mm": 8.092194914091653e-06
+      },
+      "all_faces_except_inward_rear": {
+        "triangle_count": 146297,
+        "max_vertex_difference_mm": 8.092194914091653e-06
+      },
+      "tray_seats": {
+        "triangle_count": 1900,
+        "max_vertex_difference_mm": 6.03156597169567e-06
+      },
+      "latch_and_battery_x_le_175_7": {
+        "triangle_count": 97329,
+        "max_vertex_difference_mm": 8.092194914091653e-06
+      },
+      "Carling_support": {
+        "triangle_count": 12682,
+        "max_vertex_difference_mm": 6.03156597169567e-06
+      },
+      "max_abs_YZ_difference_mm": [
+        0.0,
+        5.7220458984375e-06
+      ],
+      "reopened_export_identical_oriented_triangles_in_print_pose": 165870
+    },
+    "material_and_assembly": {
+      "registered_before_after_mm3": [
+        226280.77832731468,
+        230204.60293466123
+      ],
+      "added_mm3": 3923.8289727303495,
+      "removed_mm3": 0.0,
+      "added_regions_bounds_mm": [
+        [
+          [
+            202.3109130859375,
+            -88.73091125488281,
+            59.993568420410156
+          ],
+          [
+            219.92481994628906,
+            -48.30778121948242,
+            121.53502655029297
+          ]
+        ],
+        [
+          [
+            199.881591796875,
+            -84.713134765625,
+            76.28069305419922
+          ],
+          [
+            202.67860412597656,
+            -81.45404052734375,
+            79.95985412597656
+          ]
+        ],
+        [
+          [
+            198.864990234375,
+            -92.69245147705078,
+            79.95985412597656
+          ],
+          [
+            208.31809997558594,
+            -82.57205963134766,
+            118.53966522216797
+          ]
+        ],
+        [
+          [
+            199.90293884277344,
+            48.611793518066406,
+            60.578643798828125
+          ],
+          [
+            219.92535400390625,
+            102.52213287353516,
+            121.58418273925781
+          ]
+        ]
+      ],
+      "checks": {
+        "taca_dodany_material": {
+          "lower_mm": 0.08567834679051067,
+          "sampled_mm": 0.336359645948125
+        },
+        "wyposazenie_tacy": {
+          "lower_mm": 30.413275707332176,
+          "sampled_mm": 31.349246698360833
+        },
+        "oslona_pionowo": {
+          "lower_mm": 0.07866615032334423,
+          "sampled_mm": 0.15071496420631214
+        },
+        "seated/E19_RearLid": 7.89643381627533e-05,
+        "seated/D24_AftSkin": 5.4933539889390095e-05
+      },
+      "nearby_hardware_mm_mm3": {
+        "Carling_LOAD_screw_head": [
+          14.383373707478519,
+          0
+        ],
+        "Carling_case": [
+          5.921676592157779,
+          0
+        ],
+        "CarlingScrew_195_08": [
+          9.167541415930062,
+          0
+        ],
+        "Carling_LOAD_eye": [
+          18.50554759384458,
+          0
+        ],
+        "G19_PermaProto1608": [
+          24.749085072262016,
+          0
+        ],
+        "Carling_LOAD_barrel": [
+          12.899373215226511,
+          0
+        ],
+        "W066_LOAD_GUIDE": [
+          16.38054254511326,
+          0
+        ],
+        "E1_populated_prototype_board": [
+          23.236974205236873,
+          0
+        ],
+        "Carling_LOAD_insulating_boot_reserve": [
+          12.50047789613805,
+          0
+        ]
+      }
+    },
+    "part_contacts_and_tail": {
+      "moving_tail_y_mm": [
+        -33.04999923706055,
+        16.896625623106956
+      ],
+      "added_material_min_abs_y_mm": 48.30778121948242,
+      "pitch_axis_Y_separation_mm": 15.257781982421875,
+      "E19_RearBase/E19_RearLid": {
+        "total_mm3": 7.89643381627533e-05,
+        "largest_component_mm3": 3.948216908611357e-05
+      },
+      "E19_RearBase/D24_AftSkin": {
+        "total_mm3": 5.4933539889390095e-05,
+        "largest_component_mm3": 2.7466918324670075e-05
+      }
+    },
+    "effective_assembly": {
+      "FCStd_sha256": {
+        "ffc3c7c1": "606affe206ee77e43e84071161fdd898e4e0faa963ce1c038a56343fcedfde42",
+        "f37d99e3": "68a1a424afb818aca99c5f27ca6407577300f778850be0e86bfda64feb57068d",
+        "final": "e4bb7b9f54e54f5de5ed5f969b38b1c0bbe412e3e27faffe8d145c2abcdaa761"
+      },
+      "archive_members": 2060,
+      "objects": 438,
+      "types": {
+        "App::DocumentObjectGroup": 5,
+        "Mesh::Feature": 11,
+        "Part::Feature": 414,
+        "Sketcher::SketchObject": 6,
+        "App::FeaturePython": 1,
+        "PartDesign::Feature": 1
+      },
+      "geometry": {
+        "Mesh": 11,
+        "Shape": 421
+      },
+      "shown_geometry": {
+        "Mesh": 11,
+        "Shape": 410
+      },
+      "view_visibility_true": 425,
+      "groups_member_counts": {
+        "Druki": 9,
+        "Optyka": 34,
+        "Mechanizm": 89,
+        "Robot": 289,
+        "Szkice": 7
+      },
+      "identical_document_and_gui": true,
+      "comparisons_to_final": {
+        "ffc3c7c1": {
+          "changed_archive_entries": [
+            "D24_AftSkin.Shape.brp",
+            "E19_RearBase.Shape.brp",
+            "E19_RearLid.Shape.brp"
+          ],
+          "identical_other_entries": 2057,
+          "Document.xml_and_GuiDocument.xml_byte_identical": true
+        },
+        "f37d99e3": {
+          "changed_archive_entries": [
+            "E19_RearBase.Shape.brp"
+          ],
+          "identical_other_entries": 2059,
+          "Document.xml_and_GuiDocument.xml_byte_identical": true
+        }
+      },
+      "effective_geometry_count": 421,
+      "by_group": {
+        "Druki": 9,
+        "Optyka": 34,
+        "Mechanizm": 89,
+        "Robot": 289,
+        "Szkice": 0
+      },
+      "names_hash": "0b10c4970d857f302cdc8d14660542ccdf54f5a255efdfa6b6ed006c2d908172",
+      "active_ungrouped": []
+    },
+    "drawing": "Przekroj-X212.png",
+    "exterior_views_source": "f37d99e3",
+    "applied_where": "Only the inward-facing surfaces of the two ends of the same rear base wall. Original parting, latches, tray feet, switch and all tray geometry retained. The inside relief follows the moving tray."
+  }
 }
