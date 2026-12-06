@@ -32,7 +32,13 @@ Repozytorium zawiera sterowanie symulacją. `sim.launch.py` domyślnie uruchamia
 
 Wszystkie ID mają status `configured_physically=false`. Dla MG właściwym identyfikatorem jest kanał PCA: CH0 = obrót głowy (HY), CH1 = pochylenie głowy (HP), CH2 = ogon góra–dół (TY). Kalibracja pozostaje otwarta. Przy oznaczaniu kabli użyć bieżącego CSV: powroty W069–W074 zajmują w RL_G i RR_G pozycje 1/2/3; w starszej mapie osi podano 2/3/4. [Plan ID i kanałów](../electronics/full-cat/connection-map-e4-r1/netlist.json) · [Osie fizyczne i CAD](../electronics/full-cat/w5-leg-source-map-r1/interface.json) · [Aktualne końce wiązek](../print-package-2026-11-25/source/POLACZENIA.csv)
 
-**Identyfikacja jednego ST.** Producent udostępnia `STServo_Python/ping.py`. Wywołanie `sts.ping(1)` pyta jeden adres i po odpowiedzi odczytuje numer modelu. Test offline z katalogu tej karty: `python3 -IB sprawdz_ping_offline.py /ścieżka/STServo_Python.zip`. Wymaga jedynie lokalnego archiwum producenta. Port w teście istnieje wyłącznie w pamięci. [Test offline](sprawdz_ping_offline.py) · [SDK Waveshare](https://files.waveshare.com/wiki/Bus_Servo_Driver_HAT_A/STServo_Python.zip) · [Dokumentacja producenta](https://docs.waveshare.com/ST3215_Servo/Python-Use)
+**Identyfikacja jednego ST.** W projektowym ZIP-ie przykład `STServo_Python/stservo-env/sms_sts/ping.py` używa `scservo_sdk.sms_sts` i ma wpisane ID 254. SDK odrzuca ten adres przed wysłaniem ramki. Dla jednego adresu, np. 1, metoda `ping(1)` wysyła PING, a po odpowiedzi odczytuje dwa bajty numeru modelu. Po braku odpowiedzi zgłasza timeout. [Archiwum projektu](../reference/power-platform-2026-09-23/STServo_Python.zip) · [Test offline](sprawdz_ping_offline.py)
+
+Z katalogu głównego repozytorium uruchomić test z lokalnym archiwum o SHA-256 `f39b7a07324b68571071ce8b36a8e1ded4da5215b77b883ea601dc8e7a21172b`. Port i odpowiedzi serwa są symulowane w pamięci.
+
+```sh
+python -B hardware/glowa-od-nowa/sprawdz_ping_offline.py hardware/reference/power-platform-2026-09-23/STServo_Python.zip
+```
 
 Przy późniejszej próbie fizycznej osoba A identyfikuje etykietę wiązki i podpiera człon. Do magistrali przyłącza tylko ten jeden ST przy odłączonym zasilaniu. Osoba B zapisuje etykietę, **adres, który odpowiedział**, i numer modelu. Fabryczne 1 i 1 Mbit/s są wartościami wyjściowymi; port należy rozpoznać na danym Pi. Brak odpowiedzi pozostawia ID nieustalone. Ping nie ustawia ID, momentu ani pozycji. Stan momentu po włączeniu samego serwa i bezruch mechanizmu wymagają sprawdzenia na egzemplarzu.
 
