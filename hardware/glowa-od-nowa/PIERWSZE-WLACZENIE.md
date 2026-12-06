@@ -19,6 +19,23 @@ Sprawdzić oznaczenia rzeczywistych wtyków i widok od strony przewodów. Do cia
 
 **Normalne wyłączenie.** Zatrzymać napędy, ustawić /OE HIGH, S1 OFF, zamknąć system Pi, następnie S0 OFF. **Przerwanie próby** przy niezamierzonym ruchu, blokadzie, grzaniu lub błędnym napięciu oznacza natychmiastowe S1 OFF i S0 OFF bez czekania na system. Przy podejrzeniu usterki zasilania od razu odciąć źródło. Przed dotykaniem wiązki odłączyć także XT60, balans i USB.
 
+## Oprogramowanie Pi przed pierwszym podłączeniem osi
+
+Repozytorium zawiera sterowanie symulacją. `sim.launch.py` domyślnie uruchamia węzeł chodu (`start_gait=true`), a teleop publikuje polecenia ROS. W sprawdzonej wersji brak sterownika wykonawczego ST/PCA dla Pi i konfiguracji rozruchu fizycznego kota. Stan dostarczonej karty SD pozostaje do sprawdzenia. Przy odpiętych napędach sprawdzić usługi systemowe i użytkownika, zadania startowe oraz procesy korzystające z adaptera. Po restarcie i powrocie S1 sprawdzić sygnały zgodnie z pkt 4. [Launch symulacji](../../src/robot_cat_bringup/launch/sim.launch.py) · [Interfejs Gazebo](../../src/robot_cat_description/urdf/cat.ros2_control.xacro) · [Teleop](../../src/robot_cat_teleop/robot_cat_teleop/keyboard_teleop.py)
+
+| Fizyczna wiązka | Planowane ID ST w kolejności 1 = Hip, 2 = Knee, 3 = Ankle | Kod nogi w CAD |
+|---|---|---|
+| FL1–3, przednia lewa | 1, 2, 3 | RL |
+| FR1–3, przednia prawa | 4, 5, 6 | RR |
+| RL1–3, tylna lewa | 7, 8, 9 | FL |
+| RR1–3, tylna prawa | 10, 11, 12 | FR |
+
+Wszystkie ID mają status `configured_physically=false`. Dla MG właściwym identyfikatorem jest kanał PCA: CH0 = obrót głowy (HY), CH1 = pochylenie głowy (HP), CH2 = ogon góra–dół (TY). Kalibracja pozostaje otwarta. Przy oznaczaniu kabli użyć bieżącego CSV: powroty W069–W074 zajmują w RL_G i RR_G pozycje 1/2/3; w starszej mapie osi podano 2/3/4. [Plan ID i kanałów](../electronics/full-cat/connection-map-e4-r1/netlist.json) · [Osie fizyczne i CAD](../electronics/full-cat/w5-leg-source-map-r1/interface.json) · [Aktualne końce wiązek](../print-package-2026-11-25/source/POLACZENIA.csv)
+
+**Identyfikacja jednego ST.** Producent udostępnia `STServo_Python/ping.py`. Wywołanie `sts.ping(1)` pyta jeden adres i po odpowiedzi odczytuje numer modelu. Test offline z katalogu tej karty: `python3 -IB sprawdz_ping_offline.py /ścieżka/STServo_Python.zip`. Wymaga jedynie lokalnego archiwum producenta. Port w teście istnieje wyłącznie w pamięci. [Test offline](sprawdz_ping_offline.py) · [SDK Waveshare](https://files.waveshare.com/wiki/Bus_Servo_Driver_HAT_A/STServo_Python.zip) · [Dokumentacja producenta](https://docs.waveshare.com/ST3215_Servo/Python-Use)
+
+Przy późniejszej próbie fizycznej osoba A identyfikuje etykietę wiązki i podpiera człon. Do magistrali przyłącza tylko ten jeden ST przy odłączonym zasilaniu. Osoba B zapisuje etykietę, **adres, który odpowiedział**, i numer modelu. Fabryczne 1 i 1 Mbit/s są wartościami wyjściowymi; port należy rozpoznać na danym Pi. Brak odpowiedzi pozostawia ID nieustalone. Ping nie ustawia ID, momentu ani pozycji. Stan momentu po włączeniu samego serwa i bezruch mechanizmu wymagają sprawdzenia na egzemplarzu.
+
 ## Przed postawieniem na łapach
 
 **Decyzja dla złożenia `3d4173b1`.** W nominalnej pozie na poziomym stole rzut szacowanego środka masy leży wewnątrz czterech punktów podparcia. Obciążenie najbardziej dociążonej nogi pozostaje do zmierzenia. Głowa i ogon są w położeniu neutralnym.
