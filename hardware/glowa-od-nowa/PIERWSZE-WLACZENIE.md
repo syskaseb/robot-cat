@@ -1,13 +1,23 @@
 # Pierwsze włączenie prototypu — karta dwóch osób
 
-Stan: procedura do wykonania, nie protokół wykonanego testu. Jedna osoba obsługuje wyłączniki, druga odczytuje i zapisuje wyniki. Nie używać tej karty jako zgody na chodzenie robota.
+**Osoba A** obsługuje źródło, S0 i S1 oraz asekuruje podparty tułów. **Osoba B** mierzy i zapisuje wyniki. Poniżej podano stany oczekiwane dla jednego źródła na wejściu baterii. Karta służy pierwszej próbie stacjonarnej.
 
-[Bateria, oba złącza i zdejmowany mostek — kolejność przymiarki](../print-package-2026-11-25/s0-keyless/wymiana-baterii/START_HERE.md)
+1. **Bez zasilania.** Odpiąć XT60, monitor P309 od złącza balansu i zewnętrzne USB. Sprawdzić polaryzację, wkładki, ciągłość i brak zwarcia. Tor dodatni to XT60 → F0 30 A → POST_F0 → S0 LINE/LOAD → P_SYS. Na odłączonej wiązce sprawdzić oba styki S1 (2–3 i 5–6) w OFF i ON. Przymierzyć tacę i osłonę, sprawdzić odstęp LINE od E1 i MTA RR. [Carling i kolejność wyłączenia](../print-package-2026-11-25/s0-keyless/ZASILANIE.md) · [Taca i osłona](../print-package-2026-11-25/s0-keyless/naroza-zadu/START_HERE.md) · [Bateria i oba złącza](../print-package-2026-11-25/s0-keyless/wymiana-baterii/START_HERE.md)
+2. **Najpierw same szyny.** Odpiąć Pi i wszystkie 15 serw. Przy S0/S1 OFF podłączyć jedno źródło z ograniczeniem prądu przez normalne wejście i F0. Włączyć S0, obserwować prąd załączenia na zasilaczu. Sprawdzić kolejno S1 **OFF → ON → OFF** według tabeli. Napięcia mierzyć równolegle. Przed przekładaniem klipsów lub rozpinaniem złączy odłączyć źródło.
 
-1. Bez baterii, balansera i USB sprawdzić zamocowanie, polaryzację, izolację oczek i bezpieczniki według [aktualizacji Carlinga](../print-package-2026-11-25/s0-keyless/ZASILANIE.md) oraz [mapy](../print-package-2026-11-25/source/POLACZENIA.csv). BAT+ → XT60 → F0 30 A → S0 → rozdział (z POST_F0 przed S0). S0 nie zastępuje F0. Sprawdzić rozłączanie i brak zwarcia w odłączonej wiązce. Przed założeniem pokrywy wykonać [przymiarkę podstawy, tacy i tylnej osłony przy osadzonym Carlingu oraz pełny ruch ogona](../print-package-2026-11-25/s0-keyless/naroza-zadu/START_HERE.md). Po ułożeniu wiązki sprawdzić odstęp osłony LINE od E1 i MTA RR. Gdy coś nie pasuje, nie włączać.
-2. Na stabilnej podporze, z odłączonymi odbiornikami, S0 i S1 wyłączone. Pierwsze zasilenie torów najlepiej wykonać z zasilacza serwisowego z ograniczeniem prądu zamiast akumulatora. Nie wpinać amperomierza równolegle do źródła. Załączyć S0 przy S1 OFF. Woltomierzem sprawdzić biegunowość i napięcie na końcu kabla Pi (W079/W080; adapter pomiarowy USB-C), nie tylko na przetwornicy. MAIN nominalnie 5,10 V. AUX nominalnie 6 V na P_AUX.2 względem GND; sprawdzić przy zasilonej odpowiedniej gałęzi, nadal bez serw. Sprawdzić, które wyjścia S1 rzeczywiście odłącza. Nie zakładać, że gasi całego robota.
-3. Rozbieżna polaryzacja, nieoczekiwane napięcie, grzanie, zapach albo zadziałanie zabezpieczenia: wyłączyć i znaleźć przyczynę, nie zwiększać bezpiecznika. Odłączać źródło przed każdą zmianą połączeń.
-4. Po poprawnych pomiarach uruchomić Pi przy odłączonych napędach, bez automatycznego chodu. Sprawdzić stabilny start i kamerę/ToF. Osobno uruchomić napędy z łapami nad stołem, od znanej pozycji i małego ruchu jednej osi. Osoba przy wyłączniku obserwuje wiązkę, zatrzymuje próbę przy naprężeniu, blokowaniu osi albo restarcie Pi. Próba chodzenia i nośności to osobny etap.
+| Gdzie mierzy osoba B | S0 ON, S1 OFF po zaniku napięcia | S0 ON, S1 ON |
+|---|---|---|
+| Koniec kabla do Pi, W079/W080, VBUS–GND przez adapter pomiarowy USB-C | 5,10 V (P_SYS → F_PI → MAIN) | 5,10 V |
+| Wtyki wiązki ST, czerwony V do czarnego G, dla każdej z 12 osi | ≈0 V. S1 2–3 odcina P_FRONT (FL/FR), 5–6 odcina P_REAR (RL/RR) | Napięcie źródła przez wkładkę nogi 10 A i indywidualną 4 A |
+| Rozpięte JR po stronie wiązki HY/HP/TY, środkowy czerwony V+ do brązowego GND | ≈0 V. P_REAR zasila F_AUX i przetwornicę AUX | 6 V za osobnymi wkładkami 1 A. Przed nimi mierzyć P_AUX.2 do G_AUX.2 |
+| E1, wyjście U_PWM.1 do U_PWM.2 (GND) | ≈0 V. P_REAR zasila F_PWM i regulator przez JPWM | 5 V dla strony B bufora U1. Na rozpiętym JPWM_SOURCE.1–.2 jest *wejście* regulatora o napięciu źródła |
+
+Sprawdzić oznaczenia rzeczywistych wtyków i widok od strony przewodów. Do ciasnych gniazd użyć pasującej przejściówki. Dostęp do lutów E1 wymaga odsłonięcia płytki i bezpiecznego zamocowania izolowanych klipsów przed zasileniem. Jeśli punkt jest niedostępny, zapisać „nie zmierzono”. [Mapa przewodów](../print-package-2026-11-25/source/POLACZENIA.csv) · [Piny i sieci](../print-package-2026-11-25/source/pinouts.csv)
+
+3. **Pi i sterowniki, serwa nadal odpięte.** Podłączyć Pi bez zasilania, wystartować przy S1 OFF. Wejścia S1.2 i S1.5 pozostają na napięciu źródła. MAIN zasila również wzmacniacz. Pi zasila logikę adaptera BUS przez USB2_A, mikrofon przez USB2_B i kamerę przez CSI. Z Pi H1 płynie 3,3 V do PCA9685 (JP3.2), strony A bufora U1 i czujników. Sprawdzić JP3.2–JP3.6. BUS w trybie B ma do nóg tylko D/G, H3.2 V pozostaje wolny, drugie gniazda ST puste. Mapa nie przewiduje zasilania napędów z USB ani z pinów 5 V GPIO. Podłączony P309 pobiera zasilanie bezpośrednio z balansu również przy S0 OFF. Obce źródła USB odpiąć na czas prób. Nieoczekiwane napięcie na odciętej szynie po jej rozładowaniu wymaga ustalenia drogi na egzemplarzu.
+4. **Warunek pierwszego ruchu.** Przy starcie Pi, restarcie i powrocie S1 na ON sterowanie pozostaje rozbrojone. Na BUS nie może pojawić się polecenie ruchu ani załączenia momentu ST. Dla MG sprawdzić U1 /OE HIGH (Pi H11/BCM17, R15 do 3,3 V) i brak impulsów na trzech wyjściach JR. Przechwycić rozruch i przełączenie analizatorem lub oscyloskopem, dla ST z odczytem ramek. Sam woltomierz nie wykrywa krótkich impulsów. Gdy warunek niepotwierdzony, serwa pozostają odpięte. Po potwierdzeniu odłączyć źródła, podłączyć jeden napęd w znanej pozycji i podeprzeć jego człon z łapami nad stołem. Pierwszy ruch dopiero po świeżym zadaniu zgodnym z pozycją wybranej osi i świadomym zezwoleniu operatora (dla MG dopiero wtedy /OE LOW). Zachowanie samego serwa przy podaniu zasilania wymaga tej próby. [Sygnały, USB i ponowne uzbrojenie](../electronics/full-cat/connection-map-e4-r1/README.md)
+
+**Normalne wyłączenie.** Zatrzymać napędy, ustawić /OE HIGH, S1 OFF, zamknąć system Pi, następnie S0 OFF. **Przerwanie próby** przy niezamierzonym ruchu, blokadzie, grzaniu lub błędnym napięciu oznacza natychmiastowe S1 OFF i S0 OFF bez czekania na system. Przy podejrzeniu usterki zasilania od razu odciąć źródło. Przed dotykaniem wiązki odłączyć także XT60, balans i USB.
 
 ## Przed postawieniem na łapach
 
@@ -32,6 +42,6 @@ Masy STL przypisano do środków brył w pozycji montażowej. Bateria ma środek
 |---|---|
 | Izolacja LINE/E1, F0, ciągłość i działanie S0/S1 | nie sprawdzono |
 | MAIN na wtyku Pi / polaryzacja | nie zmierzono |
-| AUX na P_AUX / polaryzacja | nie zmierzono |
-| Start Pi / pierwszy ruch na podporze | nie wykonano |
+| S1 OFF → ON → OFF: 12 × ST V/G, 3 × JR V+/GND, AUX i PWM5 na E1 | nie zmierzono |
+| Start Pi i 3,3 V PCA / brak komend ST i impulsów JR po starcie, restarcie oraz powrocie S1 / pierwszy ruch na podporze | nie sprawdzono |
 | Masa z baterią / cztery naciski (położenia łap) / margines XY / napięcie ST pod obciążeniem | nie zmierzono |
