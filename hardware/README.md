@@ -2,7 +2,7 @@
 
 **Do wyboru plików służy [DRUK-PRZYMIARKA.csv](glowa-od-nowa/DRUK-PRZYMIARKA.csv): 61 STL, 81 sztuk.** Pierwsza kolumna podaje ścieżkę względem katalogu `hardware/glowa-od-nowa`. Kolejne określają liczbę sztuk, gabaryt z rezerwą na stole 256 × 256 × 256 mm, orientację i warunek przymiarki. ZIP z 25.11, jego `PRINT.csv` i kupon kluczykowego FIT_S0 dotyczą wcześniejszego zestawu. W instrukcjach podzespołów korzystaj z opisów montażu; pliki do druku dobieraj z tego jednego CSV.
 
-**Zakres na rano.** Można składać mechanikę bez zasilania oraz wykonać opisane pomiary szyn i próby Pi z odpiętymi wszystkimi 15 serwami. Pierwszy ruch MG i chód pozostają zablokowane. Skrypty offline służą do sprawdzenia procedury. [Karta pierwszego włączenia](glowa-od-nowa/PIERWSZE-WLACZENIE.md)
+**Pierwsze uruchomienie na Pi 4B.** Zacznij od pomiaru szyn i sygnałów z odpiętymi serwami. Następnie sprawdź po jednej odciążonej osi. Przy aktywnym zadaniu powrót S1 na ON dopuszcza natychmiastowy ruch. ID nóg, zera i zakresy osi oraz zachowanie po przywróceniu zasilania wymagają pomiaru na egzemplarzu. [Karta pierwszego włączenia](glowa-od-nowa/PIERWSZE-WLACZENIE.md)
 
 | Podzespół | Pliki z aktualnego spisu |
 |---|---|
