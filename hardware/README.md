@@ -16,6 +16,31 @@
 python -B hardware/glowa-od-nowa/sprawdz_druk.py
 ```
 
+### Inwentaryzacja z 9 grudnia — Pi 4B
+
+[Spis na jednego kota](INWENTARYZACJA.csv) obejmuje 57 pozycji bazowych i 7 dodatkowych modułów. Kolumna „Pozycja” zachowuje identyfikator źródłowy, także dla zastąpionego oczka M10. Do montażu służy kolumna „Wariant montażowy”. Osobno poniżej wymieniono śruby, osłony i opaski. Ilości dotyczą projektu. Stan rzeczywistych zakupów pozostaje do wpisania po przeliczeniu części.
+
+| Zakres z wrześniowego planu | Wersja złożenia z ogonem członowym |
+|---|---|
+| Oczy i widzenie w ciemności | Kamera NoIR Wide i ToF. W planie jeden doświetlacz IR 850 nm miał być w oku, drugi w zapasie. W aktualnej obsadzie i mapie połączeń brak doświetlacza. Przy całkowitej ciemności kamera wymaga światła z otoczenia lub zewnętrznego IR. |
+| Sterowanie i zasilanie | PCA Adafruit 815, MAIN Pololu 4853, AUX Pololu 4092 dla serw 6 V. Wzmacniacz korzysta z MAIN. Rozdział WAGO, wejście XT60H, Carling i oprawy MTA zastępują odpowiednie pozycje starej listy. Mapa nie przewiduje czterech par XT30U przy nogach. |
+| Poza korpusem | Ładowarka B6AC jest wyposażeniem zewnętrznym. Pi 5 z AI HAT+ należy do późniejszego etapu. Ilość PETG zależy od ustawień druku. Przed zakupem sprawdź zużycie dla 81 sztuk z podporami. |
+
+**Kontrola plików z rewizji f12f207e.** Sprawdzono CRC złożenia, skróty i współrzędne wierzchołków 61 STL. Maksima z rezerwą według spisu wynoszą X 222,54 mm, Y 236,31 mm, Z 198,24 mm dla różnych części. Każda mieści się w 256 mm na każdej osi według zadeklarowanej orientacji. [Mapa](print-package-2026-11-25/source/POLACZENIA.csv) ma 160 unikalnych ID z dwoma opisanymi końcami (134 bazowe i 26 dodatkowych). USB i CSI liczą się jako całe interfejsy. [Materiały](print-package-2026-11-25/source/MATERIALY.csv) wymagają pomiaru długości, cięć i luzu po ułożeniu wiązek.
+
+**Wstrzymaj cztery wydruki do wyjaśnienia nakładania modeli.** W pozycji neutralnej sprawdzono 77 obiektów wyposażenia między sobą oraz względem pięciu brył korpusu. Po odrzuceniu rozłącznych obwiedni sprawdzono powierzchnie 120 par. Poniżej objętości wspólne z CAD i niezależne przybliżenia z STL po odtworzeniu położenia z minimów obwiedni zaokrąglonych do 0,01 mm. Różnice rzędu części milimetra wymagają porównania z rzeczywistym kształtem kupnej części.
+
+| STL | Sąsiad | CAD / kontrola [mm³] | Co sprawdzić |
+|---|---|---:|---|
+| 24S_FrontServiceDeck | TTP223 | 649,39 / 649,41 | Zmierzyć rzeczywistą płytkę i wysokość elementów pod powierzchnią dotykową. Dopasować gniazdo do modułu. |
+| Podstawa | Złączka RL W044 | 46,35 / 46,54 | Ustalić położenie złączki z przewodami przy żebrze podstawy i dojście do dźwigni. |
+| Potylica | MG92B skrętu głowy | 2,26 / 2,27 | Sprawdzić dolny brzeg przy ruchu głowy. Poniżej dwa zagęszczenia siatki w złożeniu. |
+| Taca | Elementy adaptera BUS | 0,27 / 0,27 | Porównać wysokość obsady płytki z gniazdem. Sama płytka i jej obsada częściowo przenikają się też w modelu modułu. |
+
+**Przed wydrukiem potylicy trzeba usunąć kolizję.** W neutralnym złożeniu [Mruczek](print-package-2026-11-25/s0-keyless/ogon-czlonowy/Mruczek-ogon-czlonowy.FCStd) dolna krawędź potylicy wchodzi w drugą bryłę z sześciu w zespole YAW. Dwa zagęszczenia siatki serwa dały 2,256 i 2,265 mm³ wspólnej objętości. Obszar w układzie złożenia obejmuje w przybliżeniu X od −134,25 do −132,80, Y od −3,11 do 3,15 i Z od 85 do 85,5 mm. Wysokość tego obszaru nie wyznacza głębokości poprawki. Sprawdzić wybranie także przy ruchu obu osi. Potylica w złożeniu i STL mają po 303 626 trójkątów i objętość 142 993 mm³.
+
+W statycznym sprawdzeniu 77 modeli wyposażenia i zespołów względem 11 siatek CAD wykryto też śladowe nakładanie przy przednim nośniku i `Motor_ATO4A_1_0` (0,0016 mm³) oraz na jarzmie ToF (poniżej 0,0001 mm³). Sprawdzić przyleganie na wydrukach. Dla obręczy kamery i ToF zastosowano zapisane przesunięcie X −11,5 mm. Kontrola przecięć powierzchni nie rozstrzyga luzu kabli, tolerancji wykonania ani pełnej trajektorii.
+
 ### Przed dużą podstawą i osłonami
 
 **Kontrola części niedrukowanych na jednego kota.** Porównaj poniższą obsadę z częściami na stole. Pierwotny plan pozostawiał wybór S0 do wyceny, a późniejszy BOM wymienia jeszcze HELLA. Ilości poniżej dotyczą montażu, stan zapasów wymaga sprawdzenia. [Plan zakupowy, s. 2](../docs/plan-zakupowy.pdf#page=2) · [Bazowy BOM, kolumny `installed` i `part`](print-package-2026-11-25/source/selected-components.csv)
