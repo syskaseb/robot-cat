@@ -59,11 +59,33 @@ W statycznym sprawdzeniu 77 modeli wyposażenia i zespołów względem 11 siatek
 - **Carling.** Na egzemplarzu porównaj rozstaw i długość obu śrub panelowych 6-32, oparcie korpusu oraz wysokość obu oczek TE ze śrubami i osłonami LINE/LOAD. Sprawdź skok dźwigni i wyjścia przewodów względem E1 i MTA RR. Długości W076 i W066 do cięcia ustal po ułożeniu całości. [Zaciski i mocowanie](print-package-2026-11-25/s0-keyless/ZASILANIE.md)
 - **Głowa.** Przed dużymi drukami porównaj rzeczywiste złącze HP i pełną główkę opaski z gniazdem I24. Przymierz oba końce CSI oraz osobno przewód MG i przedłużenie JR. Końcowy zapas wiązek sprawdza się na skręcie ±20° i pochyleniu ±10°. [Kolejność i wymiary I24](glowa-od-nowa/iteracje/24-montaz-szyi/README.md)
 
+### Przewody i wkładki na jednego kota
+
+Wydrukuj lub skopiuj [mapę montażową](MONTAZ-POLACZENIA.csv). Ostatnia kolumna służy do zapisania wyniku ciągłości, długości i zapasu na egzemplarzu. Mapa zachowuje 134 identyfikatory bazy i 26 rozszerzeń z [danych źródłowych](print-package-2026-11-25/source/POLACZENIA.csv). Dwa dodatkowe wiersze przypominają o USB adaptera nóg i balanserze pakietu. Dla S0 obowiązuje Carling, W076/custom na LINE i W066 na LOAD. Po wyłączeniu S0 strona LINE oraz monitor P309 pozostają pod napięciem z podłączonego pakietu.
+
+| Oznaczenie | Szt. | Wkładka | Oprawa |
+|---|---:|---|---|
+| F0 | 1 | 30 A 0287030.PXCN | FHAC0002ZXJ |
+| F_FL, F_FR, F_RL, F_RR | 4 | 10 A MINIVAL AMFM-10A | MTA0100335 |
+| F_FL1…3, F_FR1…3, F_RL1…3, F_RR1…3 | 12 | 4 A 0287004.PXCN | MTA0300330 |
+| F_PI | 1 | 3 A 0287003.PXCN | FHAC0001ZXJ |
+| F_AUX | 1 | 4 A 0287004.PXCN | FHAC0001ZXJ |
+| F_HY, F_HP, F_TY | 3 | 1 A 0287001.PXCN | FHAC0001ZXJ |
+| F_PWM | 1 | 100 mA 0242.100UAT1 | osiowy w izolacji, z odciążeniem |
+
+Polecenie `python -B hardware/sprawdz_polaczenia.py` sprawdza ciągłość na papierze. Obejmuje dane i powroty serw, wejścia przetwornic, rozdział 6 V oraz 192 kombinacje S0, obu torów S1 i braku pojedynczej wkładki. Uwzględnia też przerwę jednego toru S1. Nie symuluje elektroniki, obciążenia ani stanów przejściowych.
+
+**Przed cięciem** ułóż całe przewody z obiema końcówkami. Jeden wiersz może opisywać żyłę, fragment połączenia lub cały kabel. Oznaczenia H to fizyczne numery pinów Pi. Przygotuj pięć par końcówek Pololu 1871 zgodnie z kolumną „Wspólny przewód lub grupa”. Obie trasy z zapasem i stratą na podział muszą zmieścić się w jednej sztuce 600 mm. Sprawdź każdy z czterech przewodów PWM osobno i oba odcinki każdej pary MG–JR po przeciwnych stronach mocowania wtyczki.
+
+- Rozgałęź 3,3 V z H1 i masę z H6 w punktach LOCAL. Dla ToF korzystaj ze wspólnej magistrali PCA przy JP3.3 i JP3.4. EXT013 i EXT014 opisują połączenie logiczne z H3 i H5. Nie wkładaj dwóch wtyczek na ten sam pin Pi.
+- Na MAIN przymierz osobną parę wzmacniacza EXT018/019 razem z W079/080 i powrotem W060. Sprawdź miejsce na izolację i odciążenie. Głośnik łączy się wyłącznie z dwoma wyjściami BTL wzmacniacza.
+- USB mikrofonu i USB adaptera nóg zajmują osobne porty. Przy czujniku dotyku Grove używa pinów 1, 3 i 4. Pin 2 pozostaje wolny.
+
 ### Kolejność na stole
 
 Przed sprzęgnięciem orczyków podeprzyj głowę i ogon. Zaznacz bez zasilania mechaniczne zero każdego podpartego członu według [kolejności ustawiania HY, HP i TY](glowa-od-nowa/PIERWSZE-WLACZENIE.md#neutral-orczyków-mg92b-przed-sprzęgnięciem-głowy-i-ogona).
 
-1. **Otwarta baza.** Odłącz baterię, złącze balansu i USB. A składa bazę WAVEGO, nogi i otwarte nośniki. B oznacza wiązki, sprawdza dostęp do śrub, pełnych wtyków i wkładek przed przykryciem pokładami. [Mapa połączeń](print-package-2026-11-25/source/POLACZENIA.csv)
+1. **Otwarta baza.** Odłącz baterię, złącze balansu i USB. A składa bazę WAVEGO, nogi i otwarte nośniki. B oznacza wiązki, sprawdza dostęp do śrub, pełnych wtyków i wkładek przed przykryciem pokładami. [Mapa połączeń](MONTAZ-POLACZENIA.csv)
 2. **Ogon, Carling i wyposażenie.** Osadź napęd ogona i przymierz orczyk, sworzeń oraz łożyskowanie przy podpartej nasadzie. Przykręć osłonięty S0 na obu podporach przed tacą, zamontuj PCA–E1 i ułóż W076/W066. Sprawdź boczną obsługę baterii na odłączonym komplecie lub obciążniku z oboma końcami. Do wyjęcia baterii trzeba uwolnić pokłady, oba złącza RR w drzwiach, paski i zdejmowany mostek. [Montaż S0 w aktualnym układzie tacy](print-package-2026-11-25/s0-keyless/zamkniecie-tylu/START_HERE.md) · [Kolejność obsługi baterii](print-package-2026-11-25/s0-keyless/wymiana-baterii/START_HERE.md)
 3. **Taca przed głową.** Osadź nasadę, długie cięgło i środkowy człon. Przy otwartym przodzie i zdjętym przednim pokładzie podeprzyj nasadę przy TY −15°. A wprowadza wyposażoną tacę po nowym górnym odcinku toru, ostatnie 20 mm pionowo. B prowadzi wiązki i osadza ogonowy JR. Przy tym samym TY opuść tylną osłonę na cztery zatrzaski. Końcówkę i krótkie cięgło załóż od zewnątrz w neutralu. [Kolejność, kierunki i tor tacy](print-package-2026-11-25/s0-keyless/ogon-czlonowy/START_HERE.md#montaż-bez-zasilania)
 4. **Przód i głowa.** Osadź przedni pokład i wyposażenie. Na otwartej tulei zabezpiecz złącze HP, opuść tuleję na siodło, ułóż przewody i nasuń stały kołnierz. Następnie osadź część pochylaną z optyką i domknij Kopułę. A prowadzi ruch ręką, B obserwuje CSI, JR i ToF przy krawędziach. Do ponownego wyjęcia tacy najpierw otwórz przód w odwrotnej kolejności I24 i zdejmij przedni pokład. [Montaż szyi i głowy](glowa-od-nowa/iteracje/24-montaz-szyi/README.md)
