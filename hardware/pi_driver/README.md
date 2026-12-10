@@ -41,7 +41,7 @@ python3 "$D" identify --port "$PORT" --id "$NEW_ID"
 python3 "$D" jog-st --port "$PORT" --id "$NEW_ID" --model "$MODEL" --delta 4 --speed "$SPEED" --acc "$ACC" --hold 0.3 --arm
 ```
 
-4. **MG, najpierw puste JR.** Ustalić indywidualny adres PCA ze zworek A0…A5 i częstotliwość dla konkretnego serwa. Przy wewnętrznym oscylatorze PCA okres wynosi `4096 × (prescale+1) / f_osc`. Dla nominalnych 25 MHz i prescale 121 wychodzi około 19 988 µs. Na pustym złączu użyć obliczonego okresu do pierwszego pomiaru, zmierzyć okres i szerokość oscyloskopem, potem wpisać zmierzony okres dla tego preskalera. `pulse-mg` najpierw blokuje U1 i ustawia FULL_OFF na wszystkich 16 kanałach. Po wpisaniu i odczycie parametrów jednego kanału przepuszcza sygnał na czas 0,05–2 s, po czym blokuje U1 i czyści kanały. Sprawdzić, że tylko wybrany JR dostaje impulsy. [PCA9685, rejestry MODE1, LEDn i PRE_SCALE](https://www.nxp.com/docs/en/data-sheet/PCA9685.pdf)
+4. **MG, najpierw puste JR.** Ustalić indywidualny adres PCA ze zworek A0…A5 i częstotliwość dla konkretnego serwa. Przy wewnętrznym oscylatorze PCA okres wynosi `4096 × (prescale+1) / f_osc`. Dla nominalnych 25 MHz i prescale 121 wychodzi około 19 988 µs. Na pustym złączu użyć obliczonego okresu do pierwszego pomiaru, zmierzyć okres i szerokość oscyloskopem, potem wpisać zmierzony okres dla tego preskalera. `pulse-mg` najpierw blokuje U1 i ustawia FULL_OFF na wszystkich 16 kanałach. Po wpisaniu i odczycie parametrów jednego kanału przepuszcza sygnał na czas 0,05–2 s, po czym blokuje U1 i czyści kanały. Sprawdzić, że tylko wybrany JR dostaje impulsy. Sterownik wybiera najbliższy krok PCA mieszczący się w podanym przedziale po przeliczeniu zmierzonego okresu. Przy 20 ms krok wynosi ok. 4,88 µs. Dla pojedynczego impulsu potrzebny jest co najmniej jeden taki krok w przedziale, dla kalibracji osi co najmniej dwa różne ustawienia. Wypisana szerokość jest obliczona i wymaga potwierdzenia pomiarem. [PCA9685, rejestry MODE1, LEDn i PRE_SCALE](https://www.nxp.com/docs/en/data-sheet/PCA9685.pdf)
 5. **MG, pomiar z serwem.** Pierwszy impuls na wolnym wale dobrać według danych konkretnego serwa. Przy odłączonych źródłach osadzić orczyk w mechanicznym zerze. Zmierzyć dwie bezpieczne pary (kąt ROS, impuls w µs), kierunek i pozycję pośrednią. Zrobić to oddzielnie dla HY, HP i TY. Dla TY w ROS dodatni kąt unosi ogon. W aktualnym CAD uniesieniu odpowiada ujemny obrót TY. Znak odwzorowania rozstrzyga ruch na egzemplarzu. MG nie przekazuje pozycji do Pi.
 
 ```sh
@@ -64,6 +64,16 @@ python3 "$D" teleop-command mruczek-kalibracja.json
 W przykładowym scenariuszu zdjęcie FL albo RL wyprowadza środek masy poza trójkąt podparcia o 2,95 lub 7,25 mm. Dla uniesionej FR albo RR maksymalna składowa momentu od podłoża na trzeciej osi wynosi odpowiednio 14,75 i 15,75 kgf·cm. To przekracza odniesienie znamionowe 10 kgf·cm przy 12 V. **Nie zaczynaj od unoszenia łap pod pełnym ciężarem w tej postawie.** Model pomija zmianę położenia masy członów, tarcie, przyspieszenie i pracę zasilania.
 
 `wavego.py` mierzy kąty od neutralnej pozycji CAD w radianach wokół [osi orczyków](../cad/studies/whole-cat-packaging/cp2/open-prototype/feline-enclosure/day16-whole-power-entry-and-full-CSI/rough-mass-readonly/rough-mass-and-leg-levers.json). [Mapa W5](../electronics/full-cat/w5-leg-source-map-r1/interface.json) wiąże kolejno fizyczne FL, FR, RL, RR z historycznymi kodami RL, RR, FL, FR. Funkcja `Leg.offset` przyjmuje przesunięcia w mm ku nosowi, w lewo i w górę. Sprawdza zasięg geometryczny. Zera, znaki, zakresy, kolizje i prędkości trzeba sprawdzić osobno. Te obliczenia nie otwierają portów.
+
+### Próba przeniesienia ciężaru offline
+
+```sh
+python -B hardware/pi_driver/step_check.py --kg 4.06 --xy -1 6 --shift 26 18 --lift 8 --seconds 1
+```
+
+Dla każdej łapy osobno program przesuwa tułów o 26 mm wzdłuż i 18 mm w poprzek od podnoszonej łapy, podnosi ją o 8 mm, opuszcza i cofa przesunięcie. Każda faza trwa sekundę. Sprawdza położenia i prędkości co najwyżej co 10 ms. Przy `--calibration plik.json` stosuje również podane zakresy i prędkości. Zera ST w tej karcie muszą odpowiadać neutralnej pozie CAD, a znaki kierunkom z `wavego.py`. Wyliczenie zakłada nieruchomy środek masy względem tułowia i płaskie podłoże. Momenty dotyczą chwili odciążenia jednej łapy na trzech podporach. Cztery naciski podczas przesuwania tułowia wymagają pomiaru.
+
+Przykład celowo kończy się kodem 1. Minimalny margines rośnie do 21,7 mm, ale największa składowa momentu od podłoża to 13,65 kgf·cm. Można porównać inną postawę początkową, dodając `--height 25 --inward 24` (tułów wyżej o 25 mm, każda łapa bliżej osi o 24 mm). Wtedy wynik to 9,97 kgf·cm przy odchyleniu stawu do 35,1°. Praktycznie wyczerpuje to odniesienie dla 12 V. Program nie wyznacza przejścia między postawami ani nie sprawdza mechanicznych ograniczników, dostępności momentu na 3S lub ugięcia. Kod 0 oznacza tylko przejście zaimplementowanych testów. Obie próby pozostają obliczeniami, bez komend dla napędów.
 
 ## Zwykłe komendy stawów
 
