@@ -6,8 +6,8 @@
 
 | Podzespół | Pliki z aktualnego spisu |
 |---|---|
-| Głowa Kopuła i szyja | Osiem STL z [iteracji 24](glowa-od-nowa/iteracje/24-montaz-szyi/STL/), w tym tuleja `Oslona_Yaw`. Dziewiątą częścią jest [stały kołnierz z poprawionym przejściem w kark](print-package-2026-11-25/s0-keyless/naroza-zadu/STL/Kolnierz_staly.stl). |
-| Tył i S0 Carling | Razem [Podstawa, Taca i Oslona-zadu](print-package-2026-11-25/s0-keyless/naroza-zadu/STL/). Podstawa zawiera mocowanie Carlinga. [Złożenie całego kota](print-package-2026-11-25/s0-keyless/ogon-czlonowy/Mruczek-ogon-czlonowy.FCStd) służy do podglądu położeń. |
+| Głowa Kopuła i szyja | Siedem STL z [iteracji 24](glowa-od-nowa/iteracje/24-montaz-szyi/STL/), w tym tuleja `Oslona_Yaw`, oraz [grudniowa potylica](przymiarka-grudzien/Potylica.stl). Dziewiątą częścią jest [stały kołnierz z poprawionym przejściem w kark](print-package-2026-11-25/s0-keyless/naroza-zadu/STL/Kolnierz_staly.stl). |
+| Tył i S0 Carling | [Podstawa i Taca z grudnia](przymiarka-grudzien/README.md) oraz [Oslona-zadu](print-package-2026-11-25/s0-keyless/naroza-zadu/STL/Oslona-zadu.stl). Podstawa zawiera mocowanie Carlinga. [Złożenie całego kota](przymiarka-grudzien/Mruczek-grudzien.FCStd) służy do podglądu położeń. |
 | Ogon i bateria | [Trzy człony, dwa cięgła i pokrywa łożyska](print-package-2026-11-25/s0-keyless/ogon-czlonowy/START_HERE.md) i [Mostek-baterii.stl](print-package-2026-11-25/s0-keyless/wymiana-baterii/STL/Mostek-baterii.stl). Drzwi i uchwyty RR mają osobne wiersze CSV. |
 
 **Sprawdzenie plików przed wyborem partii.** Z katalogu głównego repozytorium wykonaj poniższą komendę. Czyta CSV i bajty modeli z jednego commitu, sprawdza długość binarnych STL i SHA-256. Działa również w częściowym checkoutcie z lokalnymi obiektami Git. Do otwarcia konkretnego STL potrzebny jest plik pod ścieżką z CSV.
@@ -16,7 +16,9 @@
 python -B hardware/glowa-od-nowa/sprawdz_druk.py
 ```
 
-### Inwentaryzacja z 9 grudnia — Pi 4B
+Aby otrzymać wyłącznie bieżące STL w jednym katalogu, spis z ilościami, inwentaryzację i kartę połączeń, wykonaj `python -B hardware/glowa-od-nowa/pakuj_druk.py Mruczek.zip`. Wskaż nową nazwę pliku. Złożenie FreeCAD pobierz osobno przez Git LFS. Do ustawiania ogona w kopii roboczej położonej obok [odbior.json](print-package-2026-11-25/s0-keyless/ogon-czlonowy/odbior.json) użyj [makra TY](print-package-2026-11-25/s0-keyless/ogon-czlonowy/Polozenie-TY.FCMacro). Pozycje neutralne 33 elementów są zgodne.
+
+### Inwentaryzacja z 10 grudnia — Pi 4B
 
 [Spis na jednego kota](INWENTARYZACJA.csv) obejmuje 57 pozycji bazowych i 7 dodatkowych modułów. Kolumna „Pozycja” zachowuje identyfikator źródłowy, także dla zastąpionego oczka M10. Do montażu służy kolumna „Wariant montażowy”. Osobno poniżej wymieniono śruby, osłony i opaski. Ilości dotyczą projektu. Stan rzeczywistych zakupów pozostaje do wpisania po przeliczeniu części.
 
@@ -26,18 +28,16 @@ python -B hardware/glowa-od-nowa/sprawdz_druk.py
 | Sterowanie i zasilanie | PCA Adafruit 815, MAIN Pololu 4853, AUX Pololu 4092 dla serw 6 V. Wzmacniacz korzysta z MAIN. Rozdział WAGO, wejście XT60H, Carling i oprawy MTA zastępują odpowiednie pozycje starej listy. Mapa nie przewiduje czterech par XT30U przy nogach. |
 | Poza korpusem | Ładowarka B6AC jest wyposażeniem zewnętrznym. Pi 5 z AI HAT+ należy do późniejszego etapu. Ilość PETG zależy od ustawień druku. Przed zakupem sprawdź zużycie dla 81 sztuk z podporami. |
 
-**Kontrola plików z rewizji f12f207e.** Sprawdzono CRC złożenia, skróty i współrzędne wierzchołków 61 STL. Maksima z rezerwą według spisu wynoszą X 222,54 mm, Y 236,31 mm, Z 198,24 mm dla różnych części. Każda mieści się w 256 mm na każdej osi według zadeklarowanej orientacji. [Mapa](print-package-2026-11-25/source/POLACZENIA.csv) ma 160 unikalnych ID z dwoma opisanymi końcami (134 bazowe i 26 dodatkowych). USB i CSI liczą się jako całe interfejsy. [Materiały](print-package-2026-11-25/source/MATERIALY.csv) wymagają pomiaru długości, cięć i luzu po ułożeniu wiązek.
+**Kontrola po wymianie czterech druków.** Sprawdzono CRC złożenia, skróty i współrzędne wierzchołków 61 STL. Maksima z rezerwą według spisu wynoszą X 222,54 mm, Y 236,31 mm, Z 198,24 mm dla różnych części. Każda mieści się w 256 mm na każdej osi według zadeklarowanej orientacji. [Mapa](print-package-2026-11-25/source/POLACZENIA.csv) ma 160 unikalnych ID z dwoma opisanymi końcami (134 bazowe i 26 dodatkowych). USB i CSI liczą się jako całe interfejsy. [Materiały](print-package-2026-11-25/source/MATERIALY.csv) wymagają pomiaru długości, cięć i luzu po ułożeniu wiązek.
 
-**Wstrzymaj cztery wydruki do wyjaśnienia nakładania modeli.** W pozycji neutralnej sprawdzono 77 obiektów wyposażenia między sobą oraz względem pięciu brył korpusu. Po odrzuceniu rozłącznych obwiedni sprawdzono powierzchnie 120 par. Poniżej objętości wspólne z CAD i niezależne przybliżenia z STL po odtworzeniu położenia z minimów obwiedni zaokrąglonych do 0,01 mm. Różnice rzędu części milimetra wymagają porównania z rzeczywistym kształtem kupnej części.
+**Cztery poprawki w grudniowym złożeniu.** [Wymiary, kolejność i próby](przymiarka-grudzien/README.md). Kolumna środkowa dotyczy poprzedniej rewizji, po prawej podano wynik dla nowych plików. Luzy nominalne nie uwzględniają tolerancji wykonania.
 
-| STL | Sąsiad | CAD / kontrola [mm³] | Co sprawdzić |
-|---|---|---:|---|
-| 24S_FrontServiceDeck | TTP223 | 649,39 / 649,41 | Zmierzyć rzeczywistą płytkę i wysokość elementów pod powierzchnią dotykową. Dopasować gniazdo do modułu. |
-| Podstawa | Złączka RL W044 | 46,35 / 46,54 | Ustalić położenie złączki z przewodami przy żebrze podstawy i dojście do dźwigni. |
-| Potylica | MG92B skrętu głowy | 2,26 / 2,27 | Sprawdzić dolny brzeg przy ruchu głowy. Poniżej dwa zagęszczenia siatki w złożeniu. |
-| Taca | Elementy adaptera BUS | 0,27 / 0,27 | Porównać wysokość obsady płytki z gniazdem. Sama płytka i jej obsada częściowo przenikają się też w modelu modułu. |
-
-**Przed wydrukiem potylicy trzeba usunąć kolizję.** W neutralnym złożeniu [Mruczek](print-package-2026-11-25/s0-keyless/ogon-czlonowy/Mruczek-ogon-czlonowy.FCStd) dolna krawędź potylicy wchodzi w drugą bryłę z sześciu w zespole YAW. Dwa zagęszczenia siatki serwa dały 2,256 i 2,265 mm³ wspólnej objętości. Obszar w układzie złożenia obejmuje w przybliżeniu X od −134,25 do −132,80, Y od −3,11 do 3,15 i Z od 85 do 85,5 mm. Wysokość tego obszaru nie wyznacza głębokości poprawki. Sprawdzić wybranie także przy ruchu obu osi. Potylica w złożeniu i STL mają po 303 626 trójkątów i objętość 142 993 mm³.
+| Para | Poprzednie przecięcie [mm³] | Po zmianie |
+|---|---:|---|
+| Przedni pokład i TTP223 | 649,39 | Okno z mostkiem. Do pokładu 0,32 mm, do kołnierza 0,247 mm. Przymierz z wtykiem. |
+| Podstawa i W044 RL | 46,35 | Złączka o 4,8 mm wyżej. Oparcie od dołu, po 0,15 mm po bokach. Potrzebna jedna opaska o języku do 2,5 × 1 mm. Załóż ją przed W045. |
+| Potylica i napęd YAW | 2,26 | Wybranie wewnętrznego brzegu. W zakresie ±20° skrętu i ±10° pochylenia co najmniej 3,23 mm do korpusu i 2,79 mm do ruchomego osprzętu. |
+| Taca i piny BUS | 0,27 | Trzy poprawione piny mają ≥0,787 mm. Sąsiedni pin ma tylko **0,179 mm**. Sprawdź rzeczywiste luty i przyleganie PCB. |
 
 W statycznym sprawdzeniu 77 modeli wyposażenia i zespołów względem 11 siatek CAD wykryto też śladowe nakładanie przy przednim nośniku i `Motor_ATO4A_1_0` (0,0016 mm³) oraz na jarzmie ToF (poniżej 0,0001 mm³). Sprawdzić przyleganie na wydrukach. Dla obręczy kamery i ToF zastosowano zapisane przesunięcie X −11,5 mm. Kontrola przecięć powierzchni nie rozstrzyga luzu kabli, tolerancji wykonania ani pełnej trajektorii.
 
@@ -74,6 +74,8 @@ Wydrukuj lub skopiuj [mapę montażową](MONTAZ-POLACZENIA.csv). Ostatnia kolumn
 | F_PWM | 1 | 100 mA 0242.100UAT1 | osiowy w izolacji, z odciążeniem |
 
 Polecenie `python -B hardware/sprawdz_polaczenia.py` sprawdza ciągłość na papierze. Obejmuje dane i powroty serw, wejścia przetwornic, rozdział 6 V oraz 192 kombinacje S0, obu torów S1 i braku pojedynczej wkładki. Uwzględnia też przerwę jednego toru S1. Nie symuluje elektroniki, obciążenia ani stanów przejściowych.
+
+**Krótkie końce.** Odległości MTA w mapie to dolne granice między prostopadłościanami modeli 32 × 18 × 18 mm i złączek. Pomijają położenie otworów, zakręty, zapas i wsunięcie w zacisk. Przy innej obudowie trzeba je zmierzyć od nowa. Dla XA02 nawet odległość od obwiedni F_AUX do płytki AUX wynosi 130,09 mm. Zachowaj zaplanowany odcinek HELU. [Podział dziesięciu końców FHAC](cad/studies/whole-cat-packaging/cp2/open-prototype/feline-enclosure/day17-night-body-connected-layout/all25chambers-and10factory-end-contracts.json) określa materiały i łączenia. Dawne trasy są historyczne.
 
 **Przed cięciem** ułóż całe przewody z obiema końcówkami. Jeden wiersz może opisywać żyłę, fragment połączenia lub cały kabel. Oznaczenia H to fizyczne numery pinów Pi. Przygotuj pięć par końcówek Pololu 1871 zgodnie z kolumną „Wspólny przewód lub grupa”. Obie trasy z zapasem i stratą na podział muszą zmieścić się w jednej sztuce 600 mm. Sprawdź każdy z czterech przewodów PWM osobno i oba odcinki każdej pary MG–JR po przeciwnych stronach mocowania wtyczki.
 

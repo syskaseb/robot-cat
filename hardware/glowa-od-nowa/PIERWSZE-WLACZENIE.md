@@ -62,7 +62,7 @@ Próbę wykonać w warunkach kroku 3, z podpartą głową, przy S1 OFF i odpięt
 
 ## Mikrofon USB i głośnik I²S
 
-**Przed zamknięciem.** ReSpeaker Lite mocuje się na dwóch śrubach przedniego pokładu. Jego USB-C prowadzi osobnym kablem EXT025 do górnego czarnego USB2_B na Pi. Głośnik 4 Ω / 5 W trzymają boczne zaczepy tylnej tacy. W złożeniu `3d4173b1` kołnierz nad mikrofonem i osłona nad głośnikiem zasłaniają prostą drogę ku górze w badanych przekrojach. Komory mają pośrednie przejścia ku dołowi po stronie +Y, widoczne odpowiednio przy X ≈ −46 i +105 mm. Przymierzyć pokłady z wpiętym USB, zostawić odsłonięte porty mikrofonu, membranę i te przejścia. [Montaż pokładów i złączy](../print-package-2026-11-25/MONTAZ.md) · [Aktualne złożenie](../print-package-2026-11-25/s0-keyless/naroza-zadu/START_HERE.md)
+**Przed zamknięciem.** ReSpeaker Lite mocuje się na dwóch śrubach przedniego pokładu. Jego USB-C prowadzi osobnym kablem EXT025 do górnego czarnego USB2_B na Pi. Głośnik 4 Ω / 5 W trzymają boczne zaczepy tylnej tacy. W złożeniu `3d4173b1` kołnierz nad mikrofonem i osłona nad głośnikiem zasłaniają prostą drogę ku górze w badanych przekrojach. Komory mają pośrednie przejścia ku dołowi po stronie +Y, widoczne odpowiednio przy X ≈ −46 i +105 mm. Przymierzyć pokłady z wpiętym USB, zostawić odsłonięte porty mikrofonu, membranę i te przejścia. [Montaż pokładów i złączy](../print-package-2026-11-25/MONTAZ.md) · [Aktualne złożenie](../przymiarka-grudzien/Mruczek-grudzien.FCStd)
 
 **Tor głośnika.** MAIN zasila MAX98357A napięciem 5,1 V przez EXT018/019. Sygnały z Pi to H12/BCM18 → BCLK, H35/BCM19 → LRC i H40/BCM21 → DIN. Przy odłączonym zasilaniu prześledzić oba przewody BTL: X1.2 VO+ → głośnik + (EXT023), X1.1 VO− → głośnik − (EXT024). Oba końce zaizolować osobno i pozostawić odseparowane od masy. Wyjścia głośnikowe ReSpeakera pozostają wolne. [Mapa przewodów](../MONTAZ-POLACZENIA.csv)
 
@@ -137,7 +137,7 @@ Przy późniejszej próbie fizycznej osoba A identyfikuje etykietę wiązki i po
 
 | Wielkość | Wynik i podstawa |
 |---|---|
-| Masa druków | 61 STL zgodnych z SHA w spisie e25c4b34, 81 sztuk z nogami i ogonem członowym. Pełny PETG przy 1,27 g/cm³ daje 2,205 kg. Scenariusz dolny 1,465 kg przy 90% pełnej masy maski, potylicy, tylnej osłony, przedniej dolnej osłony i drzwi baterii oraz 55% pozostałych części. To założenia o masie wydruku, bez pomiaru egzemplarza. |
+| Masa druków | 61 STL zgodnych z SHA w spisie po czterech poprawkach grudniowych, 81 sztuk z nogami i ogonem członowym. Pełny PETG przy 1,27 g/cm³ daje 2,204 kg. Scenariusz dolny 1,464 kg przy 90% pełnej masy maski, potylicy, tylnej osłony, przedniej dolnej osłony i drzwi baterii oraz 55% pozostałych części. To założenia o masie wydruku, bez pomiaru egzemplarza. |
 | Masa całego kota | **3,32–4,80 kg**. Zachowany budżet wyposażenia 1,853–2,593 kg obejmuje 12 ST po robocze 69 g, 3 MG po 13,8 g, jeden pakiet GEA223S30X6GT 174 g, bazę i metal 180–400 g, płytki z chłodzeniem i audio 180–350 g oraz ochronę i wiązki 450–800 g. |
 | Punkty styku w CAD | X rośnie ku ogonowi. Przednie łapy mają X = −130,49 mm, tylne +120,31 mm, obie pary Y = ±77,57 mm przy Z ≈ −168,32 mm. Prostokąt styku ma **250,80 × 155,13 mm**. Przebieg krawędzi czterech stóp i 12 tarcz serw zgadza się w próbkach z wcześniejszą geometrią WAVEGO. |
 | Środek masy i margines | Dla wcześniejszego złożenia 3d4173b1 (4,06 kg) szacunek XYZ wynosi **(−1, +6, +83) mm**, ok. 251 mm nad stołem. Do linii przednich łap jest 129 mm, do tylnych 122 mm, do bliższej bocznej **72 mm**. |
@@ -152,14 +152,14 @@ Masy STL przypisano do środków brył w pozycji montażowej. Bateria ma środek
 
 ### Kalkulator pomiarów
 
-Przykłady z katalogu głównego projektu. Pierwszy odtwarza siedem pełnych wydruków I24, drugi używa fikcyjnych odczytów. Wstaw pomiary egzemplarza.
+Przykłady z katalogu głównego projektu. Pierwszy odtwarza siedem pełnych wydruków z grudniową potylicą, drugi używa fikcyjnych odczytów. Wstaw pomiary egzemplarza.
 
 ```sh
-python -B hardware/glowa-od-nowa/naciski.py head 438.1057 59.1322 65.7768
+python -B hardware/glowa-od-nowa/naciski.py head 436.6616 59.3864 66.1084
 python -B hardware/glowa-od-nowa/naciski.py body --FL 1100 --FR 900 --RL 1000 --RR 1000 --total-g 4000 --tolerance-g 10
 ```
 
-**Głowa.** Zważ kompletną część pochylaną w gramach. Wyznacz środek masy odłączonego zespołu, np. z przecięcia pionów przy zawieszeniu za dwa różne punkty w rzucie bocznym. Podaj jego odległości od osi HP w neutralnej pozie w mm, najpierw ku nosowi, potem w górę. Przeciwnym kierunkom nadaj znak ujemny. Program podaje sam moment ciężaru dla −10°, 0° i +10°. Dla pełnych druków I24 to 3,052 / 2,591 / 2,051 kgf·cm przed doliczeniem osprzętu. Wartość 3,5 kgf·cm przy 6 V dotyczy zatrzymania MG92B. **Nie utrzymuj głowy serwem na granicy zatrzymania.** Sprawdź najpierw jej rzeczywistą masę i ramię. [Napęd HP](iteracje/24-montaz-szyi/README.md#masa-i-odbiór-napędu)
+**Głowa.** Zważ kompletną część pochylaną w gramach. Wyznacz środek masy odłączonego zespołu, np. z przecięcia pionów przy zawieszeniu za dwa różne punkty w rzucie bocznym. Podaj jego odległości od osi HP w neutralnej pozie w mm, najpierw ku nosowi, potem w górę. Przeciwnym kierunkom nadaj znak ujemny. Program podaje sam moment ciężaru dla −10°, 0° i +10°. Dla pełnych druków z grudniową potylicą to 3,055 / 2,593 / 2,053 kgf·cm przed doliczeniem osprzętu. Wartość 3,5 kgf·cm przy 6 V dotyczy zatrzymania MG92B. **Nie utrzymuj głowy serwem na granicy zatrzymania.** Sprawdź najpierw jej rzeczywistą masę i ramię. [Napęd HP](iteracje/24-montaz-szyi/README.md#masa-i-odbiór-napędu)
 
 **Tułów.** Podaj naciski czterech łap w gramach, osobno zważoną masę całkowitą i dopuszczalną różnicę sumy wynikającą z dokładności wag. Przy pomiarze ustaw wagi na jednym poziomie. Odczyty muszą być jednoczesne, bez dodatkowego podparcia. Dla innego rozstawu dodaj `--xy` oraz cztery pary X Y w mm w kolejności FL FR RR RL. X rośnie ku ogonowi, Y ku lewej stronie. Przy zmienionym rozstawie program pomija momenty kolan. Margines opisuje jedynie badaną pozycję.
 
