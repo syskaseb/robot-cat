@@ -32,7 +32,7 @@ Na stole podeprzeć człony. Zmiany połączeń i indeksu orczyka wykonywać po 
 
 1. **ST, odczyt.** Dołączyć jedną oznaczoną wiązkę. Podać rozpoznany port i jeden adres kandydujący. Odczytać model, tryb, stan momentu i enkoder. Komenda wysyła wyłącznie PING/READ. Stan momentu po podaniu zasilania zależy od serwa. Plan adresów to FL1–3 → 1–3, FR1–3 → 4–6, RL1–3 → 7–9 i RR1–3 → 10–12. W konfiguracji wpisać faktycznie przypisane i potwierdzone unikatowe ID. Dwa serwa o tym samym ID na wspólnym przewodzie mogą odpowiadać jednocześnie.
 2. **Zmiana ID tylko w izolacji.** `assign-id` wymaga modelu potwierdzonego z oznaczeniem fizycznego ST3215 i z odczytem. Sprawdza zajętość nowego adresu, zwalnia moment, odblokowuje EEPROM, zmienia ID, sprawdza model i blokuje EEPROM. Po przerwanej operacji odczytać oba adresy w izolacji. Po ponownym podaniu zasilania potwierdzić nowy ID przez `identify`.
-3. **Znak i punkty ST.** `jog-st` przyjmuje krok od bieżącego enkodera w zakresie ±32 ticków. Zadaje najpierw obecną pozycję, dopiero potem załącza moment, podaje cel i na końcu zwalnia moment. Użyć ustalonej małej prędkości i przyspieszenia w jednostkach rejestrów STS. Z podpartym i odsprzęgniętym członem ustalić znak. W dwóch mechanicznie zmierzonych pozycjach zapisać pary (kąt stawu ROS w radianach, enkoder). Sprawdzić również pozycję pośrednią i ruch sąsiednich stawów. Mostek stosuje niezależne odwzorowania liniowe w jednym obrocie. Przejście przez 4095/0, istotna nieliniowość lub zależność od drugiego stawu wymagają osobnego odwzorowania przed użyciem danej nogi.
+3. **Znak i punkty ST.** `jog-st` przyjmuje krok od bieżącego enkodera w zakresie ±32 ticków. Zadaje najpierw obecną pozycję, dopiero potem załącza moment, podaje cel i na końcu zwalnia moment. Użyć ustalonej małej prędkości i przyspieszenia w jednostkach rejestrów STS. Z podpartym i odsprzęgniętym członem ustalić znak. W dwóch mechanicznie zmierzonych pozycjach zapisać pary (kąt względem pozycji neutralnej WAVEGO, enkoder). Sprawdzić również pozycję pośrednią i ruch sąsiednich stawów. Mostek stosuje niezależne odwzorowania liniowe w jednym obrocie. Przejście przez 4095/0, istotna nieliniowość lub zależność od drugiego stawu wymagają osobnego odwzorowania przed użyciem danej nogi.
 
 ```sh
 python3 "$D" identify --port "$PORT" --id "$ID"
@@ -49,7 +49,16 @@ python3 "$D" pulse-mg --axis HY --address "$PCA_ADDR" --prescale "$PRESCALE" \
   --period-us "$PERIOD_US" --min-us "$LOW_US" --max-us "$HIGH_US" --pulse-us "$TEST_US" --hold 0.4 --arm
 ```
 
-6. **Karta egzemplarza.** Poniższym poleceniem utworzyć pusty plik jeden raz i wypełnić wszystkie 15 osi. `min_rad/max_rad` to mniejszy i większy zmierzony kąt roboczy z zapasem. `raw_at_min/raw_at_max` to odpowiadające im ticki ST lub całkowite mikrosekundy MG w tej samej kolejności, także malejącej. Z tych dwóch par wynikają znak, skala i zero. `start_rad` to podparta pozycja startowa, przy MG potwierdzana ręcznie przed każdym uzbrojeniem. ST rozpoczyna od odczytu enkodera. `max_rad_s` ogranicza szybkość zmian zadań, `speed/acc` dodatkowo ograniczają profil w ST. Wpisy `pca.address` w JSON są dziesiętne. Ograniczenia CAD dla HY/HP/TY wynoszą odpowiednio ±20°, ±10°, ±15°. Zakresy egzemplarza mogą być mniejsze.
+6. **Karta egzemplarza.** Najłatwiej skopiować [pomiary.csv](pomiary.csv) i wpisać pomiary w stopniach oraz maksymalną szybkość w stopniach na sekundę. Zostawić średniki i nagłówek. W kolumnach kątów działa też przecinek dziesiętny. Dla ST wpisać ticki oraz cztery końcowe pola, dla MG całe mikrosekundy i cztery puste pola. Używać nazw fizycznych łap, patrząc w kierunku nosa robota. FL to lewy przód. Osie 1, 2 i 3 to kolejno boczne wychylenie biodra, udo i kolano.
+
+```sh
+python3 hardware/pi_driver/bench.py moje-pomiary.csv mruczek-kalibracja.json \
+  --address "$PCA_ADDR" --prescale "$PRESCALE" --period-us "$PERIOD_US"
+```
+
+Konwerter działa bez urządzeń i odmawia nadpisania pliku. Porównać wypisane wartości dla zera z niezależnym odczytem w neutralnym ustawieniu. OUTSIDE oznacza zero poza zakresem. Dla MG to oczekiwane mikrosekundy przed zaokrągleniem do kroków PCA. Przy rozbieżności sprawdzić kolejność końców, jednostki i indeks orczyka przed uruchomieniem.
+
+Alternatywnie utworzyć pusty JSON poleceniem `template` i ręcznie wypełnić wszystkie 15 osi. Po konwersji CSV pominąć komendę `template`. `min_rad/max_rad` to mniejszy i większy zmierzony kąt roboczy z zapasem. `raw_at_min/raw_at_max` to odpowiadające im ticki ST lub całkowite mikrosekundy MG w tej samej kolejności, także malejącej. Z tych dwóch par wynikają znak, skala i zero. `start_rad` to podparta pozycja startowa, przy MG potwierdzana ręcznie przed każdym uzbrojeniem. ST rozpoczyna od odczytu enkodera. `max_rad_s` ogranicza szybkość zmian zadań, `speed/acc` dodatkowo ograniczają profil w ST. Wpisy `pca.address` w JSON są dziesiętne. Ograniczenia CAD dla HY/HP/TY wynoszą odpowiednio ±20°, ±10°, ±15°. Zakresy egzemplarza mogą być mniejsze.
 
 ```sh
 (set -C; python3 "$D" template > mruczek-kalibracja.json)
