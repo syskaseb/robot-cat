@@ -92,8 +92,9 @@ def execute(args):
         pca_config(**settings)
         for width in (args.min_us, args.pulse_us, args.max_us):
             pulse(width, args.period_us)
-        if not args.min_us <= args.pulse_us <= args.max_us:
-            raise ValueError("pulse outside operator-supplied test window")
+        limits = (args.min_us, args.max_us)
+        count = pulse(args.pulse_us, args.period_us, limits)
+        print(f"PCA {count} ticks, expected {count * args.period_us / 4096:.3f} us")
     if args.cmd == "bridge":
         # Check the target Python environment before opening the buses.
         from rclpy.node import Node
@@ -103,7 +104,7 @@ def execute(args):
         if args.cmd in ("pulse-mg", "bridge"):
             pwm = stack.enter_context(open_pwm(settings if args.cmd == "pulse-mg" else config["pca"]))
         if args.cmd == "pulse-mg":
-            pwm.write(MG.index(args.axis), args.pulse_us, verify=True)
+            pwm.write(MG.index(args.axis), args.pulse_us, verify=True, limits=limits)
             pwm.gate(False)
             time.sleep(args.hold)
             return

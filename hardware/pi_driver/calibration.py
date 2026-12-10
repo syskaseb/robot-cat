@@ -31,9 +31,18 @@ def pca_config(address, prescale, period_us):
         raise ValueError("invalid measured frame period")
 
 
-def pulse(value, period):
+def pulse(value, period, limits=None):
     integer(value, 1, math.floor(period) - 1, "pulse us")
     count = round(value * 4096 / period)
+    if limits is not None:
+        low, high = limits
+        if not low <= value <= high:
+            raise ValueError("PWM request outside measured pulse limits")
+        first = max(1, math.ceil(low * 4096 / period))
+        last = min(4095, math.floor(high * 4096 / period))
+        if first > last:
+            raise ValueError("No complete PCA tick inside pulse limits")
+        count = min(last, max(first, count))
     return integer(count, 1, 4095, "PCA pulse counts")
 
 
@@ -92,8 +101,12 @@ def calibration(config):
             addr = MG.index(name)
             if lo < -MG_LIMIT[name] or hi > MG_LIMIT[name]:
                 raise ValueError(f"{name}: range outside CAD travel")
+            period = config["pca"]["period_us"]
             for endpoint in (a, b):
-                pulse(endpoint, config["pca"]["period_us"])
+                pulse(endpoint, period)
+            limits = sorted((a, b))
+            if pulse(a, period, limits) == pulse(b, period, limits):
+                raise ValueError(f"{name}: fewer than two PCA settings within measured limits")
         axes[name] = Axis(name, addr, lo, hi, a, b, start, rate, model, speed, acc)
     return axes
 

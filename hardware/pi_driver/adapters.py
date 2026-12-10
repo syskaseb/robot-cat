@@ -163,12 +163,12 @@ class PWM:
             raise OSError("PCA full-off readback mismatch")
 
     def check_running(self):
-        if self.read(0x00) & 0x7F != 0x20 or self.read(0xFE) != self.prescale:
+        if (self.read(0x00) & 0x7F, self.read(1), self.read(0xFE)) != (0x20, 4, self.prescale):
             raise OSError("PCA reset or clock configuration changed")
 
-    def write(self, channel, us, verify=False):
+    def write(self, channel, us, verify=False, *, limits):
         integer(channel, 0, 2, "installed PWM channel")
-        n = pulse(us, self.period)
+        n = pulse(us, self.period, limits)
         first = 0x06 + 4*channel
         values = [0, 0, n & 255, n >> 8]
         self.bus.write_i2c_block_data(self.address, first, values)

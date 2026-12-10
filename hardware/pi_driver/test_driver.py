@@ -199,6 +199,33 @@ class DriverTest(unittest.TestCase):
         self.assertTrue(all(self.bus.reg[9+4*i] == 16 for i in range(16)))
         self.assertEqual(self.bus.writes[:6], [(253,16),(0,48),(254,121),(1,4),(0,32),(0,160)])
 
+    def test_quantized_pulses_stay_inside_measured_limits(self):
+        from calibration import pulse
+        limits = (1490, 1590)
+        for period in (19988.0, 20000, 20231.7):
+            counts = [pulse(i, period, limits) for i in range(1490, 1591)]
+            self.assertEqual(counts, sorted(counts))
+            self.assertGreaterEqual(counts[0] * period / 4096, 1490)
+            self.assertLessEqual(counts[-1] * period / 4096, 1590)
+        self.pwm.setup()
+        self.pwm.write(0, 1590, limits=limits)
+        self.assertEqual(self.bus.writes[-1], (6, [0, 0, 69, 1]))
+        self.bus.reg[1] = 0x14
+        with self.assertRaises(OSError):
+            self.pwm.check_running()
+
+    def test_empty_pwm_window_before_claiming_gpio(self):
+        with patch.object(drive, "owner") as owner:
+            with self.assertRaisesRegex(ValueError, "No complete PCA tick"):
+                drive.execute(drive.parser().parse_args(
+                    "pulse-mg --arm --axis HP --address 64 --prescale 121 --period-us 20000 "
+                    "--min-us 1500 --max-us 1501 --pulse-us 1500".split()))
+            owner.assert_not_called()
+        config = measured()
+        config["axes"]["HY"].update(raw_at_min=1498, raw_at_max=1501)
+        with self.assertRaisesRegex(ValueError, "fewer than two"):
+            calibration(config)
+
     def test_bad_timing_refuses_gate_and_invalid_data_before_io(self):
         self.bus.reg[0] = 0x40
         with self.assertRaises(ValueError):

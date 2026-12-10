@@ -49,7 +49,7 @@ class Session:
         for name in MG:
             a = self.axes[name]
             self.commanded[name] = a.start
-            self.pwm.write(a.address, a.raw(a.start), verify=True)
+            self.pwm.write(a.address, a.raw(a.start), verify=True, limits=sorted((a.raw_lo, a.raw_hi)))
         for ident in self.owned_ids:
             if not self.fresh():
                 raise TimeoutError("command expired during arming")
@@ -88,7 +88,7 @@ class Session:
             if name in LEGS:
                 commands.append((a.address, a.raw(angle), a.speed, a.acc))
             else:
-                self.pwm.write(a.address, a.raw(angle))
+                self.pwm.write(a.address, a.raw(angle), limits=sorted((a.raw_lo, a.raw_hi)))
         self.st.sync(commands)
         # SYNC_WRITE has no per-servo ACK. Check one live servo on each tick.
         a = self.axes[LEGS[self.poll]]
