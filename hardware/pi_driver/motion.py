@@ -40,23 +40,30 @@ class Session:
         now = self.clock()
         return all(g in self.received and now-self.received[g] < TIMEOUT for g in GROUPS)
 
+    def require_fresh(self):
+        if not self.fresh():
+            raise TimeoutError("leg/head/tail command expired during bus transaction")
+
     def start(self):
         for name in LEGS:
             a = self.axes[name]
             raw = self.st.position(a.address)
+            self.require_fresh()
             self.commanded[name] = a.radians(raw)
             self.st.goal(a.address, raw, a.speed, a.acc)
         for name in MG:
             a = self.axes[name]
+            self.require_fresh()
             self.commanded[name] = a.start
             self.pwm.write(a.address, a.raw(a.start), verify=True, limits=sorted((a.raw_lo, a.raw_hi)))
         for ident in self.owned_ids:
             if not self.fresh():
                 raise TimeoutError("command expired during arming")
             self.st.torque(ident, True)
-        if not self.fresh():
-            raise TimeoutError("command expired before enabling U1")
+        self.pwm.check_running()
+        self.require_fresh()
         self.pwm.gate(False)
+        self.require_fresh()
         self.active = True
         self.last = self.clock()
 
@@ -76,6 +83,7 @@ class Session:
         dt = min(now-self.last, PERIOD)
         self.last = now
         self.pwm.check_running()
+        self.require_fresh()
         commands = []
         for name, a in self.axes.items():
             previous = self.commanded[name]
@@ -89,13 +97,17 @@ class Session:
                 commands.append((a.address, a.raw(angle), a.speed, a.acc))
             else:
                 self.pwm.write(a.address, a.raw(angle), limits=sorted((a.raw_lo, a.raw_hi)))
+                self.require_fresh()
         self.st.sync(commands)
+        self.require_fresh()
         # SYNC_WRITE has no per-servo ACK. Check one live servo on each tick.
         a = self.axes[LEGS[self.poll]]
         self.poll = (self.poll + 1) % len(LEGS)
         if self.st.read(a.address, self.st.sdk.SMS_STS_TORQUE_ENABLE) != 1:
             raise OSError(f"{a.name}: lost torque/servo reset")
+        self.require_fresh()
         a.radians(self.st.position(a.address))
+        self.require_fresh()
 
     def stop(self):
         if self.closed:

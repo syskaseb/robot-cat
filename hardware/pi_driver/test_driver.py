@@ -277,6 +277,38 @@ class DriverTest(unittest.TestCase):
         with self.assertRaises(RuntimeError):
             self.session.tick()
 
+    def delay_bus(self, *args, **kwargs):
+        self.time += .36
+
+    def test_stalled_clock_read_prevents_output_enable(self):
+        with patch.object(self.pwm, "check_running", side_effect=self.delay_bus):
+            with self.assertRaises(TimeoutError):
+                self.arm_session()
+        self.session.stop()
+        self.assertNotIn(False, [c.args[0] for c in self.gate.call_args_list])
+        self.assertTrue(all(v[40] == 0 for v in self.port.units.values()))
+
+    def test_expired_during_pwm_write_suppresses_remaining_axes_and_sync(self):
+        self.arm_session()
+        with patch.object(self.pwm, "write", side_effect=self.delay_bus) as write:
+            with self.assertRaises(TimeoutError):
+                self.session.tick()
+        self.assertEqual(write.call_count, 1)
+        self.assertFalse(any(f[4] == 0x83 for f in self.port.frames))
+        self.session.stop()
+
+    def test_expiry_in_feedback_detected_in_same_tick(self):
+        self.arm_session()
+
+        def slow_position(ident):
+            self.delay_bus()
+            return 2048
+
+        with patch.object(self.st, "position", side_effect=slow_position):
+            with self.assertRaises(TimeoutError):
+                self.session.tick()
+        self.session.stop()
+
     def test_incomplete_arm_disarms_even_after_uncertain_write(self):
         self.pwm.setup()
         self.session.idle()
