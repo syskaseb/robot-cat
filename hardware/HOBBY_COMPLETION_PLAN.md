@@ -14,6 +14,26 @@ raportów, nowych recenzji i odtwarzania starych testów. Sama kontrola procesu 
 wznawia zamkniętego okna CAD; aktualna zgoda i zakres są w bieżącej karcie poniżej.
 
 
+## 12.12 — kontrola osłon do main
+
+- Cel — usunąć przypadkowe przebicia obudowy, zachować otwory użytkowe.
+- LL18-1 i 4 — sprawdzić otoczenie pokładu oraz widoki ze wszystkich stron.
+- Przyczyna — wybrania na osprzęt przebijały dach kołnierza.
+- Pierwszy test — porównać obrys i prześwity z funkcją otworów, sprawdzić STL i złożenie.
+
+- Fakt — sześć rzutów osłon z Mruczek-kolnierz.FCStd bez bazy nóg oraz kontrola dach.py. Geometria STL po cofnięciu przesunięcia odpowiada siatce CAD. Spis 61 STL / 81 szt. zgodny z SHA-256.
+- Decyzja — zamknąć cztery przebicia nad pokładem. Zachować przejścia wiązek nóg (day19-shared-open-trunk-and-body-parting/leg-exits.py), wentylację, dostęp do wyłączników, podział pokryw i przestrzeń ruchu szyi oraz ogona. Przymierzyć płytkę dotykową i zatrzaski.
+
+## 12.12 — dach kołnierza w złożeniu 61a1f247
+
+- Cel — ciągła osłona nad pokładem przy zachowaniu dotyku, wentylacji i montażu.
+- LL18-1…5 — sprawdzić pokład z obsadą, przestrzeń przewodów, wsuw oraz ruch głowy. Ocenę widoków i integrację prowadzi osobno koordynator.
+- Hipoteza — przez dach przechodzą wybrania na wysokie elementy pokładu.
+- Pierwszy test — porównać wysokości powierzchni kołnierza i sąsiadów na sześciu wskazanych promieniach i w ich otoczeniu.
+
+- Fakt — [dach.py](przymiarka-grudzien/dach.py) i ponowny odczyt FCStd oraz STL potwierdziły 1,414–2,158 mm w sześciu punktach. Rzut STL w X od −53 do 18,3 i Y od −57 do −22 pokrywa 2495,5 mm² z 2495,5 mm². Minimalny luz do pokładu 0,248 mm, do TTP223 0,247 mm. FreeCAD bez GUI odczytał 454 obiekty i zamknięty kołnierz.
+- Decyzja — lokalny zamiennik do przymiarki. Pozostawić oryginalny pokład, sprawdzić zatrzaski i ułożenie przewodu. Widoki i integracja osobno.
+
 ## Porównanie pyszczka i widoczności obu czujników — 28.11
 
 - Cel: ustalić, co marszczy pyszczek i co faktycznie widać przez oba oczy. LL18-4: porównać te same trzy widoki oraz odróżnić powierzchnię wydruku, cień i model czujnika. Hipoteza: obramowanie i głębokość okna zmieniają wygląd na skosie. Pierwszy test: widoki V30 i pierwsza powierzchnia na promieniu od obserwatora do środka każdego modułu.

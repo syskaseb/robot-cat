@@ -1,4 +1,16 @@
-# Mruczek — cztery zamienniki do przymiarki 10.12
+# Mruczek — kołnierz 12.12
+
+[Złożenie do przymiarki](Mruczek-kolnierz.FCStd) zawiera [nowy stały kołnierz](Kolnierz_staly.stl).
+Zastępuje wcześniejszy kołnierz w stosunku 1 do 1. Cztery otwory nad wtykiem
+skrętu głowy i występami pokładu zamyka wspólna powierzchnia.
+W sześciu przekrojach pionowych nad otworami grubość wynosi 1,41–2,16 mm.
+Na obrzeżu obok dotyku jest lokalnie około 0,90 mm. Przy przymiarce
+sprawdź osadzenie wtyku YAW, przewodu i płytki TTP223 oraz cztery zatrzaski.
+Luz modelowy przy płytce to 0,247 mm. Po zamknięciu sprawdź reakcję dotyku
+w ramach prób elektroniki. Skrypt `dach.py` odtwarza wersję z pliku 10.12
+w katalogu z wolną nazwą wyjściową `Mruczek-kolnierz.FCStd`.
+
+## Mruczek — cztery zamienniki do przymiarki 10.12
 
 [Całe złożenie FreeCAD](Mruczek-grudzien.FCStd) wymaga Git LFS. Źródłem jest
 `e25c4b34`, plik z ogonem członowym i cztery wiersze z

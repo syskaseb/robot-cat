@@ -6,8 +6,8 @@
 
 | Podzespół | Pliki z aktualnego spisu |
 |---|---|
-| Głowa Kopuła i szyja | Siedem STL z [iteracji 24](glowa-od-nowa/iteracje/24-montaz-szyi/STL/), w tym tuleja `Oslona_Yaw`, oraz [grudniowa potylica](przymiarka-grudzien/Potylica.stl). Dziewiątą częścią jest [stały kołnierz z poprawionym przejściem w kark](print-package-2026-11-25/s0-keyless/naroza-zadu/STL/Kolnierz_staly.stl). |
-| Tył i S0 Carling | [Podstawa i Taca z grudnia](przymiarka-grudzien/README.md) oraz [Oslona-zadu](print-package-2026-11-25/s0-keyless/naroza-zadu/STL/Oslona-zadu.stl). Podstawa zawiera mocowanie Carlinga. [Złożenie całego kota](przymiarka-grudzien/Mruczek-grudzien.FCStd) służy do podglądu położeń. |
+| Głowa Kopuła i szyja | Siedem STL z [iteracji 24](glowa-od-nowa/iteracje/24-montaz-szyi/STL/), w tym tuleja `Oslona_Yaw`, oraz [grudniowa potylica](przymiarka-grudzien/Potylica.stl). Dziewiątą częścią jest [stały kołnierz z poprawionym przejściem w kark](przymiarka-grudzien/Kolnierz_staly.stl). |
+| Tył i S0 Carling | [Podstawa i Taca z grudnia](przymiarka-grudzien/README.md) oraz [Oslona-zadu](print-package-2026-11-25/s0-keyless/naroza-zadu/STL/Oslona-zadu.stl). Podstawa zawiera mocowanie Carlinga. [Złożenie całego kota](przymiarka-grudzien/Mruczek-kolnierz.FCStd) służy do podglądu położeń. |
 | Ogon i bateria | [Trzy człony, dwa cięgła i pokrywa łożyska](print-package-2026-11-25/s0-keyless/ogon-czlonowy/START_HERE.md) i [Mostek-baterii.stl](print-package-2026-11-25/s0-keyless/wymiana-baterii/STL/Mostek-baterii.stl). Drzwi i uchwyty RR mają osobne wiersze CSV. |
 
 **Sprawdzenie plików przed wyborem partii.** Z katalogu głównego repozytorium wykonaj poniższą komendę. Czyta CSV i bajty modeli z jednego commitu, sprawdza długość binarnych STL i SHA-256. Działa również w częściowym checkoutcie z lokalnymi obiektami Git. Do otwarcia konkretnego STL potrzebny jest plik pod ścieżką z CSV.
